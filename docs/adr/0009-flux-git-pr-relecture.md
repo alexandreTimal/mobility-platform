@@ -16,7 +16,9 @@ Le sujet demande une branche principale protégée, une PR par développement re
 
 ## Décision
 
-GitHub Flow : `main` protégée, branches courtes `<type>/<N>-<slug>`, une PR par issue (`Closes #N`), squash merge avec un titre conventionnel. La vérification `ci` est obligatoire, ainsi qu'**une approbation** de l'autre membre. Un nouveau push invalide l'approbation. Une fois la PR approuvée et verte, son auteur la merge.
+GitHub Flow : `main` protégée, branches courtes `<type>/<N>-<slug>`, une PR par issue (`Closes #N`), squash merge avec un titre conventionnel. La vérification `ci` est obligatoire, ainsi qu'**une approbation** d'un autre membre. Un nouveau push invalide l'approbation. Une fois la PR approuvée et verte, son auteur la merge.
+
+**Mise à jour du 29/11/2026 :** l'équipe passe à trois membres, l'approbation peut venir de n'importe quel membre autre que l'auteur.
 
 ## Conséquences
 
