@@ -1,1 +1,9 @@
 @import "tailwindcss";
+/* Tokens de la charte Isthme (couleurs, typographie, espacements, thème sombre, focus) : docs/charte/README.md */
+@import "@mobility/shared/design/theme.css";
+
+/* Polices chargées par next/font (layout.tsx), exposées en variables CSS. */
+@theme inline {
+  --font-sans: var(--font-source-sans-3), "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-source-serif-4), Georgia, "Times New Roman", serif;
+}

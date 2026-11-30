@@ -11,7 +11,8 @@
     "test": "vitest run",
     "generate": "drizzle-kit generate",
     "migrate": "drizzle-kit migrate",
-    "seed": "tsx src/seed.ts"
+    "seed": "tsx src/seed.ts",
+    "reset": "tsx src/reset.ts"
   },
   "dependencies": {
     "@mobility/generator": "workspace:*",

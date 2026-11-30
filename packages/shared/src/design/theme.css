@@ -1,0 +1,385 @@
+/* Charte Isthme : tokens pour Tailwind CSS 4, à importer après @import "tailwindcss" (voir docs/charte).
+   Source unique : tokens.json. Toute valeur modifiée ici doit l'être d'abord là ; tokens.test.ts vérifie la concordance. */
+@theme {
+  --color-primaire-50: #ecfafb;
+  --color-primaire-100: #d5f3f5;
+  --color-primaire-200: #a6e4e9;
+  --color-primaire-300: #70d5dd;
+  --color-primaire-400: #08c5d1;
+  --color-primaire-500: #049eaa;
+  --color-primaire-600: #027984;
+  --color-primaire-700: #015661;
+  --color-primaire-800: #00353f;
+  --color-primaire-900: #00222a;
+  --color-secondaire-50: #fcf2ed;
+  --color-secondaire-100: #f9e4db;
+  --color-secondaire-200: #f2c7b7;
+  --color-secondaire-300: #e9aa94;
+  --color-secondaire-400: #df8d71;
+  --color-secondaire-500: #d46f4d;
+  --color-secondaire-600: #ad5539;
+  --color-secondaire-700: #883c27;
+  --color-secondaire-800: #652415;
+  --color-secondaire-900: #430c05;
+  --color-accent-50: #fff7ea;
+  --color-accent-100: #ffecd1;
+  --color-accent-200: #ffd69f;
+  --color-accent-300: #ffbf66;
+  --color-accent-400: #dea354;
+  --color-accent-500: #bf8842;
+  --color-accent-600: #a06e31;
+  --color-accent-700: #825520;
+  --color-accent-800: #653e0f;
+  --color-accent-900: #4a2700;
+  --color-fond: #f8f5ef;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f1e9df;
+  --color-bordure: #80706b;
+  --color-bordure-subtile: #e2d8cc;
+  --color-texte: #430c05;
+  --color-texte-secondaire: #6e5049;
+  --color-texte-desactive: #9a8681;
+  --color-action: #00353f;
+  --color-action-survol: #00222a;
+  --color-texte-sur-action: #ffffff;
+  --color-entete: #00222a;
+  --color-texte-entete: #ffffff;
+  --color-selection: #ecfafb;
+  --color-accent: #ffbf66;
+  --color-accent-fond: #fff7ea;
+  --color-texte-sur-accent: #430c05;
+  --color-secondaire: #d46f4d;
+  --color-focus: #027984;
+  --color-focus-ecart: #ffffff;
+  --color-succes-texte: #37735a;
+  --color-succes-fond: #ddf1ea;
+  --color-succes-bordure: #63907c;
+  --color-alerte-texte: #764308;
+  --color-alerte-fond: #fdefd8;
+  --color-alerte-bordure: #a78465;
+  --color-erreur-texte: #8e1a4a;
+  --color-erreur-fond: #fce4e8;
+  --color-erreur-bordure: #bb6f85;
+  --color-info-texte: #03496c;
+  --color-info-fond: #e2ecf8;
+  --color-info-bordure: #688ba3;
+  --color-campagne-brouillon-fond: #f1e9df;
+  --color-campagne-brouillon-texte: #6e5049;
+  --color-campagne-ouverte-fond: #d5f3f5;
+  --color-campagne-ouverte-texte: #00353f;
+  --color-campagne-close-fond: #ffecd1;
+  --color-campagne-close-texte: #653e0f;
+  --color-campagne-publiee-fond: #00353f;
+  --color-campagne-publiee-texte: #ffffff;
+  --color-resultat-premier-fond: #37735a;
+  --color-resultat-premier-texte: #ffffff;
+  --color-resultat-autre-fond: #ddf1ea;
+  --color-resultat-autre-texte: #37735a;
+  --color-resultat-non-affecte-fond: #fce4e8;
+  --color-resultat-non-affecte-texte: #8e1a4a;
+  --color-selectivite-accessible: #d46f4d;
+  --color-selectivite-accessible-texte: #430c05;
+  --color-selectivite-selective: #883c27;
+  --color-selectivite-selective-texte: #ffffff;
+  --color-selectivite-tres-selective: #430c05;
+  --color-selectivite-tres-selective-texte: #ffffff;
+  --color-continent-europe: #175cb0;
+  --color-continent-afrique: #c47c26;
+  --color-continent-oceanie: #079d80;
+  --color-continent-asie: #8d3178;
+  --color-continent-amerique-nord: #a07bc7;
+  --color-continent-amerique-sud: #5e6c02;
+  --color-graphique-1: #175cb0;
+  --color-graphique-2: #c47c26;
+  --color-graphique-3: #079d80;
+  --color-graphique-4: #8d3178;
+  --color-graphique-5: #a07bc7;
+  --color-graphique-6: #5e6c02;
+  --color-sequentiel-1: #d5f3f5;
+  --color-sequentiel-2: #a6e4e9;
+  --color-sequentiel-3: #70d5dd;
+  --color-sequentiel-4: #08c5d1;
+  --color-sequentiel-5: #049eaa;
+  --color-sequentiel-6: #027984;
+  --color-sequentiel-7: #015661;
+  --color-sequentiel-1-texte: #430c05;
+  --color-sequentiel-2-texte: #430c05;
+  --color-sequentiel-3-texte: #430c05;
+  --color-sequentiel-4-texte: #430c05;
+  --color-sequentiel-5-texte: #430c05;
+  --color-sequentiel-6-texte: #ffffff;
+  --color-sequentiel-7-texte: #ffffff;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+  --shadow-0: none;
+  --shadow-1: 0 1px 2px rgba(67, 12, 5, 0.08), 0 1px 1px rgba(67, 12, 5, 0.04);
+  --shadow-2: 0 6px 16px rgba(67, 12, 5, 0.1), 0 2px 4px rgba(67, 12, 5, 0.06);
+  --shadow-3: 0 16px 40px rgba(67, 12, 5, 0.16), 0 4px 10px rgba(67, 12, 5, 0.08);
+  --text-display: 2.25rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--font-weight: 600;
+  --text-h1: 1.75rem;
+  --text-h1--line-height: 2.25rem;
+  --text-h1--font-weight: 600;
+  --text-h2: 1.5rem;
+  --text-h2--line-height: 2rem;
+  --text-h2--font-weight: 600;
+  --text-h3: 1.25rem;
+  --text-h3--line-height: 1.75rem;
+  --text-h3--font-weight: 600;
+  --text-h4: 1.125rem;
+  --text-h4--line-height: 1.625rem;
+  --text-h4--font-weight: 600;
+  --text-corps: 1rem;
+  --text-corps--line-height: 1.5rem;
+  --text-corps--font-weight: 400;
+  --text-petit: 0.875rem;
+  --text-petit--line-height: 1.25rem;
+  --text-petit--font-weight: 400;
+  --text-legende: 0.75rem;
+  --text-legende--line-height: 1rem;
+  --text-legende--font-weight: 400;
+  --text-libelle: 0.875rem;
+  --text-libelle--line-height: 1.25rem;
+  --text-libelle--font-weight: 600;
+  --text-kpi: 2rem;
+  --text-kpi--line-height: 2.5rem;
+  --text-kpi--font-weight: 600;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --duree-instant: 0ms;
+  --duree-rapide: 120ms;
+  --duree-moyenne: 200ms;
+  --duree-lente: 320ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-entree: cubic-bezier(0, 0, 0, 1);
+  --ease-sortie: cubic-bezier(0.3, 0, 1, 1);
+  --spacing: 4px; /* space-N du design system = utilitaires p-N, gap-N… */
+}
+
+/* Thème sombre : choix explicite de l'utilisateur */
+[data-theme="sombre"] {
+  color-scheme: dark;
+  --color-fond: #071a1e;
+  --color-surface: #0e262b;
+  --color-surface-alt: #15323a;
+  --color-bordure: #7f969b;
+  --color-bordure-subtile: #24434b;
+  --color-texte: #f8f5ef;
+  --color-texte-secondaire: #c3b8b0;
+  --color-texte-desactive: #6c7f84;
+  --color-action: #70d5dd;
+  --color-action-survol: #a6e4e9;
+  --color-texte-sur-action: #00222a;
+  --color-entete: #15323a;
+  --color-texte-entete: #f8f5ef;
+  --color-selection: #12414a;
+  --color-accent-fond: #3a2a12;
+  --color-secondaire: #df8d71;
+  --color-focus: #70d5dd;
+  --color-focus-ecart: #071a1e;
+  --color-succes-texte: #acf2b2;
+  --color-succes-fond: #0f3a2e;
+  --color-succes-bordure: #58876d;
+  --color-alerte-texte: #e59a2e;
+  --color-alerte-fond: #3d2c0f;
+  --color-alerte-bordure: #987139;
+  --color-erreur-texte: #cc7da1;
+  --color-erreur-fond: #46131f;
+  --color-erreur-bordure: #8f627a;
+  --color-info-texte: #adc9fb;
+  --color-info-fond: #132e52;
+  --color-info-bordure: #5f7994;
+  --color-campagne-brouillon-fond: #15323a;
+  --color-campagne-brouillon-texte: #c3b8b0;
+  --color-campagne-ouverte-fond: #12414a;
+  --color-campagne-ouverte-texte: #a6e4e9;
+  --color-campagne-close-fond: #3a2a12;
+  --color-campagne-close-texte: #ffd69f;
+  --color-campagne-publiee-fond: #70d5dd;
+  --color-campagne-publiee-texte: #00222a;
+  --color-resultat-premier-fond: #acf2b2;
+  --color-resultat-premier-texte: #062d22;
+  --color-resultat-autre-fond: #0f3a2e;
+  --color-resultat-autre-texte: #acf2b2;
+  --color-resultat-non-affecte-fond: #46131f;
+  --color-resultat-non-affecte-texte: #cc7da1;
+  --color-selectivite-accessible: #ad5539;
+  --color-selectivite-accessible-texte: #ffffff;
+  --color-selectivite-selective: #df8d71;
+  --color-selectivite-selective-texte: #430c05;
+  --color-selectivite-tres-selective: #f2c7b7;
+  --color-selectivite-tres-selective-texte: #430c05;
+  --color-continent-europe: #599df6;
+  --color-continent-afrique: #9d5e01;
+  --color-continent-oceanie: #07816a;
+  --color-continent-asie: #d674bb;
+  --color-continent-amerique-nord: #8561ab;
+  --color-continent-amerique-sud: #8f9f46;
+  --color-graphique-1: #599df6;
+  --color-graphique-2: #9d5e01;
+  --color-graphique-3: #07816a;
+  --color-graphique-4: #d674bb;
+  --color-graphique-5: #8561ab;
+  --color-graphique-6: #8f9f46;
+  --color-sequentiel-1: #00353f;
+  --color-sequentiel-2: #015661;
+  --color-sequentiel-3: #027984;
+  --color-sequentiel-4: #049eaa;
+  --color-sequentiel-5: #08c5d1;
+  --color-sequentiel-6: #70d5dd;
+  --color-sequentiel-7: #a6e4e9;
+  --color-sequentiel-1-texte: #f8f5ef;
+  --color-sequentiel-2-texte: #f8f5ef;
+  --color-sequentiel-3-texte: #f8f5ef;
+  --color-sequentiel-4-texte: #00222a;
+  --color-sequentiel-5-texte: #00222a;
+  --color-sequentiel-6-texte: #00222a;
+  --color-sequentiel-7-texte: #00222a;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-2: 0 6px 16px rgba(0, 0, 0, 0.55);
+  --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.65);
+}
+/* Thème sombre : préférence du système, sauf choix explicite du thème clair */
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="clair"])) {
+    color-scheme: dark;
+    --color-fond: #071a1e;
+    --color-surface: #0e262b;
+    --color-surface-alt: #15323a;
+    --color-bordure: #7f969b;
+    --color-bordure-subtile: #24434b;
+    --color-texte: #f8f5ef;
+    --color-texte-secondaire: #c3b8b0;
+    --color-texte-desactive: #6c7f84;
+    --color-action: #70d5dd;
+    --color-action-survol: #a6e4e9;
+    --color-texte-sur-action: #00222a;
+    --color-entete: #15323a;
+    --color-texte-entete: #f8f5ef;
+    --color-selection: #12414a;
+    --color-accent-fond: #3a2a12;
+    --color-secondaire: #df8d71;
+    --color-focus: #70d5dd;
+    --color-focus-ecart: #071a1e;
+    --color-succes-texte: #acf2b2;
+    --color-succes-fond: #0f3a2e;
+    --color-succes-bordure: #58876d;
+    --color-alerte-texte: #e59a2e;
+    --color-alerte-fond: #3d2c0f;
+    --color-alerte-bordure: #987139;
+    --color-erreur-texte: #cc7da1;
+    --color-erreur-fond: #46131f;
+    --color-erreur-bordure: #8f627a;
+    --color-info-texte: #adc9fb;
+    --color-info-fond: #132e52;
+    --color-info-bordure: #5f7994;
+    --color-campagne-brouillon-fond: #15323a;
+    --color-campagne-brouillon-texte: #c3b8b0;
+    --color-campagne-ouverte-fond: #12414a;
+    --color-campagne-ouverte-texte: #a6e4e9;
+    --color-campagne-close-fond: #3a2a12;
+    --color-campagne-close-texte: #ffd69f;
+    --color-campagne-publiee-fond: #70d5dd;
+    --color-campagne-publiee-texte: #00222a;
+    --color-resultat-premier-fond: #acf2b2;
+    --color-resultat-premier-texte: #062d22;
+    --color-resultat-autre-fond: #0f3a2e;
+    --color-resultat-autre-texte: #acf2b2;
+    --color-resultat-non-affecte-fond: #46131f;
+    --color-resultat-non-affecte-texte: #cc7da1;
+    --color-selectivite-accessible: #ad5539;
+    --color-selectivite-accessible-texte: #ffffff;
+    --color-selectivite-selective: #df8d71;
+    --color-selectivite-selective-texte: #430c05;
+    --color-selectivite-tres-selective: #f2c7b7;
+    --color-selectivite-tres-selective-texte: #430c05;
+    --color-continent-europe: #599df6;
+    --color-continent-afrique: #9d5e01;
+    --color-continent-oceanie: #07816a;
+    --color-continent-asie: #d674bb;
+    --color-continent-amerique-nord: #8561ab;
+    --color-continent-amerique-sud: #8f9f46;
+    --color-graphique-1: #599df6;
+    --color-graphique-2: #9d5e01;
+    --color-graphique-3: #07816a;
+    --color-graphique-4: #d674bb;
+    --color-graphique-5: #8561ab;
+    --color-graphique-6: #8f9f46;
+    --color-sequentiel-1: #00353f;
+    --color-sequentiel-2: #015661;
+    --color-sequentiel-3: #027984;
+    --color-sequentiel-4: #049eaa;
+    --color-sequentiel-5: #08c5d1;
+    --color-sequentiel-6: #70d5dd;
+    --color-sequentiel-7: #a6e4e9;
+    --color-sequentiel-1-texte: #f8f5ef;
+    --color-sequentiel-2-texte: #f8f5ef;
+    --color-sequentiel-3-texte: #f8f5ef;
+    --color-sequentiel-4-texte: #00222a;
+    --color-sequentiel-5-texte: #00222a;
+    --color-sequentiel-6-texte: #00222a;
+    --color-sequentiel-7-texte: #00222a;
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --shadow-2: 0 6px 16px rgba(0, 0, 0, 0.55);
+    --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.65);
+  }
+}
+/* Échelle typographique web à partir de 768 px (md) */
+@media (min-width: 48rem) {
+  :root {
+    --text-display: 3rem;
+    --text-display--line-height: 3.5rem;
+    --text-h1: 2.25rem;
+    --text-h1--line-height: 2.75rem;
+    --text-h2: 1.75rem;
+    --text-h2--line-height: 2.25rem;
+    --text-h3: 1.375rem;
+    --text-h3--line-height: 1.875rem;
+    --text-kpi: 2.5rem;
+    --text-kpi--line-height: 3rem;
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-texte);
+    background: var(--color-fond);
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-focus-ecart);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    /* biome-ignore-start lint/complexity/noImportantStyles: neutralise toute animation, y compris celles déclarées par des styles plus spécifiques (WCAG 2.3.3) ; le fondu autorisé passe devant la règle universelle. */
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .fondu-reduit {
+      transition: opacity 120ms linear !important;
+    }
+    /* biome-ignore-end lint/complexity/noImportantStyles: fin du bloc sans mouvement. */
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  } /* respecte le zoom et la taille de texte du navigateur : tailles en rem */
+  p {
+    max-width: 68ch;
+  }
+}

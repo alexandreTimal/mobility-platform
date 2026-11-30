@@ -8,7 +8,25 @@ const postgresUrl = z
   .min(1, 'variable vide : lancez `pnpm bootstrap` ou renseignez-la dans .env')
   .refine((value) => /^postgres(ql)?:\/\//.test(value), {
     message: 'doit être une URL Postgres (postgresql://…)',
+  })
+  // Le client `postgres` lit l'URL avec `new URL()` : un mot de passe contenant # / ? ou %
+  // non encodé la rend illisible (« Invalid URL »). On le dit sans jamais afficher la valeur.
+  .refine((value) => !/^postgres(ql)?:\/\//.test(value) || isReadableUrl(value), {
+    message:
+      'URL illisible : encodez les caractères spéciaux du mot de passe (ex. # → %23, / → %2F, ? → %3F, % → %25, @ → %40)',
   });
+
+function isReadableUrl(value: string): boolean {
+  if (!URL.canParse(value)) {
+    return false;
+  }
+  try {
+    decodeURIComponent(new URL(value).password);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 const databaseEnvSchema = z.object({
   /** Connexion du runtime (pooler en mode transaction en ligne, base locale sinon). */
