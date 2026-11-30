@@ -56,6 +56,8 @@ pnpm typecheck                             # vérification des types
 pnpm build                                 # build de production du web
 ```
 
+Les tests d'intégration de `@mobility/db` (seed et contraintes de la base) demandent Supabase local démarré et migré (`pnpm bootstrap`, ou `pnpm db:start && pnpm db:migrate`). Sinon ils sont ignorés, et la raison est indiquée dans leur titre (en CI, ils échouent).
+
 ## Lint et format
 
 ```bash
