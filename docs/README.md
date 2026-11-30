@@ -16,6 +16,13 @@ Toute la documentation est en français, versionnée ici en Markdown.
 | Application mobile | [`apps/mobile/README.md`](../apps/mobile/README.md) |
 | Exploitation (CI/CD, déploiement) | CI de PR : [`ci.yml`](../.github/workflows/ci.yml) (voir le [README](../README.md#intégration-continue)) ; déploiement à venir (#19, #20) |
 
+## Charte graphique
+
+| Document | Contenu |
+|---|---|
+| [Mini charte Isthme](charte/README.md) | Nom, logo, couleurs, typographie, ton et accessibilité, en deux pages (#7) |
+| [Règles détaillées](charte/regles.md), [couleurs](charte/couleurs.md), [composants](charte/composants.md) | Référence complète pour le web et le mobile ; tokens dans `packages/shared/src/design/` |
+
 ## Guides
 
 | Guide | Contenu |

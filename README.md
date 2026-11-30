@@ -137,6 +137,7 @@ Conformément à la charte IONIS, nous déclarons ici chaque usage significatif 
 |---|---|---|---|
 | Données : sélection des 100 universités et identité (issue #9) | Claude Code (agents) | Recherche des universités selon nos critères, collecte des noms, coordonnées, sites et classements, rédaction des résumés des domaines d'ingénierie | Contrôles automatiques (quotas, doublons, coordonnées comparées à Wikidata), classement repris de la table officielle THE 2027, chaque résumé relu contre la page citée, relecture humaine en PR. Méthode : [`docs/donnees/collecte-destinations.md`](docs/donnees/collecte-destinations.md) |
 | CI : workflow GitHub Actions `ci.yml` (issue #6) | Claude Code | Rédaction du workflow et des mises à jour de doc associées | Étapes rejouées en local sans `.env`, workflow validé par actionlint, SHA des actions vérifiés via l'API GitHub, run de la PR vert, relecture humaine en PR |
+| Charte graphique Isthme (issue #7) | Claude Design, Claude Code | Proposition du nom, du logo, des tokens (couleurs, typographie, espacements), des règles de rédaction et des spécifications de composants, à partir d'un cahier des charges rédigé par l'équipe ; intégration des tokens au dépôt | Contrastes WCAG AA recalculés par un test automatique sur toutes les paires texte/fond des deux thèmes, concordance des tokens web et mobile testée, absence de mention d'une école existante vérifiée dans l'export et nom recherché sur le web (aucune école « Isthme » trouvée), relecture humaine en PR |
 
 ## Contribuer
 
