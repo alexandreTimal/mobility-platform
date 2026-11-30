@@ -2,7 +2,7 @@
 
 Instructions partagées pour Claude Code (et tout assistant IA) sur ce dépôt. Ce fichier est **versionné et commun au groupe** : les préférences personnelles vont dans `CLAUDE.local.md` (ignoré par git).
 
-> Statut : socle du monorepo en place (#2) : `apps/web`, `packages/shared`, `packages/db`, Supabase local ; lint, format et hooks git en place (#4 : Biome, Lefthook, commitlint) ; pas encore de CI (#6), de modèle de données (#8) ni d'app mobile (#18). **Les règles AD-1 à AD-16 de [`docs/technique/architecture.md`](docs/technique/architecture.md) font foi** (stack, arborescence, conventions de code) ; les justifications sont dans [`docs/adr/`](docs/adr/README.md). BMad est obligatoire (installé par `pnpm bootstrap`) ; pour s'orienter, utiliser `/mobility-help`. Les commandes du projet sont en §11.
+> Statut : socle du monorepo en place (#2) : `apps/web`, `packages/shared`, `packages/db`, Supabase local ; lint, format et hooks git en place (#4 : Biome, Lefthook, commitlint) ; CI de PR en place (#6 : `.github/workflows/ci.yml`, check `ci`) ; pas encore de modèle de données (#8) ni d'app mobile (#18). **Les règles AD-1 à AD-16 de [`docs/technique/architecture.md`](docs/technique/architecture.md) font foi** (stack, arborescence, conventions de code) ; les justifications sont dans [`docs/adr/`](docs/adr/README.md). BMad est obligatoire (installé par `pnpm bootstrap`) ; pour s'orienter, utiliser `/mobility-help`. Les commandes du projet sont en §11.
 
 ## 1. Le projet en bref
 
@@ -179,7 +179,7 @@ Variable `DRY_RUN=1` : affiche ce que ferait le script sans rien modifier.
 
 Stratégie : **GitHub Flow**.
 
-- `main` : branche principale, toujours déployable, **protégée** : PR obligatoire (sans approbation requise), conversations résolues obligatoires, ni force-push ni suppression. Check obligatoire : « Conventions de PR » ; les checks lint, tests et build le deviendront dès que le pipeline existera (issue #6).
+- `main` : branche principale, toujours déployable, **protégée** : PR obligatoire (sans approbation requise), conversations résolues obligatoires, ni force-push ni suppression. Checks obligatoires : « Conventions de PR » et `ci` (lint, types, tests, build : `.github/workflows/ci.yml`).
 - Merge en **squash uniquement** ; la branche est supprimée après merge. Le titre de la PR devient le message de commit sur `main` : il doit donc respecter Conventional Commits.
 - Branches courtes depuis `main` : `<type>/<N>-<slug>`, ex. `feat/15-catalogue-web`, `fix/42-focus-carte`, `docs/8-modele-donnees`.
 - Commits **Conventional Commits** : `feat(engine): ajoute le départage par GPA`, `fix(web): …`, `docs: …`, `test: …`, `chore: …`, `ci: …`. Messages en français, au présent.
@@ -190,7 +190,7 @@ Stratégie : **GitHub Flow**.
 
 `README.md` (présentation, captures, prérequis, installation, lancement, tests, liens doc, URL en ligne, badge CI, **déclaration d'usage de l'IA**), `CONTRIBUTING.md`, `LICENSE`, `CHANGELOG.md`, `CODE_OF_CONDUCT.md`, `.env.example`, `.github/` (modèles d'issue et de PR, workflows), `.gitignore`, lockfiles des dépendances.
 
-Pas de code mort ni de fichiers orphelins. Linter et formateur (Biome) appliqués automatiquement avant chaque commit par Lefthook, et, à venir, dans la CI (#6).
+Pas de code mort ni de fichiers orphelins. Linter et formateur (Biome) appliqués automatiquement avant chaque commit par Lefthook, et vérifiés dans la CI (check `ci`).
 
 ## 8. Documentation
 
