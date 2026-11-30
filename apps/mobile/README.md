@@ -6,7 +6,7 @@ Application **Android** de la plateforme de mobilité, développée avec **Expo*
 
 ## Ce qui est déjà fixé
 
-Ces règles viennent du sujet ou de l'[architecture commune](../../docs/technique/architecture.md). On n'y déroge pas sans en discuter à deux.
+Ces règles viennent du sujet ou de l'[architecture commune](../../docs/technique/architecture.md). On n'y déroge pas sans en discuter en équipe.
 
 | Règle | Détail |
 |---|---|
