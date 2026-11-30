@@ -25,6 +25,8 @@ Workflow : [`.github/workflows/deploy-web.yml`](../../.github/workflows/deploy-w
 
 Le jeton Vercel n'est donné qu'aux étapes qui appellent la CLI, et chaque secret de base uniquement à l'étape qui s'en sert.
 
+Les URL Postgres doivent avoir leur mot de passe **encodé pour une URL** (`#` → `%23`, `/` → `%2F`, `?` → `%3F`, `%` → `%25`, `@` → `%40`…) : sinon le client `postgres` échoue avec « Invalid URL ». `packages/db/src/env.ts` le détecte et l'indique sans afficher la valeur. Le plus simple est de générer dans Supabase un mot de passe de base sans caractère spécial.
+
 ## Variables de l'application
 
 | Variable | Origine | Quand |
