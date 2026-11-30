@@ -1,8 +1,9 @@
 name: CI
 
 # Vérification `ci` de chaque PR (AD-12, ADR-0011) : lint, types, tests et build de
-# tout le monorepo via Turborepo. Aucun secret : les tests actuels n'ouvrent pas de
-# connexion à la base et le build web n'exige aucune variable d'environnement.
+# tout le monorepo via Turborepo. Aucun secret : les tests d'intégration de @mobility/db
+# tournent sur un Supabase local éphémère (identifiants publics par défaut de la CLI),
+# et le build web n'exige aucune variable d'environnement.
 
 on:
   pull_request:
@@ -21,6 +22,8 @@ concurrency:
 env:
   CI: true
   TURBO_TELEMETRY_DISABLED: 1
+  # Supabase local démarré ci-dessous (port de supabase/config.jsonc, identifiants par défaut).
+  DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:54422/postgres
 
 jobs:
   ci:
@@ -48,6 +51,13 @@ jobs:
 
       - name: Vérification des types
         run: pnpm typecheck
+
+      # Base pour les tests d'intégration de @mobility/db (seed et contraintes) : sans elle,
+      # ces tests échouent en CI au lieu d'être ignorés. Services inutiles aux tests exclus.
+      - name: Démarrer Supabase local et appliquer les migrations
+        run: |
+          pnpm exec supabase start -x studio,imgproxy,storage-api,realtime,edge-runtime,logflare,vector,mailpit,postgres-meta
+          pnpm db:migrate
 
       # Les tests du mobile seront lancés ici par Turborepo dès que `apps/mobile` existera (#18).
       - name: Tests

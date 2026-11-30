@@ -249,6 +249,9 @@ importers:
 
   packages/db:
     dependencies:
+      '@mobility/generator':
+        specifier: workspace:*
+        version: link:../generator
       drizzle-orm:
         specifier: 0.45.4
         version: 0.45.4(postgres@3.4.9)
