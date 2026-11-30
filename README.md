@@ -1,5 +1,7 @@
 # Mobility Platform
 
+[![CI](https://github.com/alexandreTimal/mobility-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandreTimal/mobility-platform/actions/workflows/ci.yml)
+
 > **Projet pédagogique : partenariats fictifs.**
 
 Plateforme web et application mobile de répartition de 1 000 étudiants fictifs sur 100 universités partenaires réelles, avec un moteur de règles configurable.
@@ -67,6 +69,10 @@ pnpm format                                # corrige ce qui est corrigeable (for
 
 Biome ([`biome.json`](biome.json)) couvre le TypeScript, le JavaScript, le JSON et le CSS de tout le dépôt. Les hooks git ([`lefthook.yml`](lefthook.yml)), installés par `pnpm install`, lancent Biome sur les fichiers indexés avant chaque commit et vérifient le message de commit avec commitlint ([`commitlint.config.mjs`](commitlint.config.mjs)).
 
+## Intégration continue
+
+Chaque PR vers `main` (et chaque push sur `main`) lance le workflow [`ci.yml`](.github/workflows/ci.yml) : `pnpm lint`, `pnpm typecheck`, `pnpm test` et `pnpm build`, dans un seul check nommé `ci`. Une PR dont le check est rouge ne peut pas être mergée. Pour reproduire la CI en local : `pnpm install --frozen-lockfile && pnpm lint && pnpm typecheck && pnpm test && pnpm build` (aucune base ni `.env` n'est nécessaire).
+
 ## Structure du dépôt
 
 | Dossier | Contenu |
@@ -132,6 +138,7 @@ Conformément à la charte IONIS, nous déclarons ici chaque usage significatif 
 | Domaine | Outil | Usage | Vérification |
 |---|---|---|---|
 | Données : sélection des 100 universités et identité (issue #9) | Claude Code (agents) | Recherche des universités selon nos critères, collecte des noms, coordonnées, sites et classements, rédaction des résumés des domaines d'ingénierie | Contrôles automatiques (quotas, doublons, coordonnées comparées à Wikidata), classement repris de la table officielle THE 2027, chaque résumé relu contre la page citée, relecture humaine en PR. Méthode : [`docs/donnees/collecte-destinations.md`](docs/donnees/collecte-destinations.md) |
+| CI : workflow GitHub Actions `ci.yml` (issue #6) | Claude Code | Rédaction du workflow et des mises à jour de doc associées | Étapes rejouées en local sans `.env`, workflow validé par actionlint, SHA des actions vérifiés via l'API GitHub, run de la PR vert, relecture humaine en PR |
 
 ## Contribuer
 
@@ -144,4 +151,4 @@ Voir [`CONTRIBUTING.md`](CONTRIBUTING.md) et le [code de conduite](CODE_OF_CONDU
 ## À compléter
 
 - Présentation et captures
-- URL en ligne et badge CI (#6, #19)
+- URL en ligne (#19)
