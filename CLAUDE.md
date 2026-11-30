@@ -100,10 +100,12 @@ Le suivi est **évalué** : le tableau doit être tenu à jour du début à la f
 
 | Milestone | Échéance | Contenu |
 |---|---|---|
-| M1 — Fondations | 06/12/2026 | Stack, init dépôt, fichiers indispensables, lint/CI, charte, données de base, auth |
-| M2 — Follow-up (MVP) | 18/12/2026 | Catalogue, vœux, Gale-Shapley, API, init mobile, déploiement continu |
-| M3 — Fonctionnalités complètes | 17/01/2027 | Moteur de règles, rejeu, 2e algo, admin, « et si », carte, mobile complet |
-| M4 — Soutenance | 29/01/2027 | Audits a11y, documentation, README final, tags de version |
+| M1 — Fondations | 06/12/2026 (fin Sprint 1) | Stack, init dépôt, fichiers indispensables, lint, suivi du tableau, charte, modèle de données, 100 universités, générateur d'étudiants |
+| M2 — Follow-up (MVP) | 20/12/2026 (fin Sprint 2) | Pipeline CI, auth, maquettes UX et composants UI, fiches universités, API, catalogue, vœux, Gale-Shapley, init mobile |
+| M3 — Fonctionnalités complètes | 17/01/2027 (fin Sprint 4) | Moteur de règles, rejeu, 2e algo, admin, « et si », carte, résultat expliqué, photos, déploiement continu web et build mobile, mobile complet |
+| M4 — Soutenance | 29/01/2027 (Sprint 5) | Audits a11y, documentation, README final, tags de version |
+
+Le sujet n'impose que deux dates : le **follow-up** (facultatif, « courant décembre ») et la **soutenance** (fin janvier 2027). Les échéances M1 à M3 sont internes et calées sur la fin d'un sprint. Règle de cohérence : une issue n'est jamais planifiée dans un sprint qui commence après l'échéance de son milestone (sinon, changer l'un ou l'autre). La vue **Roadmap** affiche chaque issue sur la période de son sprint, regroupée par milestone, avec les échéances en marqueurs.
 
 ### Labels
 
