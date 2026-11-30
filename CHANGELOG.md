@@ -15,3 +15,4 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 - `CONTRIBUTING.md`, `LICENSE` (MIT), `CODE_OF_CONDUCT.md` et ce journal.
 - Les 100 universités partenaires et leurs données d'identité sourcées (`data/raw`), avec leur validation (`packages/db`) et la méthode de collecte (`docs/donnees`).
 - Lint et format avec Biome (`pnpm lint`, `pnpm format`), hooks git Lefthook : Biome avant chaque commit, commitlint (Conventional Commits, scopes du projet) sur chaque message.
+- Déploiement continu du web sur Vercel par GitHub Actions (`deploy-web.yml`) : preview sur chaque PR avec base preview réinitialisée (`pnpm db:reset`, protégé par `DB_RESET_ALLOWED=preview`), production à chaque merge sur `main` (`docs/technique/deploiement.md`).
