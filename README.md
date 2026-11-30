@@ -71,7 +71,7 @@ Biome ([`biome.json`](biome.json)) couvre le TypeScript, le JavaScript, le JSON 
 
 ## Intégration continue
 
-Chaque PR vers `main` (et chaque push sur `main`) lance le workflow [`ci.yml`](.github/workflows/ci.yml) : `pnpm lint`, `pnpm typecheck`, `pnpm test` et `pnpm build`, dans un seul check nommé `ci`. Une PR dont le check est rouge ne peut pas être mergée. Pour reproduire la CI en local : `pnpm install --frozen-lockfile && pnpm lint && pnpm typecheck && pnpm test && pnpm build` (aucune base ni `.env` n'est nécessaire).
+Chaque PR vers `main` (et chaque push sur `main`) lance le workflow [`ci.yml`](.github/workflows/ci.yml) : `pnpm lint`, `pnpm typecheck`, `pnpm test` (sur un Supabase local démarré et migré dans le job) et `pnpm build`, dans un seul check nommé `ci`. Une PR dont le check est rouge ne peut pas être mergée. Pour reproduire la CI en local : `pnpm install --frozen-lockfile && pnpm lint && pnpm typecheck && pnpm test && pnpm build` (sans `.env` ; les tests d'intégration de `@mobility/db` demandent en plus `pnpm db:start && pnpm db:migrate` avec `DATABASE_URL` défini, comme dans la CI).
 
 ## Structure du dépôt
 
