@@ -14,7 +14,8 @@ Toute la documentation est en français, versionnée ici en Markdown.
 | Données et sources | [`data/README.md`](../data/README.md), à compléter (#9, #12, #13) |
 | Générateur d'étudiants fictifs | [`packages/generator/README.md`](../packages/generator/README.md) : modèle, paramètres, scénarios (#10) |
 | Application mobile | [`apps/mobile/README.md`](../apps/mobile/README.md) |
-| Exploitation (CI/CD, déploiement) | CI de PR : [`ci.yml`](../.github/workflows/ci.yml) (voir le [README](../README.md#intégration-continue)) ; déploiement à venir (#19, #20) |
+| [Déploiement continu du web](technique/deploiement.md) | Preview et production sur Vercel, secrets attendus, base preview réinitialisée, procédure de repli (#19) |
+| Exploitation (CI, APK) | CI de PR : [`ci.yml`](../.github/workflows/ci.yml) (voir le [README](../README.md#intégration-continue)) ; APK à venir (#20) |
 
 ## Guides
 

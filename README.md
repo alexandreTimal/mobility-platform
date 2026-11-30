@@ -49,6 +49,12 @@ pnpm dev
 
 Supabase local continue de tourner en arrière-plan : `pnpm db:stop` pour l'arrêter, `pnpm db:start` pour le relancer.
 
+## En ligne
+
+Le web est déployé automatiquement par GitHub Actions ([`deploy-web.yml`](.github/workflows/deploy-web.yml)) : une preview sur chaque pull request (URL publiée en commentaire de la PR) et la production à chaque merge sur `main`. Détails : [`docs/technique/deploiement.md`](docs/technique/deploiement.md).
+
+- Production : URL ajoutée après le premier déploiement de `main` (#19).
+
 ## Tests
 
 ```bash
