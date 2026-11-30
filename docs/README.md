@@ -17,6 +17,13 @@ Toute la documentation est en français, versionnée ici en Markdown.
 | [Déploiement continu du web](technique/deploiement.md) | Preview et production sur Vercel, secrets attendus, base preview réinitialisée, procédure de repli (#19) |
 | Exploitation (CI, APK) | CI de PR : [`ci.yml`](../.github/workflows/ci.yml) (voir le [README](../README.md#intégration-continue)) ; APK à venir (#20) |
 
+## Charte graphique
+
+| Document | Contenu |
+|---|---|
+| [Mini charte Isthme](charte/README.md) | Nom, logo, couleurs, typographie, ton et accessibilité, en deux pages (#7) |
+| [Règles détaillées](charte/regles.md), [couleurs](charte/couleurs.md), [composants](charte/composants.md) | Référence complète pour le web et le mobile ; tokens dans `packages/shared/src/design/` |
+
 ## Guides
 
 | Guide | Contenu |
