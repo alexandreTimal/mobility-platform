@@ -2,11 +2,11 @@
 
 Instructions partagées pour Claude Code (et tout assistant IA) sur ce dépôt. Ce fichier est **versionné et commun au groupe** : les préférences personnelles vont dans `CLAUDE.local.md` (ignoré par git).
 
-> Statut : socle du monorepo en place (#2) : `apps/web`, `packages/shared`, `packages/db`, Supabase local ; lint, format et hooks git en place (#4 : Biome, Lefthook, commitlint) ; pas encore de CI (#6), de modèle de données (#8) ni d'app mobile (#18). **Les règles AD-1 à AD-16 de [`docs/technique/architecture.md`](docs/technique/architecture.md) font foi** (stack, arborescence, conventions de code) ; les justifications sont dans [`docs/adr/`](docs/adr/README.md). BMad est obligatoire (installé par `pnpm bootstrap`) ; pour s'orienter, utiliser `/mobility-help`. Les commandes du projet sont en §11.
+> Statut : socle du monorepo en place (#2) : `apps/web`, `packages/shared`, `packages/db`, Supabase local ; lint, format et hooks git en place (#4 : Biome, Lefthook, commitlint) ; CI de PR en place (#6 : `.github/workflows/ci.yml`, check `ci`) ; pas encore de modèle de données (#8) ni d'app mobile (#18). **Les règles AD-1 à AD-16 de [`docs/technique/architecture.md`](docs/technique/architecture.md) font foi** (stack, arborescence, conventions de code) ; les justifications sont dans [`docs/adr/`](docs/adr/README.md). BMad est obligatoire (installé par `pnpm bootstrap`) ; pour s'orienter, utiliser `/mobility-help`. Les commandes du projet sont en §11.
 
 ## 1. Le projet en bref
 
-Projet PGE5 (groupes de 3 dans le sujet, réalisé à 2 : Alexandre pour la gestion, le backend, le moteur, les données, le web, la CI et la doc ; Ethan pour l'UI/UX et le mobile ; du 19/10/2026 à fin janvier 2027). On crée une **école d'ingénieurs fictive** qui répartit **1 000 étudiants fictifs** de 4e année sur **100 universités partenaires réelles** via un **moteur de règles configurable**.
+Projet PGE5 (groupes de 3 dans le sujet, réalisé à 3 depuis l'arrivée de Pierre-Alain le 29/11/2026 : Alexandre pour la gestion, le design (charte, maquettes), les données, la CI/CD et la documentation ; Pierre-Alain pour le web (espaces étudiant et admin, composants UI web, audit d'accessibilité web) et l'API (auth, endpoints, cas d'usage) ; Ethan pour le mobile (avec sa doc et son audit d'accessibilité) et le moteur d'affectation (`packages/engine` : règles, algorithmes, explications, métriques) ; du 19/10/2026 à fin janvier 2027). On crée une **école d'ingénieurs fictive** qui répartit **1 000 étudiants fictifs** de 4e année sur **100 universités partenaires réelles** via un **moteur de règles configurable**.
 
 Livrables : plateforme web + application mobile (même API), documentation utilisateur et technique, audit et déclaration d'accessibilité, dépôt propre avec CI/CD et GitHub Projects, mini charte graphique, jeu de données sourcé, déclaration d'usage de l'IA.
 
@@ -83,7 +83,7 @@ Le suivi est **évalué** : le tableau doit être tenu à jour du début à la f
 
 ### Règle de base
 
-**Pas de travail sans issue, pas de merge sans PR.** Chaque tâche est une issue ; chaque développement passe par une PR reliée à son issue (`Closes #N`, ou `Refs #N` si elle ne termine pas l'issue). **Relecture obligatoire** : une approbation de l'autre membre (invalidée par un nouveau push), puis l'auteur merge lui-même une fois la PR approuvée et les checks verts (voir ADR-0009).
+**Pas de travail sans issue, pas de merge sans PR.** Chaque tâche est une issue ; chaque développement passe par une PR reliée à son issue (`Closes #N`, ou `Refs #N` si elle ne termine pas l'issue). **Relecture obligatoire** : une approbation d'un autre membre que l'auteur (invalidée par un nouveau push), puis l'auteur merge lui-même une fois la PR approuvée et les checks verts (voir ADR-0009).
 
 ### Champs du tableau
 
@@ -159,7 +159,7 @@ But : savoir à tout moment qui travaille sur quoi, pour **ne jamais faire une t
 
 Au fil de l'eau, sans effort : cocher les cases de l'issue quand une étape est faite, et mentionner `#N` dans les messages de commit (GitHub les affiche dans l'historique de l'issue).
 
-Volontairement libre : pas de limite de tâches en cours, pas de délai d'inactivité, pas de rythme imposé pour les points d'étape (en poster quand c'est utile à l'autre : changement de cap, étape importante, blocage). Une issue **assignée mais pas démarrée** est un plan, pas une réservation : on peut en parler et l'échanger.
+Volontairement libre : pas de limite de tâches en cours, pas de délai d'inactivité, pas de rythme imposé pour les points d'étape (en poster quand c'est utile aux autres : changement de cap, étape importante, blocage). Une issue **assignée mais pas démarrée** est un plan, pas une réservation : on peut en parler et l'échanger.
 
 Variable `DRY_RUN=1` : affiche ce que ferait le script sans rien modifier.
 
@@ -179,18 +179,18 @@ Variable `DRY_RUN=1` : affiche ce que ferait le script sans rien modifier.
 
 Stratégie : **GitHub Flow**.
 
-- `main` : branche principale, toujours déployable, **protégée** : PR obligatoire (sans approbation requise), conversations résolues obligatoires, ni force-push ni suppression. Check obligatoire : « Conventions de PR » ; les checks lint, tests et build le deviendront dès que le pipeline existera (issue #6).
+- `main` : branche principale, toujours déployable, **protégée** : PR obligatoire (sans approbation requise), conversations résolues obligatoires, ni force-push ni suppression. Checks obligatoires : « Conventions de PR » et `ci` (lint, types, tests, build : `.github/workflows/ci.yml`).
 - Merge en **squash uniquement** ; la branche est supprimée après merge. Le titre de la PR devient le message de commit sur `main` : il doit donc respecter Conventional Commits.
 - Branches courtes depuis `main` : `<type>/<N>-<slug>`, ex. `feat/15-catalogue-web`, `fix/42-focus-carte`, `docs/8-modele-donnees`.
 - Commits **Conventional Commits** : `feat(engine): ajoute le départage par GPA`, `fix(web): …`, `docs: …`, `test: …`, `chore: …`, `ci: …`. Messages en français, au présent.
-- Une PR = une issue, petite et lisible, avec `Closes #N` (ou `Refs #N`). L'auteur la merge lui-même une fois approuvée par l'autre membre et les checks verts.
+- Une PR = une issue, petite et lisible, avec `Closes #N` (ou `Refs #N`). L'auteur la merge lui-même une fois approuvée par un autre membre et les checks verts.
 - Tags semver à chaque milestone (`v0.1.0` = M1, `v0.2.0` = M2…), avec `CHANGELOG.md` à jour.
 
 ## 7. Fichiers indispensables (à maintenir)
 
 `README.md` (présentation, captures, prérequis, installation, lancement, tests, liens doc, URL en ligne, badge CI, **déclaration d'usage de l'IA**), `CONTRIBUTING.md`, `LICENSE`, `CHANGELOG.md`, `CODE_OF_CONDUCT.md`, `.env.example`, `.github/` (modèles d'issue et de PR, workflows), `.gitignore`, lockfiles des dépendances.
 
-Pas de code mort ni de fichiers orphelins. Linter et formateur (Biome) appliqués automatiquement avant chaque commit par Lefthook, et, à venir, dans la CI (#6).
+Pas de code mort ni de fichiers orphelins. Linter et formateur (Biome) appliqués automatiquement avant chaque commit par Lefthook, et vérifiés dans la CI (check `ci`).
 
 ## 8. Documentation
 
