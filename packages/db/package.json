@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@mobility/generator": "workspace:*",
+    "@supabase/supabase-js": "2.119.2",
     "drizzle-orm": "0.45.4",
     "postgres": "3.4.9",
     "zod": "4.6.7"

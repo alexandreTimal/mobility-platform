@@ -10,12 +10,34 @@ if (existsSync(rootEnv)) {
 }
 
 // En-têtes de sécurité définis une seule fois pour tout le site (AD-5).
-// La CSP complète (scripts, styles, connexions Supabase) sera durcie avec l'auth (#11).
+// La CSP autorise uniquement notre origine et l'API Supabase (authentification,
+// AD-4). `unsafe-inline` sur les scripts reste nécessaire à l'hydratation de
+// Next.js sans nonce ; `unsafe-eval` et les websockets ne sont ajoutés qu'en
+// développement (rechargement à chaud).
+function buildContentSecurityPolicy(): string {
+  const isDev = process.env.NODE_ENV !== 'production';
+  let supabaseOrigin = '';
+  try {
+    supabaseOrigin = new URL(process.env.NEXT_PUBLIC_SUPABASE_URL ?? '').origin;
+  } catch {
+    // Variable absente (ex. CI sans .env) : la CSP reste limitée à 'self'.
+  }
+  return [
+    "default-src 'self'",
+    `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}`,
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data:",
+    "font-src 'self'",
+    `connect-src 'self'${supabaseOrigin ? ` ${supabaseOrigin}` : ''}${isDev ? ' ws:' : ''}`,
+    "base-uri 'self'",
+    "form-action 'self'",
+    "frame-ancestors 'none'",
+    "object-src 'none'",
+  ].join('; ');
+}
+
 const securityHeaders = [
-  {
-    key: 'Content-Security-Policy',
-    value: "base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'",
-  },
+  { key: 'Content-Security-Policy', value: buildContentSecurityPolicy() },
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'X-Frame-Options', value: 'DENY' },
