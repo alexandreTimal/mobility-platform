@@ -74,6 +74,17 @@ describe('authorize', () => {
     expect(result.ok).toBe(false);
   });
 
+  it('`authenticated` accepte tout rôle, mais exige un profil', async () => {
+    for (const role of ['student', 'admin'] as const) {
+      const result = await authorize(request(), 'authenticated', deps({ getRole: async () => role }));
+      expect(result).toEqual({ ok: true, user: { id: 'user-1', email: 'etudiant@ecole.example', role } });
+    }
+    const noProfile = await authorize(request(), 'authenticated', deps({ getRole: async () => null }));
+    expect(noProfile.ok).toBe(false);
+    const noSession = await authorize(request(), 'authenticated', deps({ getClaims: async () => null }));
+    expect(noSession.ok).toBe(false);
+  });
+
   describe('protection CSRF (cookie + méthode mutante)', () => {
     it('refuse une mutation par cookie avec une origine étrangère', async () => {
       const result = await authorize(

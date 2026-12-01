@@ -56,7 +56,8 @@ export function hasValidOrigin(request: Request): boolean {
  * Autorise (ou non) une requête pour l'exigence déclarée par la route.
  *
  * - `public` : toujours autorisé, sans identité.
- * - `student` / `admin` : session vérifiée, rôle lu en base, égalité stricte
+ * - `authenticated` : session vérifiée et profil existant, quel que soit le rôle.
+ * - `student` / `admin` : comme `authenticated`, plus égalité stricte du rôle
  *   (un admin n'accède pas aux routes étudiant : les données `/me/...` n'ont
  *   de sens que pour un étudiant).
  */
@@ -82,7 +83,7 @@ export async function authorize(
   if (role === null) {
     return deny(403, 'FORBIDDEN', 'Aucun profil n’est associé à ce compte.');
   }
-  if (role !== required) {
+  if (required !== 'authenticated' && role !== required) {
     return deny(403, 'FORBIDDEN', 'Vous n’avez pas les droits nécessaires pour cette action.');
   }
 

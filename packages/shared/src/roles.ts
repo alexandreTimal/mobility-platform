@@ -10,5 +10,8 @@ export const ROLES = ['student', 'admin'] as const;
 export const roleSchema = z.enum(ROLES);
 export type Role = z.infer<typeof roleSchema>;
 
-/** Exigence d'accès déclarée par chaque route de l'API. */
-export type RequiredRole = Role | 'public';
+/**
+ * Exigence d'accès déclarée par chaque route de l'API :
+ * un rôle précis, `authenticated` (n'importe quel rôle) ou `public` (aucune exigence).
+ */
+export type RequiredRole = Role | 'authenticated' | 'public';
