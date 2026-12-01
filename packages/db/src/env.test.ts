@@ -25,6 +25,29 @@ describe('parseDatabaseEnv', () => {
   });
 });
 
+describe('URL avec un mot de passe non encodé', () => {
+  it.each([
+    ['#', 'postgresql://postgres.ref:Zx9#Qw@pooler.exemple.test:5432/postgres'],
+    ['/', 'postgresql://postgres.ref:Zx9/Qw@pooler.exemple.test:5432/postgres'],
+    ['?', 'postgresql://postgres.ref:Zx9?Qw@pooler.exemple.test:5432/postgres'],
+    ['%', 'postgresql://postgres.ref:Zx9%Qw@pooler.exemple.test:5432/postgres'],
+  ])('refuse un « %s » brut, sans afficher la valeur', (_char, url) => {
+    let message = '';
+    try {
+      parseDatabaseEnv({ DATABASE_URL: url });
+    } catch (error) {
+      message = (error as Error).message;
+    }
+    expect(message).toMatch(/DATABASE_URL : URL illisible : encodez les caractères spéciaux du mot de passe/);
+    expect(message).not.toContain('Zx9');
+  });
+
+  it('accepte le même mot de passe encodé', () => {
+    const url = 'postgresql://postgres.ref:Zx9%23%2F%3F%25Qw@pooler.exemple.test:5432/postgres';
+    expect(parseMigrationsUrl({ DATABASE_URL_MIGRATIONS: url })).toBe(url);
+  });
+});
+
 describe('parseMigrationsUrl', () => {
   it('préfère DATABASE_URL_MIGRATIONS, sans exiger DATABASE_URL', () => {
     expect(parseMigrationsUrl({ DATABASE_URL_MIGRATIONS: LOCAL_URL })).toBe(LOCAL_URL);

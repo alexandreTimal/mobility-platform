@@ -95,3 +95,7 @@ Le format ci-dessus est vérifié par un schéma Zod, dans [`packages/db/src/des
 - l'unicité des `id` et des `wikidata_id`.
 
 Ce test ne vérifie pas que les valeurs sont justes. Ce contrôle a été fait à la collecte (voir la méthode).
+
+## En base
+
+Le seed (`pnpm db:seed`) charge ces fichiers dans la table `destinations`. La correspondance champ par champ, le caractère réel ou fictif de chaque colonne et les colonnes de fiche à venir (#12) sont décrits dans le [dictionnaire des champs](../docs/technique/modele-donnees.md#destinations).

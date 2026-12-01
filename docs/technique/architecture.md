@@ -267,13 +267,15 @@ Secrets GitHub attendus : `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`, 
 
 ### Entités principales
 
+Le modèle complet (chaque table, chaque champ, son caractère réel ou fictif, sa source et son écrivain) est dans [`modele-donnees.md`](modele-donnees.md).
+
 ```mermaid
 erDiagram
   PROFILE ||--o| STUDENT : "est (rôle student)"
   STUDENT ||--o{ WISH : "classe (1 à 5)"
   DESTINATION ||--o{ WISH : "est visée par"
   DESTINATION ||--o{ PHOTO : "illustrée par"
-  CRITERION ||..o{ STUDENT : "valeur dans attributes"
+  CRITERION ||..o{ STUDENT : "colonne ou clé de attributes"
   CONFIG_VERSION ||--o{ RUN : "utilisée par"
   RUN ||--o{ ASSIGNMENT : "produit"
   STUDENT ||--o{ ASSIGNMENT : "reçoit"

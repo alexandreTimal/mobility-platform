@@ -20,6 +20,7 @@
     "db:migrate": "pnpm --filter @mobility/db run migrate",
     "db:generate": "pnpm --filter @mobility/db run generate",
     "db:seed": "pnpm --filter @mobility/db run seed",
+    "db:reset": "pnpm --filter @mobility/db run reset",
     "data:students": "pnpm --filter @mobility/generator run generate"
   },
   "devDependencies": {
