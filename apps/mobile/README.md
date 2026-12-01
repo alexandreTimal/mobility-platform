@@ -2,7 +2,7 @@
 
 Application **Android** de la plateforme de mobilité, développée avec **Expo**. Elle couvre l'espace étudiant : catalogue, fiches, carte, vœux, résultat et explication.
 
-> Ce dossier n'est pas encore initialisé. Ce README liste **ce qui est déjà fixé** pour tout le projet et **les choix qui restent à faire par Ethan**, responsable du mobile.
+> L'app est initialisée (Expo SDK 58, Expo Router, `StyleSheet` + tokens : [ADR-0013](../../docs/adr/0013-mobile-styles-navigation.md)). Ce README liste **ce qui est déjà fixé** pour tout le projet, **la procédure de lancement** et **les choix qui restent à faire par Ethan**, responsable du mobile.
 
 ## Ce qui est déjà fixé
 
@@ -23,9 +23,37 @@ Ces règles viennent du sujet ou de l'[architecture commune](../../docs/techniqu
 | CI/CD | Chaque PR lance le lint, les types, les tests mobiles et l'export du bundle Android. Chaque merge sur `main` produit un **APK installable en artefact** du pipeline |
 | Secrets | Uniquement dans les secrets GitHub et un `.env` local (jamais commité) |
 
+## Lancer l'app sur un émulateur Android
+
+Prérequis : Node ≥ 24.3, pnpm 12 (voir le README racine), le SDK Android (Android Studio ou ses outils en ligne de commande), un appareil virtuel (AVD) Android 15 (API 35) avec Google Play, et la variable `ANDROID_HOME` (par exemple `~/Android/Sdk`) avec `emulator` et `platform-tools` dans le `PATH`.
+
+```bash
+pnpm install                         # à la racine du dépôt
+emulator -avd Medium_Phone_API_35    # nom de votre AVD ; `emulator -list-avds` pour les lister
+pnpm --filter @mobility/mobile android
+```
+
+Attendez l'écran d'accueil d'Android avant de lancer la dernière commande : si Expo ouvre l'émulateur lui-même, il interroge ADB trop tôt et échoue (`Expo stopped waiting for the ADB package query operation to finish`), ce qui laisse un écran noir. Si l'erreur persiste alors que l'émulateur est démarré, relancez ADB (`adb kill-server && adb devices`, l'appareil doit apparaître en `device`).
+
+La dernière commande démarre Metro et ouvre l'app dans l'émulateur. Sur Linux, l'accélération matérielle (KVM) doit être accessible à votre utilisateur. Dans l'émulateur, `10.0.2.2` désigne le PC hôte (utile pour joindre l'API locale, `http://10.0.2.2:3000`).
+
+## Tests
+
+```bash
+pnpm --filter @mobility/mobile test    # Jest (preset jest-expo) + React Native Testing Library
+```
+
+Les tests sont à côté du code (`*.test.tsx`) et interrogent les écrans par **rôle et libellé accessibles** (`getByRole`, `getByLabelText`), comme l'exige AD-11. Ils sont aussi lancés par `pnpm test` à la racine.
+
+## Icône de l'app
+
+Les PNG de `assets/` (icône, premier plan et calque monochrome de l'icône adaptative, fond `#00353f`) sont rendus en 1024 × 1024 à partir des SVG de la charte dans `packages/shared/assets/logos/` (`isthme-icone-app`, `isthme-icone-android-avant-plan`, `isthme-icone-android-monochrome`). Si le logo change, les régénérer depuis ces SVG.
+
+Vérifications sans émulateur : `pnpm --filter @mobility/mobile typecheck` et `pnpm --filter @mobility/mobile exec expo export --platform android` (bundle de production).
+
 ## Choix à faire
 
-Pour chaque point : choisis, puis note ta décision dans un ADR (`docs/adr/`, à partir du numéro 0013, avec le modèle `0000-modele.md`) avec le contexte, les options, le choix et les conséquences. Les recommandations sont des suggestions, pas des obligations.
+Pour chaque point : choisis, puis note ta décision dans un ADR (`docs/adr/`, à partir du numéro 0014, avec le modèle `0000-modele.md`) avec le contexte, les options, le choix et les conséquences. Les recommandations sont des suggestions, pas des obligations.
 
 ### 1. Build de l'APK en CI
 
@@ -35,6 +63,8 @@ Pour chaque point : choisis, puis note ta décision dans un ADR (`docs/adr/`, à
 | **EAS Build** (service Expo) | Simple à configurer, signature gérée | Quota gratuit mensuel limité, file d'attente lente : un build à chaque merge risque de l'épuiser |
 
 ### 2. Styles
+
+**Décidé : `StyleSheet` + tokens** ([ADR-0013](../../docs/adr/0013-mobile-styles-navigation.md)). Le tableau ci-dessous garde les options étudiées.
 
 | Option | Pour | Contre |
 |---|---|---|
@@ -71,6 +101,5 @@ Suggestion : catalogue lisible hors connexion, **saisie des vœux uniquement en 
 
 ## Prochaines étapes
 
-1. Prendre les décisions ci-dessus et les consigner en ADR.
-2. Initialiser l'app : issue #18.
-3. Documenter ici le lancement sur émulateur Android (exigé par le sujet), pour qu'un nouvel arrivant puisse le faire en moins de 15 minutes.
+1. Prendre les décisions restantes ci-dessus (build de l'APK, hors connexion, notifications, carte, tests) et les consigner en ADR.
+2. Brancher le client API et l'authentification (issue #18), puis l'espace étudiant (#28).
