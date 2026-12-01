@@ -1,3 +1,4 @@
+import { findProfile, getDb } from '@mobility/db';
 import type { RequiredRole, Role } from '@mobility/shared';
 import { type AuthorizeResult, authorize, type SessionClaims } from './authorize';
 import { createBearerSupabaseClient, createCookieSupabaseClient } from './supabase';
@@ -35,13 +36,10 @@ async function getClaimsFromRequest(request: Request): Promise<SessionClaims | n
   return toClaims(data.claims, 'cookie');
 }
 
-/**
- * Lecture du rôle en base. La table `profiles` n'existe pas encore (#8) :
- * aucun rôle ne peut être lu, toute route non publique répond donc 403.
- * TODO(#8) : remplacer par une requête `packages/db` sur `profiles`.
- */
-async function getRoleFromDatabase(_userId: string): Promise<Role | null> {
-  return null;
+/** Lecture du rôle dans la table `profiles` (AD-5) : null si aucun profil. */
+async function getRoleFromDatabase(userId: string): Promise<Role | null> {
+  const profile = await findProfile(getDb(), userId);
+  return profile?.role ?? null;
 }
 
 /**

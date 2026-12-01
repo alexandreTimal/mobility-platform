@@ -9,4 +9,5 @@ export {
   validateDestinations,
 } from './destinations';
 export { type DatabaseEnv, parseDatabaseEnv } from './env';
+export { findProfile, type Profile } from './profiles';
 export * as schema from './schema';
