@@ -1,0 +1,168 @@
+/* Composants .is-* de la charte Isthme. Spécifications : docs/charte/composants.md.
+   Uniquement des tokens de @mobility/shared/design/theme.css : aucune couleur ni taille codée en dur. */
+
+@layer components {
+  /* BandeauPedagogique : mention obligatoire en haut de chaque écran, jamais masquable. */
+  .is-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 2);
+    min-height: var(--spacing-banner-height);
+    padding: calc(var(--spacing) * 1) calc(var(--spacing) * 4);
+    background: var(--color-accent-fond);
+    color: var(--color-texte);
+    border-bottom: 1px solid var(--color-accent);
+  }
+  .is-banner__text {
+    font-size: var(--text-libelle);
+    line-height: var(--text-libelle--line-height);
+    font-weight: var(--text-libelle--font-weight);
+  }
+
+  /* Bouton : libellé verbal, cible ≥ target-min, un seul primaire par zone. */
+  .is-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 2);
+    min-height: var(--spacing-target-min);
+    min-width: var(--spacing-target-min);
+    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    font: inherit;
+    font-size: var(--text-libelle);
+    font-weight: var(--text-libelle--font-weight);
+    cursor: pointer;
+    transition:
+      background-color var(--duree-rapide) var(--ease-standard),
+      color var(--duree-rapide) var(--ease-standard);
+  }
+  .is-btn svg {
+    flex: none;
+  }
+  .is-btn--primary {
+    background: var(--color-action);
+    color: var(--color-texte-sur-action);
+  }
+  .is-btn--primary:hover:not(:disabled) {
+    background: var(--color-action-survol);
+  }
+  .is-btn--secondary {
+    background: transparent;
+    border-color: var(--color-action);
+    color: var(--color-action);
+  }
+  .is-btn--secondary:hover:not(:disabled) {
+    background: var(--color-selection);
+  }
+  .is-btn--tertiary {
+    background: transparent;
+    color: var(--color-action);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .is-btn--tertiary:hover:not(:disabled) {
+    color: var(--color-action-survol);
+  }
+  .is-btn--danger {
+    background: transparent;
+    border-color: var(--color-erreur-texte);
+    color: var(--color-erreur-texte);
+  }
+  .is-btn--danger:hover:not(:disabled) {
+    background: var(--color-erreur-fond);
+  }
+  .is-btn:disabled,
+  .is-btn[aria-disabled="true"] {
+    background: var(--color-surface-alt);
+    border-color: transparent;
+    color: var(--color-texte-desactive);
+    text-decoration: none;
+    cursor: not-allowed;
+  }
+
+  /* BadgeEtat : toujours icône + libellé + couleur ; jamais cliquable. */
+  .is-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--spacing) * 1);
+    padding: calc(var(--spacing) * 0.5) calc(var(--spacing) * 2);
+    border: 1px solid;
+    border-radius: var(--radius-pill);
+    font-size: var(--text-petit);
+    line-height: var(--text-petit--line-height);
+    font-weight: 600;
+  }
+  .is-badge svg {
+    flex: none;
+  }
+  .is-badge--succes {
+    background: var(--color-succes-fond);
+    color: var(--color-succes-texte);
+    border-color: var(--color-succes-bordure);
+  }
+  .is-badge--alerte {
+    background: var(--color-alerte-fond);
+    color: var(--color-alerte-texte);
+    border-color: var(--color-alerte-bordure);
+  }
+  .is-badge--erreur {
+    background: var(--color-erreur-fond);
+    color: var(--color-erreur-texte);
+    border-color: var(--color-erreur-bordure);
+  }
+  .is-badge--info {
+    background: var(--color-info-fond);
+    color: var(--color-info-texte);
+    border-color: var(--color-info-bordure);
+  }
+  .is-badge--neutre {
+    background: var(--color-surface-alt);
+    color: var(--color-texte-secondaire);
+    border-color: var(--color-bordure);
+  }
+
+  /* ChampTexte : libellé visible relié au champ, aide et erreur reliées par aria-describedby. */
+  .is-field {
+    display: grid;
+    gap: calc(var(--spacing) * 1);
+  }
+  .is-field__label {
+    font-size: var(--text-libelle);
+    line-height: var(--text-libelle--line-height);
+    font-weight: var(--text-libelle--font-weight);
+  }
+  .is-field__help {
+    margin: 0;
+    font-size: var(--text-petit);
+    line-height: var(--text-petit--line-height);
+    color: var(--color-texte-secondaire);
+  }
+  .is-field__input {
+    min-height: var(--spacing-target-min);
+    padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+    border: 1px solid var(--color-bordure);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-texte);
+    font: inherit;
+  }
+  .is-field__input[aria-invalid="true"] {
+    border: 2px solid var(--color-erreur-texte);
+  }
+  .is-error {
+    display: flex;
+    align-items: start;
+    gap: calc(var(--spacing) * 1);
+    margin: 0;
+    font-size: var(--text-petit);
+    line-height: var(--text-petit--line-height);
+    color: var(--color-erreur-texte);
+  }
+  .is-error svg {
+    flex: none;
+    margin-top: 2px;
+  }
+}

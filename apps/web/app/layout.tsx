@@ -1,7 +1,7 @@
-import { FICTIONAL_PARTNERSHIPS_NOTICE } from '@mobility/shared';
 import type { Metadata } from 'next';
 import { Source_Sans_3, Source_Serif_4 } from 'next/font/google';
 import type { ReactNode } from 'react';
+import { PedagogicalBanner } from '@/components/ui';
 import './globals.css';
 
 // Polices de la charte Isthme (licence OFL), servies par Next.js depuis le domaine du site.
@@ -17,10 +17,9 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang="fr" className={`${sourceSans.variable} ${sourceSerif.variable}`}>
       <body>
+        {/* Mention obligatoire sur chaque écran (AD-10), portée par la mise en page commune. */}
+        <PedagogicalBanner />
         {children}
-        <footer className="mx-auto max-w-2xl px-4 py-6">
-          <p>{FICTIONAL_PARTNERSHIPS_NOTICE}</p>
-        </footer>
       </body>
     </html>
   );
