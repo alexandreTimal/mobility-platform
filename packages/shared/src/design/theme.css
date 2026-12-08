@@ -163,6 +163,12 @@
   --ease-entree: cubic-bezier(0, 0, 0, 1);
   --ease-sortie: cubic-bezier(0.3, 0, 1, 1);
   --spacing: 4px; /* space-N du design system = utilitaires p-N, gap-N… */
+  /* Tailles (tokens.json, « size ») : cibles cliquables, bandeau, contenu, photos. */
+  --spacing-target-min: 44px;
+  --spacing-target-gap: 8px;
+  --spacing-banner-height: 36px;
+  --container-content: 1200px;
+  --aspect-photo: 3 / 2;
 }
 
 /* Thème sombre : choix explicite de l'utilisateur */
