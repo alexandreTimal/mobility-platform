@@ -49,6 +49,10 @@ Les tests sont à côté du code (`*.test.tsx`) et interrogent les écrans par *
 
 Les PNG de `assets/` (icône, premier plan et calque monochrome de l'icône adaptative, fond `#00353f`) sont rendus en 1024 × 1024 à partir des SVG de la charte dans `packages/shared/assets/logos/` (`isthme-icone-app`, `isthme-icone-android-avant-plan`, `isthme-icone-android-monochrome`). Si le logo change, les régénérer depuis ces SVG.
 
+## Logo de l'accueil
+
+`assets/logo-clair*.png` et `assets/logo-sombre*.png` (160 dp de large, densités 1x à 3x) sont rendus à partir de `isthme-logo-empile.svg` et `isthme-logo-empile-blanc.svg`. Des images évitent d'ajouter une dépendance SVG ; si le logo change, les régénérer.
+
 Vérifications sans émulateur : `pnpm --filter @mobility/mobile typecheck` et `pnpm --filter @mobility/mobile exec expo export --platform android` (bundle de production).
 
 ## Choix à faire
