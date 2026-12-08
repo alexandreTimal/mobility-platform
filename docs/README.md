@@ -8,7 +8,7 @@ Toute la documentation est en français, versionnée ici en Markdown.
 |---|---|
 | [Architecture](technique/architecture.md) | Règles du projet (AD-1…), conventions, stack, structure, environnements |
 | [Décisions (ADR)](adr/README.md) | Contexte, options et justification de chaque choix |
-| Modèle de données | À venir (#8) |
+| [Modèle de données](technique/modele-donnees.md) | Diagramme entité-association, dictionnaire des champs (réel/fictif, source, écrivain), règles du seed (#8) |
 | Moteur de règles, algorithmes | À venir (#21, #23) |
 | API (OpenAPI) | À venir (#14) |
 | Données et sources | [`data/README.md`](../data/README.md), à compléter (#9, #12, #13) |

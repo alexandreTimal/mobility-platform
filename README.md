@@ -64,6 +64,8 @@ pnpm typecheck                             # vérification des types
 pnpm build                                 # build de production du web
 ```
 
+Les tests d'intégration de `@mobility/db` (seed et contraintes de la base) demandent Supabase local démarré et migré (`pnpm bootstrap`, ou `pnpm db:start && pnpm db:migrate`). Sinon ils sont ignorés, et la raison est indiquée dans leur titre (en CI, ils échouent).
+
 ## Lint et format
 
 ```bash
@@ -75,7 +77,7 @@ Biome ([`biome.json`](biome.json)) couvre le TypeScript, le JavaScript, le JSON 
 
 ## Intégration continue
 
-Chaque PR vers `main` (et chaque push sur `main`) lance le workflow [`ci.yml`](.github/workflows/ci.yml) : `pnpm lint`, `pnpm typecheck`, `pnpm test` et `pnpm build`, dans un seul check nommé `ci`. Une PR dont le check est rouge ne peut pas être mergée. Pour reproduire la CI en local : `pnpm install --frozen-lockfile && pnpm lint && pnpm typecheck && pnpm test && pnpm build` (aucune base ni `.env` n'est nécessaire).
+Chaque PR vers `main` (et chaque push sur `main`) lance le workflow [`ci.yml`](.github/workflows/ci.yml) : `pnpm lint`, `pnpm typecheck`, `pnpm test` (sur un Supabase local démarré et migré dans le job) et `pnpm build`, dans un seul check nommé `ci`. Une PR dont le check est rouge ne peut pas être mergée. Pour reproduire la CI en local : `pnpm install --frozen-lockfile && pnpm lint && pnpm typecheck && pnpm test && pnpm build` (sans `.env` ; les tests d'intégration de `@mobility/db` demandent en plus `pnpm db:start && pnpm db:migrate` avec `DATABASE_URL` défini, comme dans la CI).
 
 ## Structure du dépôt
 
@@ -145,6 +147,7 @@ Conformément à la charte IONIS, nous déclarons ici chaque usage significatif 
 | CI : workflow GitHub Actions `ci.yml` (issue #6) | Claude Code | Rédaction du workflow et des mises à jour de doc associées | Étapes rejouées en local sans `.env`, workflow validé par actionlint, SHA des actions vérifiés via l'API GitHub, run de la PR vert, relecture humaine en PR |
 | Application mobile : initialisation Expo, thème et tests (issue #18) | Claude Code | Initialisation du projet Expo dans le monorepo, intégration des tokens de la charte, composants de base, icône d'application, tests Jest, ADR-0013 et procédure émulateur | Tests Jest + React Native Testing Library (dont un contrôle de mutation), types, lint et export du bundle Android passés, application lancée sur émulateur, relecture humaine en PR |
 | Charte graphique Isthme (issue #7) | Claude Design, Claude Code | Proposition du nom, du logo, des tokens (couleurs, typographie, espacements), des règles de rédaction et des spécifications de composants, à partir d'un cahier des charges rédigé par l'équipe ; intégration des tokens au dépôt | Contrastes WCAG AA recalculés par un test automatique sur toutes les paires texte/fond des deux thèmes, concordance des tokens web et mobile testée, absence de mention d'une école existante vérifiée dans l'export et nom recherché sur le web (aucune école « Isthme » trouvée), relecture humaine en PR |
+| Modèle de données, migration, seed et dictionnaire des champs (issue #8) | Claude Code (BMad) | Spec, schéma Drizzle, seed, tests unitaires et d'intégration, `docs/technique/modele-donnees.md` ; revue par trois relecteurs IA indépendants | Spec validée par l'humain, contraintes vérifiées par des tests de refus sur la base, seed relancé sur base locale (comptes stables), décisions arbitrées par l'humain (vœux vidés), relecture humaine en PR |
 
 ## Contribuer
 

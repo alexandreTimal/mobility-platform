@@ -2,7 +2,7 @@
 
 Instructions partagées pour Claude Code (et tout assistant IA) sur ce dépôt. Ce fichier est **versionné et commun au groupe** : les préférences personnelles vont dans `CLAUDE.local.md` (ignoré par git).
 
-> Statut : socle du monorepo en place (#2) : `apps/web`, `packages/shared`, `packages/db`, Supabase local ; lint, format et hooks git en place (#4 : Biome, Lefthook, commitlint) ; CI de PR en place (#6 : `.github/workflows/ci.yml`, check `ci`) ; pas encore de modèle de données (#8) ; app mobile initialisée (#18, `apps/mobile`, Expo), client API et authentification à venir. **Les règles AD-1 à AD-16 de [`docs/technique/architecture.md`](docs/technique/architecture.md) font foi** (stack, arborescence, conventions de code) ; les justifications sont dans [`docs/adr/`](docs/adr/README.md). BMad est obligatoire (installé par `pnpm bootstrap`) ; pour s'orienter, utiliser `/mobility-help`. Les commandes du projet sont en §11.
+> Statut : socle du monorepo en place (#2) : `apps/web`, `packages/shared`, `packages/db`, Supabase local ; lint, format et hooks git en place (#4 : Biome, Lefthook, commitlint) ; CI de PR en place (#6 : `.github/workflows/ci.yml`, check `ci`) ; modèle de données et seed en place (#8 : [`docs/technique/modele-donnees.md`](docs/technique/modele-donnees.md)) ; app mobile initialisée (#18, `apps/mobile`, Expo), client API et authentification à venir. **Les règles AD-1 à AD-16 de [`docs/technique/architecture.md`](docs/technique/architecture.md) font foi** (stack, arborescence, conventions de code) ; les justifications sont dans [`docs/adr/`](docs/adr/README.md). BMad est obligatoire (installé par `pnpm bootstrap`) ; pour s'orienter, utiliser `/mobility-help`. Les commandes du projet sont en §11.
 
 ## 1. Le projet en bref
 
