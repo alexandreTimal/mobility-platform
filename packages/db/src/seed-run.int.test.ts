@@ -7,7 +7,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { count, eq, type SQL, sql } from 'drizzle-orm';
+import { count, eq, isNull, type SQL, sql } from 'drizzle-orm';
 import type { PgTable } from 'drizzle-orm/pg-core';
 import { drizzle } from 'drizzle-orm/postgres-js';
 import postgres from 'postgres';
@@ -313,7 +313,15 @@ describe.skipIf(!db)(`contraintes de la base (transaction annulée)${SKIPPED}`, 
     () =>
       inRollback(async (tx) => {
         await runSeed(tx);
-        const [a, b] = await tx.select({ id: students.id }).from(students).orderBy(students.externalId).limit(2);
+        // Les comptes de démo (seed-accounts) lient un profil aux premiers étudiants : on teste
+        // les contraintes sur des étudiants sans profil, pour rester valide sur une base seedée.
+        const [a, b] = await tx
+          .select({ id: students.id })
+          .from(students)
+          .leftJoin(profiles, eq(profiles.studentId, students.id))
+          .where(isNull(profiles.id))
+          .orderBy(students.externalId)
+          .limit(2);
         const [d1, d2] = await tx
           .select({ id: destinations.id })
           .from(destinations)

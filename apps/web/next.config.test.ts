@@ -9,6 +9,9 @@ describe('next.config', () => {
     const headers = Object.fromEntries((all?.headers ?? []).map(({ key, value }) => [key, value]));
 
     expect(headers['Content-Security-Policy']).toContain("frame-ancestors 'none'");
+    expect(headers['Content-Security-Policy']).toContain("default-src 'self'");
+    expect(headers['Content-Security-Policy']).toContain("object-src 'none'");
+    expect(headers['Content-Security-Policy']).toContain('connect-src ');
     expect(headers).toMatchObject({
       'X-Content-Type-Options': 'nosniff',
       'X-Frame-Options': 'DENY',
