@@ -4,6 +4,8 @@ packages:
 allowBuilds:
   esbuild: true
   lefthook: true
+  # Surveillance native optionnelle de Jest (mobile) : inutile, Jest retombe sur le parcours Node.
+  "@parcel/watcher": false
 # Versions imposées par la Stack (docs/technique/architecture.md) publiées depuis moins que
 # l'âge minimal de publication exigé par pnpm : exclues de ce contrôle. Ces lignes peuvent
 # être retirées dès que ces versions ont dépassé ce délai.
