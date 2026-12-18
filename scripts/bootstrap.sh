@@ -110,6 +110,7 @@ set_env DATABASE_URL_MIGRATIONS "$DB_URL"
 set_env NEXT_PUBLIC_SUPABASE_URL "$API_URL"
 set_env NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY "$PUBLISHABLE_KEY"
 set_env SUPABASE_SECRET_KEY "$SECRET_KEY"
+set_env MOBILE_API_URL "http://localhost:3000"
 echo "  ✓ URL et clés locales reportées dans .env"
 
 # --- 6. Migrations et données de démo ---------------------------------------

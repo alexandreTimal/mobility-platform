@@ -2,7 +2,7 @@
 
 Application **Android** de la plateforme de mobilité, développée avec **Expo**. Elle couvre l'espace étudiant : catalogue, fiches, carte, vœux, résultat et explication.
 
-> L'app est initialisée (Expo SDK 58, Expo Router, `StyleSheet` + tokens : [ADR-0013](../../docs/adr/0013-mobile-styles-navigation.md)). Ce README liste **ce qui est déjà fixé** pour tout le projet, **la procédure de lancement** et **les choix qui restent à faire par Ethan**, responsable du mobile.
+> L'app est initialisée (Expo SDK 58, Expo Router, `StyleSheet` + tokens : [ADR-0013](../../docs/adr/0013-mobile-styles-navigation.md)) et se connecte à l'API ([ADR-0014](../../docs/adr/0014-mobile-jeton-et-configuration.md)). Ce README liste **ce qui est déjà fixé** pour tout le projet, **la procédure de lancement** et **les choix qui restent à faire par Ethan**, responsable du mobile.
 
 ## Ce qui est déjà fixé
 
@@ -35,7 +35,29 @@ pnpm --filter @mobility/mobile android
 
 Attendez l'écran d'accueil d'Android avant de lancer la dernière commande : si Expo ouvre l'émulateur lui-même, il interroge ADB trop tôt et échoue (`Expo stopped waiting for the ADB package query operation to finish`), ce qui laisse un écran noir. Si l'erreur persiste alors que l'émulateur est démarré, relancez ADB (`adb kill-server && adb devices`, l'appareil doit apparaître en `device`).
 
-La dernière commande démarre Metro et ouvre l'app dans l'émulateur. Sur Linux, l'accélération matérielle (KVM) doit être accessible à votre utilisateur. Dans l'émulateur, `10.0.2.2` désigne le PC hôte (utile pour joindre l'API locale, `http://10.0.2.2:3000`).
+La dernière commande démarre Metro et ouvre l'app dans l'émulateur. Sur Linux, l'accélération matérielle (KVM) doit être accessible à votre utilisateur. Pour que l'émulateur joigne l'API et Supabase qui tournent sur votre PC, voir « Configuration et connexion » ci-dessous.
+
+## Configuration et connexion
+
+L'app lit le **`.env` unique de la racine** (`app.config.ts` le charge, voir [ADR-0014](../../docs/adr/0014-mobile-jeton-et-configuration.md)). Elle utilise trois variables, toutes publiques :
+
+| Variable | Rôle |
+|---|---|
+| `MOBILE_API_URL` | URL de l'API de la plateforme (`http://localhost:3000` en local) |
+| `NEXT_PUBLIC_SUPABASE_URL` | URL de Supabase, pour l'authentification seulement (AD-4) |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Clé publique `sb_publishable_…` : jamais de clé secrète dans l'app |
+
+`pnpm bootstrap` crée le `.env` et renseigne ces trois variables pour l'environnement local. Si une variable manque, l'app affiche « Configuration manquante » avec son nom. **Après toute modification du `.env`, relancez Metro** (`pnpm --filter @mobility/mobile android`).
+
+Avec le web lancé (`pnpm dev`) et l'émulateur démarré, redirigez les ports de l'émulateur vers votre PC pour que `localhost` y fonctionne comme sur le web :
+
+```bash
+adb reverse tcp:3000 tcp:3000      # l'API
+adb reverse tcp:54421 tcp:54421    # Supabase local
+adb reverse tcp:8081 tcp:8081      # Metro
+```
+
+Comptes de démo (créés par `pnpm db:seed`) : `etu-0001@etudiants.example` et `etu-0002@etudiants.example` (étudiants), mot de passe `isthme-demo-2027` (données fictives, jamais utilisées en ligne). La session est conservée dans le stockage sécurisé : elle survit à un redémarrage de l'app.
 
 ## Tests
 
@@ -100,10 +122,10 @@ Suggestion : catalogue lisible hors connexion, **saisie des vœux uniquement en 
 
 - **Navigation** : Expo Router (fourni par défaut) ou React Navigation.
 - **Carte** : `react-native-maps` ou une alternative (MapLibre…). Les points doivent rester accessibles à TalkBack, avec une vue liste équivalente.
-- **Stockage du jeton** : `expo-secure-store` est recommandé pour un jeton d'authentification.
+- **Stockage du jeton** : décidé, `expo-secure-store` avec découpage ([ADR-0014](../../docs/adr/0014-mobile-jeton-et-configuration.md)).
 - **Outils de test** : Jest + React Native Testing Library, ou équivalent.
 
 ## Prochaines étapes
 
 1. Prendre les décisions restantes ci-dessus (build de l'APK, hors connexion, notifications, carte, tests) et les consigner en ADR.
-2. Brancher le client API et l'authentification (issue #18), puis l'espace étudiant (#28).
+2. Construire l'espace étudiant (#28) sur le client API et l'authentification déjà en place (`src/api`, `src/auth`).
