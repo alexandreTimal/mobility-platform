@@ -7,7 +7,7 @@ type Variant = keyof typeof typography;
 
 type Props = {
   variant?: Variant;
-  color?: 'texte' | 'texte-secondaire';
+  color?: 'texte' | 'texte-secondaire' | 'texte-sur-action' | 'erreur-texte';
   // Un titre est annoncé comme tel par TalkBack.
   heading?: boolean;
   style?: TextStyle;

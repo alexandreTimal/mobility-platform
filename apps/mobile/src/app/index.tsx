@@ -1,5 +1,5 @@
-import { Home } from '@/screens/home';
+import { Entry } from '@/screens/entry';
 
 export default function HomeRoute() {
-  return <Home />;
+  return <Entry />;
 }
