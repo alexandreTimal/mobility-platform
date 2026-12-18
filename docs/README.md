@@ -10,7 +10,7 @@ Toute la documentation est en français, versionnée ici en Markdown.
 | [Décisions (ADR)](adr/README.md) | Contexte, options et justification de chaque choix |
 | [Modèle de données](technique/modele-donnees.md) | Diagramme entité-association, dictionnaire des champs (réel/fictif, source, écrivain), règles du seed (#8) |
 | Moteur de règles, algorithmes | À venir (#21, #23) |
-| API (OpenAPI) | À venir (#14) |
+| [API — catalogue, fiches, vœux](technique/api.md) | Endpoints `/api/v1` : filtres, fiche, vœux (GET/PUT, `If-Match`, campagne) + OpenAPI généré (#14) |
 | Données et sources | [`data/README.md`](../data/README.md), à compléter (#9, #12, #13) |
 | Générateur d'étudiants fictifs | [`packages/generator/README.md`](../packages/generator/README.md) : modèle, paramètres, scénarios (#10) |
 | Application mobile | [`apps/mobile/README.md`](../apps/mobile/README.md) |

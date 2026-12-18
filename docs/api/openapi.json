@@ -1,0 +1,1004 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Isthme · API Mobilité",
+    "version": "1.0.0",
+    "description": "Plateforme de mobilité internationale (partenariats fictifs). Contrat généré depuis les schémas Zod (AD-2)."
+  },
+  "servers": [
+    {
+      "url": "/api/v1"
+    }
+  ],
+  "tags": [
+    {
+      "name": "catalogue"
+    },
+    {
+      "name": "vœux"
+    },
+    {
+      "name": "meta"
+    }
+  ],
+  "paths": {
+    "/destinations": {
+      "get": {
+        "tags": ["catalogue"],
+        "summary": "Catalogue des destinations",
+        "description": "Liste paginée et filtrable (continent, pays, langue, niveau d’anglais, coût de la vie).",
+        "parameters": [
+          {
+            "name": "continent",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "string",
+              "enum": ["europe", "asia", "north-america", "africa", "south-america", "oceania"]
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "countryCode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "englishLevel",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "string",
+              "enum": ["A2", "B1", "B2", "C1", "C2"]
+            }
+          },
+          {
+            "name": "maxCostOfLiving",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Liste filtrée et paginée.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/destinationList"
+                },
+                "example": {
+                  "items": [],
+                  "total": 0,
+                  "limit": 50,
+                  "offset": 0
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Filtres invalides.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/destinations/{slug}": {
+      "get": {
+        "tags": ["catalogue"],
+        "summary": "Fiche d’une destination",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Fiche complète (colonnes de fiche nulles tant que #12 non fait).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/destinationDetail"
+                },
+                "example": {
+                  "slug": "example-university"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Destination introuvable.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/me/wishes": {
+      "get": {
+        "tags": ["vœux"],
+        "summary": "Liste des vœux de l’étudiant connecté",
+        "security": [
+          {
+            "cookieAuth": []
+          },
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Vœux ordonnés + version courante.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/wishesResponse"
+                },
+                "example": {
+                  "version": 1,
+                  "wishes": []
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentification requise.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Accès refusé (rôle non étudiant).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Aucun profil étudiant.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": ["vœux"],
+        "summary": "Remplace la liste des vœux",
+        "description": "Remplace la liste entière (1..5 slugs ordonnés). En-tête `If-Match` = version courante ; 409 WISH_VERSION_CONFLICT si divergente, 409 WISHES_CLOSED si la campagne n’est pas `open`.",
+        "security": [
+          {
+            "cookieAuth": []
+          },
+          {
+            "bearerAuth": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "If-Match",
+            "in": "header",
+            "required": true,
+            "description": "Version courante des vœux (`wishes_version`).",
+            "schema": {
+              "$schema": "https://json-schema.org/draft/2020-12/schema",
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Liste ordonnée de slugs d’universités (ordre = rangs 1..n).",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/replaceWishes"
+              },
+              "example": {
+                "destinationSlugs": ["example-university", "example-other"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Vœux remplacés (nouvelle version).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/wishesResponse"
+                },
+                "example": {
+                  "version": 2,
+                  "wishes": []
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentification requise.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Accès refusé (rôle non étudiant) ou origine CSRF invalide.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflit de version ou campagne fermée.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                },
+                "example": {
+                  "error": {
+                    "code": "WISH_VERSION_CONFLICT",
+                    "message": "La liste a changé.",
+                    "details": {
+                      "currentVersion": 2
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Liste invalide (0..>5, doublon, slug inconnu).",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/error"
+                },
+                "example": {
+                  "error": {
+                    "code": "VALIDATION_ERROR",
+                    "message": "Liste invalide."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "tags": ["meta"],
+        "summary": "Spécification OpenAPI",
+        "description": "Document généré depuis les schémas Zod.",
+        "responses": {
+          "200": {
+            "description": "Document OpenAPI 3.1.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$schema": "https://json-schema.org/draft/2020-12/schema",
+                  "type": "object",
+                  "properties": {},
+                  "additionalProperties": {}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "cookieAuth": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "session"
+      },
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "error": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "enum": [
+                  "UNAUTHORIZED",
+                  "FORBIDDEN",
+                  "INVALID_ORIGIN",
+                  "VALIDATION_ERROR",
+                  "NOT_FOUND",
+                  "INTERNAL_ERROR",
+                  "WISH_VERSION_CONFLICT",
+                  "WISHES_CLOSED"
+                ]
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1
+              },
+              "details": {}
+            },
+            "required": ["code", "message"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["error"],
+        "additionalProperties": false
+      },
+      "destinationSummary": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "nameLocal": {
+            "type": ["string", "null"]
+          },
+          "city": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "countryCode": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "continent": {
+            "type": "string",
+            "enum": ["europe", "asia", "north-america", "africa", "south-america", "oceania"]
+          },
+          "website": {
+            "type": "string",
+            "format": "uri"
+          },
+          "engineeringPrograms": {
+            "type": "string"
+          },
+          "ranking": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "rank": {
+                "type": ["string", "null"]
+              },
+              "tied": {
+                "type": "boolean"
+              },
+              "status": {
+                "type": "string",
+                "enum": ["ranked", "reporter"]
+              },
+              "theName": {
+                "type": ["string", "null"]
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": ["name", "rank", "tied", "status", "theName", "source"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "nameLocal",
+          "city",
+          "country",
+          "countryCode",
+          "continent",
+          "website",
+          "engineeringPrograms",
+          "ranking"
+        ],
+        "additionalProperties": false
+      },
+      "destinationDetail": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "nameLocal": {
+            "type": ["string", "null"]
+          },
+          "city": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "countryCode": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "continent": {
+            "type": "string",
+            "enum": ["europe", "asia", "north-america", "africa", "south-america", "oceania"]
+          },
+          "latitude": {
+            "type": "number"
+          },
+          "longitude": {
+            "type": "number"
+          },
+          "wikidataId": {
+            "type": "string"
+          },
+          "website": {
+            "type": "string",
+            "format": "uri"
+          },
+          "ranking": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "rank": {
+                "type": ["string", "null"]
+              },
+              "tied": {
+                "type": "boolean"
+              },
+              "status": {
+                "type": "string",
+                "enum": ["ranked", "reporter"]
+              },
+              "theName": {
+                "type": ["string", "null"]
+              },
+              "source": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": ["name", "rank", "tied", "status", "theName", "source"],
+            "additionalProperties": false
+          },
+          "engineeringPrograms": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "object",
+            "properties": {
+              "identity": {
+                "type": "string",
+                "format": "uri"
+              },
+              "coordinates": {
+                "type": "string",
+                "format": "uri"
+              },
+              "website": {
+                "type": "string",
+                "format": "uri"
+              },
+              "engineeringPrograms": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": ["identity", "coordinates", "website", "engineeringPrograms"],
+            "additionalProperties": false
+          },
+          "notes": {
+            "type": ["string", "null"]
+          },
+          "seats": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minGpa": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 4
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "minEnglishLevel": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": ["A2", "B1", "B2", "C1", "C2"]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "teachingLanguages": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "durationMonths": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "period": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": ["S1", "S2", "year"]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "tuitionFeesEur": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "description": {
+            "type": ["string", "null"]
+          },
+          "costOfLiving": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "housingEur": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "foodEur": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "transportEur": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "totalMonthlyEur": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "source": {
+                    "type": "string"
+                  }
+                },
+                "required": ["housingEur", "foodEur", "transportEur", "totalMonthlyEur", "source"],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "nameLocal",
+          "city",
+          "country",
+          "countryCode",
+          "continent",
+          "latitude",
+          "longitude",
+          "wikidataId",
+          "website",
+          "ranking",
+          "engineeringPrograms",
+          "sources",
+          "notes",
+          "seats",
+          "minGpa",
+          "minEnglishLevel",
+          "teachingLanguages",
+          "durationMonths",
+          "period",
+          "tuitionFeesEur",
+          "description",
+          "costOfLiving"
+        ],
+        "additionalProperties": false
+      },
+      "destinationList": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "format": "uuid",
+                  "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+                },
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "nameLocal": {
+                  "type": ["string", "null"]
+                },
+                "city": {
+                  "type": "string"
+                },
+                "country": {
+                  "type": "string"
+                },
+                "countryCode": {
+                  "type": "string",
+                  "pattern": "^[A-Z]{2}$"
+                },
+                "continent": {
+                  "type": "string",
+                  "enum": ["europe", "asia", "north-america", "africa", "south-america", "oceania"]
+                },
+                "website": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "engineeringPrograms": {
+                  "type": "string"
+                },
+                "ranking": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "rank": {
+                      "type": ["string", "null"]
+                    },
+                    "tied": {
+                      "type": "boolean"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": ["ranked", "reporter"]
+                    },
+                    "theName": {
+                      "type": ["string", "null"]
+                    },
+                    "source": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  },
+                  "required": ["name", "rank", "tied", "status", "theName", "source"],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "id",
+                "slug",
+                "name",
+                "nameLocal",
+                "city",
+                "country",
+                "countryCode",
+                "continent",
+                "website",
+                "engineeringPrograms",
+                "ranking"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": ["items", "total", "limit", "offset"],
+        "additionalProperties": false
+      },
+      "wishesResponse": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "wishes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "format": "uuid",
+                  "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+                },
+                "rank": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 5
+                },
+                "destination": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "format": "uuid",
+                      "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+                    },
+                    "slug": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "nameLocal": {
+                      "type": ["string", "null"]
+                    },
+                    "city": {
+                      "type": "string"
+                    },
+                    "country": {
+                      "type": "string"
+                    },
+                    "countryCode": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{2}$"
+                    },
+                    "continent": {
+                      "type": "string",
+                      "enum": ["europe", "asia", "north-america", "africa", "south-america", "oceania"]
+                    },
+                    "website": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "engineeringPrograms": {
+                      "type": "string"
+                    },
+                    "ranking": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "rank": {
+                          "type": ["string", "null"]
+                        },
+                        "tied": {
+                          "type": "boolean"
+                        },
+                        "status": {
+                          "type": "string",
+                          "enum": ["ranked", "reporter"]
+                        },
+                        "theName": {
+                          "type": ["string", "null"]
+                        },
+                        "source": {
+                          "type": "string",
+                          "format": "uri"
+                        }
+                      },
+                      "required": ["name", "rank", "tied", "status", "theName", "source"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "slug",
+                    "name",
+                    "nameLocal",
+                    "city",
+                    "country",
+                    "countryCode",
+                    "continent",
+                    "website",
+                    "engineeringPrograms",
+                    "ranking"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": ["id", "rank", "destination"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["version", "wishes"],
+        "additionalProperties": false
+      },
+      "replaceWishes": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "destinationSlugs": {
+            "minItems": 1,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": ["destinationSlugs"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
