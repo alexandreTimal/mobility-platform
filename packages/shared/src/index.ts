@@ -17,3 +17,20 @@ export {
 export { type ApiError, apiError, apiErrorSchema, ERROR_CODES, type ErrorCode, errorCodeSchema } from './errors';
 export { type MeResponse, meResponseSchema } from './me';
 export { type RequiredRole, ROLES, type Role, roleSchema } from './roles';
+export {
+  type Bonus,
+  CEFR_LEVELS,
+  type CefrLevel,
+  type Criterion,
+  type CriterionCatalog,
+  cefrLevelSchema,
+  criterionCatalogSchema,
+  type RuleConfig,
+  type RuleDestination,
+  type RuleStudent,
+  ruleConfigSchema,
+  ruleDestinationSchema,
+  ruleStudentSchema,
+  type Threshold,
+  type Tiebreaker,
+} from './rules';
