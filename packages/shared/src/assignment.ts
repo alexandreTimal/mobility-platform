@@ -70,6 +70,13 @@ export const explanationSchema = z.discriminatedUnion('reason', [
     /** Score du dernier admis ; `null` si la destination n'offre aucune place. */
     lastAdmittedScore: z.number().nullable(),
   }),
+  z.object({
+    /** Algorithmes non stables (Boston) : la destination était déjà pleine au tour examiné. */
+    reason: z.literal('full'),
+    destinationId: z.string(),
+    /** Tour (à partir de 1) où le vœu a été examiné : le rang du vœu. */
+    round: z.int().min(1),
+  }),
 ]);
 export type Explanation = z.infer<typeof explanationSchema>;
 
