@@ -194,12 +194,24 @@ importers:
       '@commitlint/config-conventional':
         specifier: 21.2.4
         version: 21.2.4
+      '@mobility/engine':
+        specifier: workspace:*
+        version: link:packages/engine
+      '@mobility/generator':
+        specifier: workspace:*
+        version: link:packages/generator
+      '@mobility/shared':
+        specifier: workspace:*
+        version: link:packages/shared
       lefthook:
         specifier: 2.2.2
         version: 2.2.2
       supabase:
         specifier: 3.4.0
         version: 3.4.0
+      tsx:
+        specifier: 4.23.15
+        version: 4.23.15
       turbo:
         specifier: 2.11.13
         version: 2.11.13

@@ -21,14 +21,19 @@
     "db:generate": "pnpm --filter @mobility/db run generate",
     "db:seed": "pnpm --filter @mobility/db run seed",
     "db:reset": "pnpm --filter @mobility/db run reset",
-    "data:students": "pnpm --filter @mobility/generator run generate"
+    "data:students": "pnpm --filter @mobility/generator run generate",
+    "data:compare": "tsx scripts/compare-algorithms.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
+    "@mobility/engine": "workspace:*",
+    "@mobility/generator": "workspace:*",
+    "@mobility/shared": "workspace:*",
     "lefthook": "2.2.2",
     "supabase": "3.4.0",
+    "tsx": "4.23.15",
     "turbo": "2.11.13",
     "typescript": "6.0.3"
   }

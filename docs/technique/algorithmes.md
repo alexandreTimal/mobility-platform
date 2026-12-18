@@ -12,6 +12,7 @@ Le résultat donne, pour chaque étudiant, la destination obtenue (ou `null`) et
 |---|---|
 | `ineligible` | Seuil non atteint (`criterion`, `threshold`) |
 | `outranked` | Places prises par des candidats prioritaires (`lastAdmittedScore`, `null` si la destination n'offre aucune place) |
+| `full` | Destination déjà pleine au tour où le vœu a été examiné (`round`), sans que le candidat ait été comparé : propre aux algorithmes non stables (Boston) |
 
 ## Départage
 
@@ -33,20 +34,73 @@ Propriétés :
 
 La stabilité est vérifiée par `findBlockingPairs`, séparément de l'algorithme. Un test l'applique à plusieurs cohortes de 1 000 étudiants.
 
+## Boston (acceptation immédiate)
+
+Tour par tour, un tour par vœu :
+
+1. au tour `r`, chaque étudiant encore sans place propose son `r`-ième vœu (en sautant ceux où il est inéligible) ;
+2. chaque destination accepte **définitivement** les mieux classés parmi les candidats du tour, dans la limite de ses places restantes, et refuse les autres ;
+3. un étudiant admis ne propose plus rien. L'algorithme s'arrête après le dernier vœu.
+
+Propriétés :
+
+- **non stable** : une place prise au tour 1 n'est jamais reprise, même par un étudiant de meilleur score qui n'arrive qu'au tour 2. Un étudiant qui place une destination en second vœu est donc pénalisé : l'algorithme récompense le premier vœu plutôt que le mérite ;
+- **explications** : un vœu refusé à un tour où la destination avait encore des places donne `outranked` ; s'il était déjà pleine, `full` ;
+- **complexité** : au plus 5 tours, chacun triant les candidats par destination, soit `O(k × n log n)` avec `n` étudiants et `k = 5` vœux. Mêmes départages que Gale-Shapley (score, critères de départage de la configuration, tirage seedé).
+
+## Métriques
+
+`computeMetrics(entrée, résultat)` (`packages/engine/src/metrics.ts`) est la seule fonction qui calcule les indicateurs, pour tous les algorithmes :
+
+| Métrique | Définition |
+|---|---|
+| Premiers vœux (%) | Étudiants qui obtiennent leur 1er vœu, sur **tous** les étudiants |
+| Non-affectés (%) | Étudiants sans destination, sur **tous** les étudiants |
+| Rang moyen | Rang du vœu obtenu (1 = premier), sur les **seuls étudiants affectés** |
+| Paires bloquantes | Nombre de paires `(étudiant, destination)` détectées par `findBlockingPairs` ; 0 = affectation stable |
+
+## Comparatif chiffré
+
+```bash
+pnpm data:compare            # graine 2026 ; --seed <entier> pour une autre graine
+```
+
+**Protocole** (`scripts/compare-algorithms.ts`) :
+
+- **Étudiants** : 1 000 étudiants du générateur (`@mobility/generator`, graine 2026) sur les 100 universités de `data/raw`, pour chacun des trois scénarios (`reference`, `destinations-surdemandees`, `cohorte-faible-anglais`).
+- **Règles** : le [moteur de règles](moteur.md) avec la même configuration partout (GPA 60, anglais 25, vie associative 15, départage par GPA).
+- **Destinations** : les places et les seuils ne sont pas encore dans `data/` (issue #12). Le protocole les **déduit du prestige** de l'université (rang THE) : `places = max(2, round(16 − 12 × prestige))`, GPA minimum `2 + 1,5 × prestige` (arrondi au dixième), anglais minimum B2 au-dessus de 0,6 de prestige, B1 au-dessus de 0,3. **Ces valeurs sont des hypothèses fictives de comparaison**, pas des données réelles ; elles donnent 1 358 places. Les chiffres changeront quand #12 fournira les vraies conditions d'accès.
+- **Temps** : médiane de 30 exécutions de l'algorithme seul (après échauffement), sans le calcul des scores.
+
+Résultats du 18/12/2026 (Node 24.22, Intel Core i5-11300H) :
+
+| Scénario | Algorithme | Premiers vœux (%) | Non-affectés (%) | Rang moyen | Paires bloquantes | Temps (ms) |
+|---|---|---|---|---|---|---|
+| reference | Gale-Shapley | 72,7 | 5,1 | 1,36 | 0 | 2,4 |
+| reference | Boston | 74,3 | 5,2 | 1,36 | 29 | 2,6 |
+| destinations-surdemandees | Gale-Shapley | 21,4 | 34,3 | 2,53 | 0 | 2,5 |
+| destinations-surdemandees | Boston | 29,6 | 37,6 | 2,15 | 352 | 2,6 |
+| cohorte-faible-anglais | Gale-Shapley | 72,2 | 5,3 | 1,37 | 0 | 2,0 |
+| cohorte-faible-anglais | Boston | 73,3 | 5,2 | 1,37 | 22 | 2,2 |
+
+Lecture :
+
+- **Boston donne plus de premiers vœux** (+1 à +8 points) mais **crée des paires bloquantes** : 22 à 29 en situation normale, 352 quand les destinations sont surdemandées. Gale-Shapley en a toujours 0 (propriété de l'algorithme, vérifiée par test).
+- **Dans le scénario surdemandé, Boston laisse aussi plus d'étudiants sans place** (37,6 % contre 34,3 %) : une place prise au premier tour n'est jamais reprise.
+- Les deux algorithmes sont aussi rapides l'un que l'autre à cette échelle (quelques millisecondes pour 1 000 étudiants).
+- Ces chiffres dépendent des hypothèses sur les places ci-dessus : ils montrent un ordre de grandeur et un contraste, pas une prévision.
+
 ## Temps de calcul
 
 ```bash
 pnpm --filter @mobility/engine bench
 ```
 
-Mesure du 12/12/2026, 1 000 étudiants et 100 destinations, 100 exécutions, validation de l'entrée comprise (Node 24.22, Intel Core i5-11300H) :
+Mesure du 18/12/2026, 1 000 étudiants et 100 destinations, 100 exécutions, validation de l'entrée comprise (Node 24.22, Intel Core i5-11300H) :
 
 | Algorithme | Médiane | 95e centile | Maximum |
 |---|---|---|---|
-| Gale-Shapley | 2,9 ms | 4,2 ms | 5,5 ms |
+| Gale-Shapley | 2,1 ms | 2,9 ms | 4,9 ms |
+| Boston | 2,4 ms | 5,7 ms | 7,0 ms |
 
 La cohorte mesurée est synthétique (`src/synthetic-input.ts`) : demande concentrée, scores avec égalités, environ un vœu sur dix inéligible.
-
-## À venir
-
-Second algorithme, métriques et comparatif chiffré (#23).
