@@ -18,7 +18,8 @@ export function findBlockingPairs(input: AssignmentInput, result: AssignmentResu
   const admitted = new Map<string, Candidate[]>(input.destinations.map((d) => [d.id, []]));
   for (const student of input.students) {
     const wish = student.wishes.find((w) => w.destinationId === obtained.get(student.id));
-    if (wish !== undefined) admitted.get(wish.destinationId)?.push({ studentId: student.id, score: wish.score });
+    if (wish !== undefined)
+      admitted.get(wish.destinationId)?.push({ studentId: student.id, score: wish.score, tiebreak: wish.tiebreak });
   }
 
   const places = new Map(input.destinations.map((d) => [d.id, d.places]));
@@ -29,7 +30,7 @@ export function findBlockingPairs(input: AssignmentInput, result: AssignmentResu
       if (wish.ineligibility !== null) continue;
       const others = admitted.get(wish.destinationId) as Candidate[];
       const capacity = places.get(wish.destinationId) as number;
-      const candidate = { studentId: student.id, score: wish.score };
+      const candidate = { studentId: student.id, score: wish.score, tiebreak: wish.tiebreak };
       if (others.length < capacity || others.some((other) => compare(candidate, other) < 0)) {
         pairs.push({ studentId: student.id, destinationId: wish.destinationId });
       }

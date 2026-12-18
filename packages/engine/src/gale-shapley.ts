@@ -10,6 +10,8 @@ interface Applicant extends Candidate {
   next: number;
   /** Score pour la destination du vœu en cours. */
   score: number;
+  /** Valeurs de départage pour la destination du vœu en cours. */
+  tiebreak: readonly number[] | undefined;
 }
 
 /**
@@ -28,6 +30,7 @@ export function galeShapley(input: AssignmentInput): AssignmentResult {
     studentId: student.id,
     next: 0,
     score: 0,
+    tiebreak: undefined,
   }));
   const free = [...applicants];
 
@@ -40,6 +43,7 @@ export function galeShapley(input: AssignmentInput): AssignmentResult {
       continue;
     }
     applicant.score = wish.score;
+    applicant.tiebreak = wish.tiebreak;
     const admitted = held.get(wish.destinationId) as Applicant[];
     const position = admitted.findIndex((other) => compare(applicant, other) < 0);
     admitted.splice(position === -1 ? admitted.length : position, 0, applicant);

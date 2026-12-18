@@ -19,6 +19,12 @@ const wishSchema = z.object({
   score: z.number(),
   /** `null` si l'étudiant est éligible à cette destination. */
   ineligibility: ineligibilitySchema.nullable(),
+  /**
+   * Valeurs de départage à score égal, dans l'ordre de la configuration : la plus grande
+   * passe en premier (le sens « plus bas = mieux » est déjà inversé par l'appelant).
+   * Absent : aucun départage, le tirage au sort seedé tranche.
+   */
+  tiebreak: z.array(z.number()).optional(),
 });
 
 const unique = <T>(items: readonly T[], key: (item: T) => string): boolean =>
