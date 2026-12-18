@@ -175,7 +175,7 @@ Contraintes de table : `unique(student_id, rank)`, `unique(student_id, destinati
 
 ## `criteria`
 
-Catalogue des critères utilisables par les configurations du moteur (AD-8). Ajouter un critère (projet personnel, absences…) revient à ajouter une ligne `source = attribute`, puis des valeurs dans `students.attributes` : **sans modifier le code**. Le format détaillé d'un critère dans une configuration est défini par #21.
+Catalogue des critères utilisables par les configurations du moteur (AD-8). Ajouter un critère (projet personnel, absences…) revient à ajouter une ligne `source = attribute`, puis des valeurs dans `students.attributes` : **sans modifier le code**. Le format d'un critère dans une configuration est décrit dans [`moteur.md`](moteur.md).
 
 | Champ | Type | Contrainte | Nature | Source | Écrit par |
 |---|---|---|---|---|---|

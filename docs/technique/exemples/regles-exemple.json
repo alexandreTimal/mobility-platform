@@ -1,0 +1,11 @@
+{
+  "criteria": [
+    { "key": "gpa", "weight": 60, "min": 0, "max": 4 },
+    { "key": "english_score", "weight": 25 },
+    { "key": "associative_score", "weight": 15, "min": 0, "max": 100 },
+    { "key": "absences", "weight": 10, "min": 0, "max": 30, "direction": "lower", "missing": 0 }
+  ],
+  "thresholds": [{ "key": "gpa", "min": 2 }],
+  "bonuses": [{ "key": "personal_project", "equals": true, "points": 5 }],
+  "tiebreakers": [{ "key": "gpa", "direction": "higher" }]
+}

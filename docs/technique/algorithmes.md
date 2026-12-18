@@ -4,7 +4,7 @@ Le moteur (`packages/engine`) est fait de fonctions pures (AD-6). Tous les algor
 
 ## Entrée et résultat
 
-L'entrée contient la graine, les destinations (`id`, `places`) et les étudiants avec leurs vœux ordonnés. Chaque vœu porte le **score** de l'étudiant pour cette destination et son **inéligibilité** (critère et seuil), ou `null`. L'algorithme ne calcule ni l'un ni l'autre : ce sera le rôle du moteur de règles (#21).
+L'entrée contient la graine, les destinations (`id`, `places`) et les étudiants avec leurs vœux ordonnés. Chaque vœu porte le **score** de l'étudiant pour cette destination et son **inéligibilité** (critère et seuil), ou `null`. L'algorithme ne calcule ni l'un ni l'autre : c'est le rôle du [moteur de règles](moteur.md) (`buildAssignmentInput`).
 
 Le résultat donne, pour chaque étudiant, la destination obtenue (ou `null`) et une explication par vœu mieux classé :
 
@@ -15,7 +15,7 @@ Le résultat donne, pour chaque étudiant, la destination obtenue (ou `null`) et
 
 ## Départage
 
-Le meilleur score passe en premier. À score égal, un tirage au sort initialisé par la graine tranche ; il porte sur les identifiants triés, donc l'ordre de l'entrée ne change pas le résultat. Chaque étudiant garde le même numéro de tirage pour toutes les destinations. Le score du dernier admis peut donc être égal à celui d'un étudiant refusé.
+Le meilleur score passe en premier. À score égal, les critères de départage de la configuration (valeur `tiebreak` du vœu, voir le [moteur de règles](moteur.md)) tranchent dans l'ordre ; si l'égalité persiste, un tirage au sort initialisé par la graine tranche ; il porte sur les identifiants triés, donc l'ordre de l'entrée ne change pas le résultat. Chaque étudiant garde le même numéro de tirage pour toutes les destinations. Le score du dernier admis peut donc être égal à celui d'un étudiant refusé.
 
 ## Gale-Shapley (mariage stable)
 
