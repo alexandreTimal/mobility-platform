@@ -11,6 +11,9 @@ export const ERROR_CODES = [
   'VALIDATION_ERROR',
   'NOT_FOUND',
   'INTERNAL_ERROR',
+  // Codes ajoutés par les routes (#14) : conflit de version des vœux et campagne fermée.
+  'WISH_VERSION_CONFLICT',
+  'WISHES_CLOSED',
 ] as const;
 
 export const errorCodeSchema = z.enum(ERROR_CODES);

@@ -1,0 +1,39 @@
+// `GET /api/v1/destinations` — catalogue avec filtres et pagination (AD-2, AD-3).
+// Route publique : valide les filtres (Zod), appelle un cas d'usage, sérialise (AD-2).
+
+import { getDb } from '@mobility/db';
+import { apiError, type DestinationFilters, destinationFiltersSchema } from '@mobility/shared';
+import { authorizeRequest } from '@/server/auth';
+import { listDestinations } from '@/server/use-cases/listDestinations';
+
+export const dynamic = 'force-dynamic';
+
+function readFilters(request: Request): DestinationFilters | null {
+  const url = new URL(request.url);
+  const search = url.searchParams;
+  const raw = {
+    continent: search.get('continent') ?? undefined,
+    country: search.get('country') ?? undefined,
+    countryCode: search.get('countryCode') ?? undefined,
+    language: search.get('language') ?? undefined,
+    englishLevel: search.get('englishLevel') ?? undefined,
+    maxCostOfLiving: search.get('maxCostOfLiving') ? Number(search.get('maxCostOfLiving')) : undefined,
+    limit: search.get('limit') ? Number(search.get('limit')) : undefined,
+    offset: search.get('offset') ? Number(search.get('offset')) : undefined,
+  };
+  const parsed = destinationFiltersSchema.safeParse(raw);
+  return parsed.success ? parsed.data : null;
+}
+
+export async function GET(request: Request): Promise<Response> {
+  const auth = await authorizeRequest(request, 'public');
+  if (!auth.ok) return auth.response;
+
+  const filters = readFilters(request);
+  if (!filters) {
+    return Response.json(apiError('VALIDATION_ERROR', 'Filtres invalides.'), { status: 422 });
+  }
+
+  const body = await listDestinations(getDb(), filters);
+  return Response.json(body);
+}
