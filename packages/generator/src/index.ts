@@ -1,7 +1,17 @@
 // Générateur seedé d'étudiants fictifs : cœur pur (aucune I/O, AD-6).
-// La seule I/O est dans cli.ts, qui n'est pas exporté ici.
+// Les seules I/O sont dans cli.ts et fiches-cli.ts, qui ne sont pas exportés ici.
 
 export { canonicalJson, type Json } from './canonical-json';
+export {
+  CEFR_LEVELS,
+  type CefrLevel,
+  type DestinationConditions,
+  destinationConditions,
+  type ExchangePeriod,
+  TIERS,
+  type Tier,
+  tierOf,
+} from './conditions';
 export {
   type Dataset,
   DEFAULT_PARAMS,

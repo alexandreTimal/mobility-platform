@@ -41,8 +41,8 @@ erDiagram
     text slug UK "immuable"
     text name
     continent continent
-    int seats "fictif, null avant #12"
-    numeric min_gpa "fictif, null avant #12"
+    int seats "fictif"
+    numeric min_gpa "fictif"
   }
   STUDENTS {
     uuid id PK
@@ -102,7 +102,7 @@ erDiagram
 
 Les 100 universités partenaires : identité **réelle** (data/raw, issue #9), partenariat et conditions **fictifs**. Écrite **uniquement par le seed** depuis `data/` (AD-9, AD-10) ; l'API ne fait que lire. `updated_at` sert aussi au mobile pour invalider son cache hors connexion du catalogue.
 
-Les colonnes de la fiche (conditions d'accès, infos pratiques, description, coût de la vie) existent dès maintenant et valent `null` tant que l'issue #12 ne les a pas ajoutées à `data/`. #12 les remplit **via `data/` et le mapping du seed** (`packages/db/src/seed-data.ts`), jamais via l'API.
+Les colonnes de la fiche (#12) viennent de `data/` par le mapping du seed (`packages/db/src/seed-data.ts`), jamais de l'API. Les conditions d'accès et les infos pratiques, fictives, sont calculées par `pnpm data:fiches` ([règle](../../data/README.md#champs-fictifs)) et toujours renseignées. Le descriptif, les langues et le coût de la vie, réels, valent `null` pour une destination dont le lot n'est pas encore collecté.
 
 | Champ | Type | Contrainte | Nature | Source | Écrit par |
 |---|---|---|---|---|---|
@@ -120,17 +120,17 @@ Les colonnes de la fiche (conditions d'accès, infos pratiques, description, co�
 | `website` | `text` | `not null` | Réel | `data/raw` (`sources.website`) | seed |
 | `ranking` | `jsonb` | `not null` ; objet `{name, rank, tied, status, the_name, source}` (format de [`data/README.md`](../../data/README.md#classement)) | Réel | THE World University Rankings 2027 (`ranking.source`) | seed |
 | `engineering_programs` | `text` | `not null`, ≤ 300 caractères (validé à la lecture de `data/`) | Réel (résumé rédigé par nous) | `data/raw` (`sources.engineering_programs`) | seed |
-| `sources` | `jsonb` | `not null` ; URL par donnée réelle (`identity`, `coordinates`, `website`, `engineering_programs`) | Réel | `data/raw` : `sources` | seed |
+| `sources` | `jsonb` | `not null` ; URL par donnée réelle (`identity`, `coordinates`, `website`, `engineering_programs`, et pour la fiche `description` (tableau) et `teaching_languages`) | Réel | `data/raw` : `sources` | seed |
 | `notes` | `text` | nullable | Réel (précision ou doute) | `data/raw` : `notes` | seed |
-| `seats` | `integer` | nullable (avant #12), `> 0` | Fictif (cohérent avec la sélectivité) | `data/` (#12) | seed |
-| `min_gpa` | `numeric(3,2)` | nullable, entre 0 et 4 | Fictif | `data/` (#12) | seed |
-| `min_english_level` | `cefr_level` | nullable | Fictif | `data/` (#12) | seed |
-| `teaching_languages` | `text[]` | nullable | Fictif | `data/` (#12) | seed |
-| `duration_months` | `integer` | nullable, `> 0` | Fictif | `data/` (#12) | seed |
-| `period` | `exchange_period` | nullable | Fictif | `data/` (#12) | seed |
-| `tuition_fees_eur` | `integer` | nullable, `>= 0` | Fictif | `data/` (#12) | seed |
-| `description` | `text` | nullable | Réel (rédigé par nous, sourcé) | `data/` (#12) | seed |
-| `cost_of_living` | `jsonb` | nullable ; `{housing_eur, food_eur, transport_eur, total_monthly_eur, source}` (montants mensuels en €) | Réel (estimation sourcée) | `data/` (#12), URL dans `source` | seed |
+| `seats` | `integer` | nullable, `> 0` (toujours renseigné par le seed) | Fictif (cohérent avec la sélectivité) | `pnpm data:fiches` | seed |
+| `min_gpa` | `numeric(3,2)` | nullable, entre 0 et 4 | Fictif | `pnpm data:fiches` | seed |
+| `min_english_level` | `cefr_level` | nullable | Fictif | `pnpm data:fiches` | seed |
+| `teaching_languages` | `text[]` | nullable ; codes ISO 639-1, langue principale d'abord | Réel | `data/raw` (`sources.teaching_languages`) | seed |
+| `duration_months` | `integer` | nullable, `> 0` | Fictif | `pnpm data:fiches` | seed |
+| `period` | `exchange_period` | nullable | Fictif | `pnpm data:fiches` | seed |
+| `tuition_fees_eur` | `integer` | nullable, `>= 0` (0 : exonéré en échange) | Fictif | `pnpm data:fiches` | seed |
+| `description` | `text` | nullable ; 80 à 120 mots | Réel (rédigé par nous, sourcé) | `data/raw` (`sources.description`) | seed |
+| `cost_of_living` | `jsonb` | nullable ; `{housing_eur, food_eur, transport_eur, total_monthly_eur, original, fx_rate, source, source_type, retrieved_on}` (montants mensuels en €, un poste absent de la source vaut `null` ; [format](../../data/README.md#fiche-complète-12)) | Réel (estimation sourcée) | `data/raw`, URL dans `source` | seed |
 | `created_at` | `timestamptz` | `not null`, défaut `now()` | Technique | base | base |
 | `updated_at` | `timestamptz` | `not null`, défaut `now()` | Technique | base | seed (si une valeur change) |
 

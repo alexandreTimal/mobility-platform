@@ -26,7 +26,13 @@
       "website": "https://www.wikidata.org/wiki/Q189022#P856",
       "engineering_programs": "https://www.imperial.ac.uk/engineering/departments/"
     },
-    "notes": "Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027)."
+    "notes": "Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027).",
+    "seats": 2,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "eth-zurich",
@@ -55,7 +61,13 @@
       "website": "https://www.wikidata.org/wiki/Q11942#P856",
       "engineering_programs": "https://ethz.ch/en/the-eth-zurich/organisation/departments.html"
     },
-    "notes": "Coordonnées sur le campus Zentrum (informatique, génie électrique, génie mécanique) ; architecture, génie civil et matériaux sont au campus Hönggerberg, également à Zurich (source : https://en.wikipedia.org/wiki/ETH_Zurich). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education)."
+    "notes": "Coordonnées sur le campus Zentrum (informatique, génie électrique, génie mécanique) ; architecture, génie civil et matériaux sont au campus Hönggerberg, également à Zurich (source : https://en.wikipedia.org/wiki/ETH_Zurich). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education).",
+    "seats": 4,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tu-munich",
@@ -84,7 +96,13 @@
       "website": "https://www.wikidata.org/wiki/Q157808#P856",
       "engineering_programs": "https://www.ed.tum.de/ed/ueber-uns/departments/"
     },
-    "notes": "Coordonnées du campus de recherche de Garching (Hochschul- und Forschungszentrum Garching, Q56010779), distinct du siège à Munich (Arcisstraße) ; la School of Computation, Information and Technology est aussi présente à Munich et Heilbronn."
+    "notes": "Coordonnées du campus de recherche de Garching (Hochschul- und Forschungszentrum Garching, Q56010779), distinct du siège à Munich (Arcisstraße) ; la School of Computation, Information and Technology est aussi présente à Munich et Heilbronn.",
+    "seats": 3,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "epfl",
@@ -113,7 +131,13 @@
       "website": "https://www.wikidata.org/wiki/Q262760#P856",
       "engineering_programs": "https://www.epfl.ch/education/master/programs/"
     },
-    "notes": "Campus situé sur la commune d'Ecublens, en périphérie de Lausanne (Wikidata indique Lausanne en P131). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education)."
+    "notes": "Campus situé sur la commune d'Ecublens, en périphérie de Lausanne (Wikidata indique Lausanne en P131). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education).",
+    "seats": 2,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ku-leuven",
@@ -142,7 +166,13 @@
       "website": "https://www.wikidata.org/wiki/Q833670#P856",
       "engineering_programs": "https://eng.kuleuven.be/en/research/research-at-the-faculty-of-engineering-science"
     },
-    "notes": "Coordonnées du château d'Arenberg (Q1522076), sur le campus Arenberg à Heverlee (commune de Louvain), où se trouve la Faculty of Engineering Science ; le siège (University Hall) est au centre de Louvain. La seule coordonnée de Q833670 est marquée obsolète sur Wikidata."
+    "notes": "Coordonnées du château d'Arenberg (Q1522076), sur le campus Arenberg à Heverlee (commune de Louvain), où se trouve la Faculty of Engineering Science ; le siège (University Hall) est au centre de Louvain. La seule coordonnée de Q833670 est marquée obsolète sur Wikidata.",
+    "seats": 2,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tu-delft",
@@ -171,7 +201,13 @@
       "website": "https://www.wikidata.org/wiki/Q752663#P856",
       "engineering_programs": "https://www.tudelft.nl/en/research/faculties-and-institutes"
     },
-    "notes": null
+    "notes": null,
+    "seats": 2,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "rwth-aachen",
@@ -200,7 +236,13 @@
       "website": "https://www.wikidata.org/wiki/Q273263#P856",
       "engineering_programs": "https://www.rwth-aachen.de/cms/root/wir/Einrichtungen/~oha/Fakultaeten/lidx/1/"
     },
-    "notes": "Campus répartis dans Aix-la-Chapelle (centre-ville et quartier de Melaten) ; coordonnées sur le centre-ville (Templergraben)."
+    "notes": "Campus répartis dans Aix-la-Chapelle (centre-ville et quartier de Melaten) ; coordonnées sur le centre-ville (Templergraben).",
+    "seats": 4,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "kth",
@@ -229,7 +271,13 @@
       "website": "https://www.wikidata.org/wiki/Q854280#P856",
       "engineering_programs": "https://www.kth.se/en/om/organisation/kth-s-skolor-1.1071092"
     },
-    "notes": null
+    "notes": null,
+    "seats": 7,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "dtu",
@@ -258,7 +306,13 @@
       "website": "https://www.wikidata.org/wiki/Q1269766#P856",
       "engineering_programs": "https://www.dtu.dk/english/research/departments-and-groups"
     },
-    "notes": null
+    "notes": null,
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "polimi",
@@ -287,7 +341,13 @@
       "website": "https://www.wikidata.org/wiki/Q392904#P856",
       "engineering_programs": "https://www.polimi.it/en/il-politecnico/governance/strutture/schools"
     },
-    "notes": "Coordonnées sur le campus Leonardo (Città Studi), siège historique ; le campus Bovisa (Milan) accueille aussi l'ingénierie et l'école de design."
+    "notes": "Coordonnées sur le campus Leonardo (Città Studi), siège historique ; le campus Bovisa (Milan) accueille aussi l'ingénierie et l'école de design.",
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "trinity-college-dublin",
@@ -316,7 +376,13 @@
       "website": "https://www.wikidata.org/wiki/Q258464#P856",
       "engineering_programs": "https://www.tcd.ie/structure/faculties-and-schools/"
     },
-    "notes": null
+    "notes": null,
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "aalto",
@@ -345,7 +411,13 @@
       "website": "https://www.wikidata.org/wiki/Q300980#P856",
       "engineering_programs": "https://www.aalto.fi/en/aalto-university/schools-departments-and-units"
     },
-    "notes": null
+    "notes": null,
+    "seats": 7,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-twente",
@@ -374,7 +446,13 @@
       "website": "https://www.wikidata.org/wiki/Q1547084#P856",
       "engineering_programs": "https://www.utwente.nl/en/about-us/structure/"
     },
-    "notes": null
+    "notes": null,
+    "seats": 7,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-luxembourg",
@@ -403,7 +481,13 @@
       "website": "https://www.wikidata.org/wiki/Q59668#P856",
       "engineering_programs": "https://www.uni.lu/en/about/organisation/faculties-departments/"
     },
-    "notes": "Coordonnées sur le campus de Belval (site principal) ; une partie du département d'ingénierie et le siège du SnT sont au campus Kirchberg (Luxembourg-ville)."
+    "notes": "Coordonnées sur le campus de Belval (site principal) ; une partie du département d'ingénierie et le siège du SnT sont au campus Kirchberg (Luxembourg-ville).",
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "chalmers",
@@ -432,7 +516,13 @@
       "website": "https://www.wikidata.org/wiki/Q836805#P856",
       "engineering_programs": "https://www.chalmers.se/en/departments/"
     },
-    "notes": "Deux campus à Göteborg : Johanneberg (coordonnées retenues) et Lindholmen."
+    "notes": "Deux campus à Göteborg : Johanneberg (coordonnées retenues) et Lindholmen.",
+    "seats": 6,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ntnu",
@@ -461,7 +551,13 @@
       "website": "https://www.wikidata.org/wiki/Q314536#P856",
       "engineering_programs": "https://www.ntnu.edu/faculties"
     },
-    "notes": null
+    "notes": null,
+    "seats": 6,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tu-wien",
@@ -490,7 +586,13 @@
       "website": "https://www.wikidata.org/wiki/Q689400#P856",
       "engineering_programs": "https://www.tuwien.at/en/faculties"
     },
-    "notes": "Coordonnées sur le campus Karlsplatz (bâtiment principal) ; les facultés sont réparties dans le centre de Vienne."
+    "notes": "Coordonnées sur le campus Karlsplatz (bâtiment principal) ; les facultés sont réparties dans le centre de Vienne.",
+    "seats": 9,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-lisbon",
@@ -519,7 +621,13 @@
       "website": "https://www.wikidata.org/wiki/Q1122926#P856",
       "engineering_programs": "https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/"
     },
-    "notes": "Coordonnées de l'Instituto Superior Técnico (campus Alameda, Lisbonne), école d'ingénierie de l'université, distinct de la Cité universitaire ; l'IST a aussi les campus Taguspark (Oeiras) et Tecnológico e Nuclear (Loures). Wikidata ne renseigne pas de ville (P131) pour l'université."
+    "notes": "Coordonnées de l'Instituto Superior Técnico (campus Alameda, Lisbonne), école d'ingénierie de l'université, distinct de la Cité universitaire ; l'IST a aussi les campus Taguspark (Oeiras) et Tecnológico e Nuclear (Loures). Wikidata ne renseigne pas de ville (P131) pour l'université.",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tu-graz",
@@ -548,7 +656,13 @@
       "website": "https://www.wikidata.org/wiki/Q689775#P856",
       "engineering_programs": "https://www.tugraz.at/en/faculties-and-institutes/overview-faculties-and-institutes"
     },
-    "notes": "Trois sites à Graz ; coordonnées sur le campus Alte Technik."
+    "notes": "Trois sites à Graz ; coordonnées sur le campus Alte Technik.",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "polito",
@@ -577,7 +691,13 @@
       "website": "https://www.wikidata.org/wiki/Q392897#P856",
       "engineering_programs": "https://www.polito.it/en/education/master-s-degree-programmes"
     },
-    "notes": null
+    "notes": null,
+    "seats": 9,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-porto",
@@ -606,7 +726,13 @@
       "website": "https://www.wikidata.org/wiki/Q1422903#P856",
       "engineering_programs": "https://www.up.pt/feup/pt/ensino/licenciaturas/oferta-formativa/"
     },
-    "notes": "Coordonnées de la Faculté d'ingénierie (FEUP, Rua Dr. Roberto Frias), sur le campus d'Asprela au nord de Porto, et non du rectorat situé dans le centre-ville."
+    "notes": "Coordonnées de la Faculté d'ingénierie (FEUP, Rua Dr. Roberto Frias), sur le campus d'Asprela au nord de Porto, et non du rectorat situé dans le centre-ville.",
+    "seats": 11,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "heriot-watt",
@@ -635,7 +761,13 @@
       "website": "https://www.wikidata.org/wiki/Q1610024#P856",
       "engineering_programs": "https://www.hw.ac.uk/about/our-schools/engineering-and-physical-sciences"
     },
-    "notes": "Coordonnées sur le campus de Riccarton (Currie), en périphérie ouest d'Édimbourg. Le génie civil et l'ingénierie architecturale relèvent de l'École EGIS, l'informatique de l'École MACS (https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences). Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027)."
+    "notes": "Coordonnées sur le campus de Riccarton (Currie), en périphérie ouest d'Édimbourg. Le génie civil et l'ingénierie architecturale relèvent de l'École EGIS, l'informatique de l'École MACS (https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences). Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027).",
+    "seats": 10,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-cyprus",
@@ -664,7 +796,13 @@
       "website": "https://www.wikidata.org/wiki/Q1520608#P856",
       "engineering_programs": "https://www.ucy.ac.cy/about/administration/faculties-and-departments/?lang=en"
     },
-    "notes": "Coordonnées de la Faculté d'ingénierie sur le campus principal, quartier d'Aglantzia, rattaché à la municipalité de Nicosie ; les coordonnées Wikidata de l'université tombent hors de ce campus. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Coordonnées de la Faculté d'ingénierie sur le campus principal, quartier d'Aglantzia, rattaché à la municipalité de Nicosie ; les coordonnées Wikidata de l'université tombent hors de ce campus. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-iceland",
@@ -693,7 +831,13 @@
       "website": "https://www.wikidata.org/wiki/Q196559#P856",
       "engineering_programs": "https://english.hi.is/about-ui/schools-and-faculties/school-engineering-and-natural-sciences"
     },
-    "notes": "Coordonnées : bâtiment Tæknigarður (Dunhagi 5) sur le campus principal de Reykjavik, qui accueille avec le bâtiment Askja le service étudiant de l'École d'ingénierie et des sciences naturelles (page citée en source des programmes)."
+    "notes": "Coordonnées : bâtiment Tæknigarður (Dunhagi 5) sur le campus principal de Reykjavik, qui accueille avec le bâtiment Askja le service étudiant de l'École d'ingénierie et des sciences naturelles (page citée en source des programmes).",
+    "seats": 10,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tu-hamburg",
@@ -722,7 +866,13 @@
       "website": "https://www.wikidata.org/wiki/Q1060#P856",
       "engineering_programs": "https://www.tuhh.de/tuhh/en/schools"
     },
-    "notes": "Campus unique dans le district de Harburg (Hambourg)."
+    "notes": "Campus unique dans le district de Harburg (Hambourg).",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "upc-barcelonatech",
@@ -751,7 +901,13 @@
       "website": "https://www.wikidata.org/wiki/Q1640731#P856",
       "engineering_programs": "https://www.upc.edu/en/the-upc/schools"
     },
-    "notes": "Université multicampus (Barcelone, Castelldefels, Terrassa, Manresa, Vilanova i la Geltrú…) ; coordonnées sur le Campus Nord à Barcelone."
+    "notes": "Université multicampus (Barcelone, Castelldefels, Terrassa, Manresa, Vilanova i la Geltrú…) ; coordonnées sur le Campus Nord à Barcelone.",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "upv-valencia",
@@ -780,7 +936,13 @@
       "website": "https://www.wikidata.org/wiki/Q2003976#P856",
       "engineering_programs": "https://www.upv.es/organizacion/escuelas-facultades/index-en.html"
     },
-    "notes": "Coordonnées sur le campus de Vera (Valence) ; autres campus à Alcoy et Gandia."
+    "notes": "Coordonnées sur le campus de Vera (Valence) ; autres campus à Alcoy et Gandia.",
+    "seats": 10,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ntua",
@@ -809,7 +971,13 @@
       "website": "https://www.wikidata.org/wiki/Q1640726#P856",
       "engineering_programs": "https://www.ntua.gr/en/schools"
     },
-    "notes": "Coordonnées du campus de Zografou (Polytechneioupoli), commune de Zografou dans l'agglomération d'Athènes, qui accueille toutes les écoles sauf l'architecture ; celle-ci reste au complexe historique de Patission (centre d'Athènes), désigné par les coordonnées Wikidata de l'université."
+    "notes": "Coordonnées du campus de Zografou (Polytechneioupoli), commune de Zografou dans l'agglomération d'Athènes, qui accueille toutes les écoles sauf l'architecture ; celle-ci reste au complexe historique de Patission (centre d'Athènes), désigné par les coordonnées Wikidata de l'université.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "riga-technical-university",
@@ -838,7 +1006,13 @@
       "website": "https://www.wikidata.org/wiki/Q411895#P856",
       "engineering_programs": "https://www.rtu.lv/en/university/structure-and-administration/faculties"
     },
-    "notes": "Coordonnées du campus de Ķīpsala (Riga), où les unités ont été regroupées ; l'administration a quitté en décembre 2021 le bâtiment de Kaļķu iela 1 (vieille ville) que désignent encore les coordonnées Wikidata (Wikipédia en letton). Structure des facultés réorganisée récemment : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Coordonnées du campus de Ķīpsala (Riga), où les unités ont été regroupées ; l'administration a quitté en décembre 2021 le bâtiment de Kaļķu iela 1 (vieille ville) que désignent encore les coordonnées Wikidata (Wikipédia en letton). Structure des facultés réorganisée récemment : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "taltech",
@@ -867,7 +1041,13 @@
       "website": "https://www.wikidata.org/wiki/Q604487#P856",
       "engineering_programs": "https://taltech.ee/en/school-of-engineering"
     },
-    "notes": "Wikidata ne fournit pas de coordonnées : centre de l'emprise du campus de Mustamäe (Ehitajate tee 5, Tallinn) d'après OpenStreetMap. Collèges régionaux à Kuressaare et en Virumaa. Départements de la School of Information Technologies : https://taltech.ee/en/school-of-information-technologies. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Wikidata ne fournit pas de coordonnées : centre de l'emprise du campus de Mustamäe (Ehitajate tee 5, Tallinn) d'après OpenStreetMap. Collèges régionaux à Kuressaare et en Virumaa. Départements de la School of Information Technologies : https://taltech.ee/en/school-of-information-technologies. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-ljubljana",
@@ -896,7 +1076,13 @@
       "website": "https://www.wikidata.org/wiki/Q1377#P856",
       "engineering_programs": "https://www.uni-lj.si/en/university/member-faculties-and-academies-ul"
     },
-    "notes": "Facultés d'ingénierie dispersées dans Ljubljana : coordonnées de la Faculté d'informatique et des sciences de l'information (Večna pot 113), à la même adresse que la Faculté de chimie et de technologie chimique ; les coordonnées Wikidata de l'université désignent le centre-ville (Kongresni trg 12)."
+    "notes": "Facultés d'ingénierie dispersées dans Ljubljana : coordonnées de la Faculté d'informatique et des sciences de l'information (Večna pot 113), à la même adresse que la Faculté de chimie et de technologie chimique ; les coordonnées Wikidata de l'université désignent le centre-ville (Kongresni trg 12).",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-malta",
@@ -925,7 +1111,13 @@
       "website": "https://www.wikidata.org/wiki/Q426045#P856",
       "engineering_programs": "https://www.um.edu.mt/eng/ourdepartments/"
     },
-    "notes": "Campus principal à Msida. Une Faculté des TIC distincte couvre l'intelligence artificielle, l'informatique, le génie informatique et des communications (https://www.um.edu.mt/ict/ourdepartments/)."
+    "notes": "Campus principal à Msida. Une Faculté des TIC distincte couvre l'intelligence artificielle, l'informatique, le génie informatique et des communications (https://www.um.edu.mt/ict/ourdepartments/).",
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ctu-prague",
@@ -954,7 +1146,13 @@
       "website": "https://www.wikidata.org/wiki/Q1329478#P856",
       "engineering_programs": "https://www.cvut.cz/en/faculties-institutes-and-other-parts"
     },
-    "notes": "Coordonnées sur le campus de Dejvice (Prague 6), où se trouve notamment la Faculté de génie électrique."
+    "notes": "Coordonnées sur le campus de Dejvice (Prague 6), où se trouve notamment la Faculté de génie électrique.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ktu",
@@ -983,7 +1181,13 @@
       "website": "https://www.wikidata.org/wiki/Q625158#P856",
       "engineering_programs": "https://en.ktu.edu/faculties/"
     },
-    "notes": "Wikidata ne fournit pas de coordonnées pour l'université : coordonnées du campus de la rue Studentų (Kaunas, OpenStreetMap), où se trouvent les facultés de génie civil et architecture, de génie électrique et électronique, d'informatique et de génie mécanique ; la Faculté de technologie chimique est rue Radvilėnų et le siège au K. Donelaičio g. 73 (centre-ville)."
+    "notes": "Wikidata ne fournit pas de coordonnées pour l'université : coordonnées du campus de la rue Studentų (Kaunas, OpenStreetMap), où se trouvent les facultés de génie civil et architecture, de génie électrique et électronique, d'informatique et de génie mécanique ; la Faculté de technologie chimique est rue Radvilėnų et le siège au K. Donelaičio g. 73 (centre-ville).",
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "upm-madrid",
@@ -1012,7 +1216,13 @@
       "website": "https://www.wikidata.org/wiki/Q25864#P856",
       "engineering_programs": "https://www.upm.es/UPM/Centros"
     },
-    "notes": "Écoles réparties entre quatre campus (Ciudad Universitaria, Madrid Ciudad, Campus Sur, Montegancedo) ; coordonnées sur le campus de la Ciudad Universitaria (Madrid)."
+    "notes": "Écoles réparties entre quatre campus (Ciudad Universitaria, Madrid Ciudad, Campus Sur, Montegancedo) ; coordonnées sur le campus de la Ciudad Universitaria (Madrid).",
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "bme-budapest",
@@ -1041,7 +1251,13 @@
       "website": "https://www.wikidata.org/wiki/Q1186843#P856",
       "engineering_programs": "https://www.bme.hu/en/faculties"
     },
-    "notes": null
+    "notes": null,
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "stu-bratislava",
@@ -1070,7 +1286,13 @@
       "website": "https://www.wikidata.org/wiki/Q1778355#P856",
       "engineering_programs": "https://www.stuba.sk/en/university/organisational-structure/faculties-and-the-university-institute"
     },
-    "notes": "Coordonnées de la Faculté de génie électrique et des technologies de l'information (Mlynská dolina, Bratislava IV), voisine de la Faculté d'informatique (FIIT, Wikidata Q5428992) ; les coordonnées Wikidata de l'université désignent un bâtiment de la rue Vazovova, dans le centre-ville. Faculté des sciences des matériaux à Trnava."
+    "notes": "Coordonnées de la Faculté de génie électrique et des technologies de l'information (Mlynská dolina, Bratislava IV), voisine de la Faculté d'informatique (FIIT, Wikidata Q5428992) ; les coordonnées Wikidata de l'université désignent un bâtiment de la rue Vazovova, dans le centre-ville. Faculté des sciences des matériaux à Trnava.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "warsaw-university-of-technology",
@@ -1099,7 +1321,13 @@
       "website": "https://www.wikidata.org/wiki/Q1718656#P856",
       "engineering_programs": "https://www.pw.edu.pl/uczelnia/terazniejszosc"
     },
-    "notes": "Coordonnées du campus central (Śródmieście, Varsovie) ; les facultés de génie mécanique et production, automobiles, mécatronique et matériaux sont sur le campus sud (Mokotów). Filiale à Płock."
+    "notes": "Coordonnées du campus central (Śródmieście, Varsovie) ; les facultés de génie mécanique et production, automobiles, mécatronique et matériaux sont sur le campus sud (Mokotów). Filiale à Płock.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "upb-bucharest",
@@ -1128,7 +1356,13 @@
       "website": "https://www.wikidata.org/wiki/Q1465448#P856",
       "engineering_programs": "https://upb.ro/en/faculties/"
     },
-    "notes": "Nom roumain officiel relevé sur upb.ro ; le nom anglais en est la traduction. Wikidata et Wikipédia utilisent encore « Politehnica University of Bucharest », THE « Polytechnic University of Bucharest »."
+    "notes": "Nom roumain officiel relevé sur upb.ro ; le nom anglais en est la traduction. Wikidata et Wikipédia utilisent encore « Politehnica University of Bucharest », THE « Polytechnic University of Bucharest ».",
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-zagreb",
@@ -1157,6 +1391,12 @@
       "website": "https://www.wikidata.org/wiki/Q675848#P856",
       "engineering_programs": "https://www.unizg.hr/homepage/about-university/constituent-units/faculties/"
     },
-    "notes": "Facultés dispersées : coordonnées de la Faculté de génie électrique et d'informatique (FER, Unska 3, Zagreb), et non du bâtiment du centre-ville (Trg Republike Hrvatske 14) retenu par Wikidata pour l'université."
+    "notes": "Facultés dispersées : coordonnées de la Faculté de génie électrique et d'informatique (FER, Unska 3, Zagreb), et non du bâtiment du centre-ville (Trg Republike Hrvatske 14) retenu par Wikidata pour l'université.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   }
 ]

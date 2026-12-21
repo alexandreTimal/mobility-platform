@@ -72,10 +72,16 @@ describe('buildSeedData', () => {
     }
   });
 
-  it('ne fournit aucune colonne de fiche tant que data/ ne les contient pas (#12)', () => {
-    const row = toDestinationRow(loaded[0] as Destination);
-    for (const column of ['seats', 'minGpa', 'description', 'costOfLiving']) expect(row).not.toHaveProperty(column);
-    expect(row.slug).toBe(loaded[0]?.id);
+  it('mappe les colonnes de fiche, à null tant que la collecte (#12) ne les a pas fournies', () => {
+    const destination = loaded[0] as Destination;
+    const row = toDestinationRow({ ...destination, description: undefined, cost_of_living: undefined });
+    expect(row.slug).toBe(destination.id);
+    expect(row.seats).toBe(destination.seats);
+    expect(row.minGpa).toBe(destination.min_gpa);
+    expect(row.minEnglishLevel).toBe(destination.min_english_level);
+    expect(row.period).toBe(destination.period);
+    expect(row.description).toBeNull();
+    expect(row.costOfLiving).toBeNull();
   });
 
   it('déclare les critères système et une campagne draft active', () => {

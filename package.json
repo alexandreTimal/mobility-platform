@@ -21,7 +21,8 @@
     "db:generate": "pnpm --filter @mobility/db run generate",
     "db:seed": "pnpm --filter @mobility/db run seed",
     "db:reset": "pnpm --filter @mobility/db run reset",
-    "data:students": "pnpm --filter @mobility/generator run generate"
+    "data:students": "pnpm --filter @mobility/generator run generate",
+    "data:fiches": "pnpm --filter @mobility/generator run fiches"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",

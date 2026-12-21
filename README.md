@@ -92,7 +92,7 @@ Chaque PR vers `main` (et chaque push sur `main`) lance le workflow [`ci.yml`](.
 | `scripts/` | `bootstrap.sh`, `setup-bmad.sh`, `task.sh` |
 | `docs/` | Documentation utilisateur et technique |
 
-Commandes de base de données : `pnpm db:generate` (générer une migration depuis le schéma), `pnpm db:migrate` (l'appliquer), `pnpm db:seed` (données de démo). Étudiants fictifs : `pnpm data:students --out students.json` (options dans le [README du générateur](packages/generator/README.md)).
+Commandes de base de données : `pnpm db:generate` (générer une migration depuis le schéma), `pnpm db:migrate` (l'appliquer), `pnpm db:seed` (données de démo). Étudiants fictifs : `pnpm data:students --out students.json` (options dans le [README du générateur](packages/generator/README.md)). Conditions d'accès fictives des destinations : `pnpm data:fiches` ([règle](data/README.md#champs-fictifs)).
 
 ## Architecture
 
@@ -148,6 +148,7 @@ Conformément à la charte IONIS, nous déclarons ici chaque usage significatif 
 | Charte graphique Isthme (issue #7) | Claude Design, Claude Code | Proposition du nom, du logo, des tokens (couleurs, typographie, espacements), des règles de rédaction et des spécifications de composants, à partir d'un cahier des charges rédigé par l'équipe ; intégration des tokens au dépôt | Contrastes WCAG AA recalculés par un test automatique sur toutes les paires texte/fond des deux thèmes, concordance des tokens web et mobile testée, absence de mention d'une école existante vérifiée dans l'export et nom recherché sur le web (aucune école « Isthme » trouvée), relecture humaine en PR |
 | Modèle de données, migration, seed et dictionnaire des champs (issue #8) | Claude Code (BMad) | Spec, schéma Drizzle, seed, tests unitaires et d'intégration, `docs/technique/modele-donnees.md` ; revue par trois relecteurs IA indépendants | Spec validée par l'humain, contraintes vérifiées par des tests de refus sur la base, seed relancé sur base locale (comptes stables), décisions arbitrées par l'humain (vœux vidés), relecture humaine en PR |
 | Authentification et rôles (issue #11) | GitHub Copilot (Claude) | Helper d'autorisation, clients Supabase serveur, comptes de démo du seed, route `GET /api/v1/me`, CSP, tests | Décision d'autorisation couverte par tests unitaires (401/403/CSRF), comptes vérifiés par tests d'intégration sur base locale, parcours complet rejoué à la main (curl : 401 sans session, 200 admin et étudiant), relecture humaine en PR |
+| Données : fiches universités complètes (issue #12, en cours) | Claude Code | Règle des conditions d'accès fictives (`packages/generator`), validateur et mapping du seed, plan de collecte ; à venir : collecte des descriptifs, langues et coûts de la vie | Seuils calibrés sur la cohorte de référence (test : ≥ 90 % des étudiants admissibles quelque part), règle testée (déterminisme, monotonie), seed relancé sur base locale, décisions de format arbitrées par l'humain, relecture humaine en PR |
 
 ## Contribuer
 

@@ -2,7 +2,7 @@
 // Écrites uniquement par le seed, depuis data/ (AD-9, AD-10).
 import { sql } from 'drizzle-orm';
 import { check, doublePrecision, integer, jsonb, numeric, pgEnum, pgTable, text } from 'drizzle-orm/pg-core';
-import { CONTINENTS, type Continent, type Destination } from '../destinations';
+import { CONTINENTS, type Continent, type CostOfLiving, type Destination } from '../destinations';
 import { id, timestamps } from './columns';
 
 export const continentEnum = pgEnum('continent', CONTINENTS as [Continent, ...Continent[]]);
@@ -14,14 +14,7 @@ export const exchangePeriodEnum = pgEnum('exchange_period', ['S1', 'S2', 'year']
 export type DestinationRanking = Destination['ranking'];
 export type DestinationSources = Destination['sources'];
 
-/** Coût de la vie mensuel estimé, en euros, avec sa source (rempli par #12 via data/). */
-export interface CostOfLiving {
-  readonly housing_eur: number;
-  readonly food_eur: number;
-  readonly transport_eur: number;
-  readonly total_monthly_eur: number;
-  readonly source: string;
-}
+export type { CostOfLiving };
 
 export const destinations = pgTable(
   'destinations',

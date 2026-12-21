@@ -45,20 +45,21 @@ Points de format :
 
 ## 3. Règle des champs fictifs
 
-Déterministe, versionnée et testée : une fonction pure dans `packages/generator` (à côté de `prestige`), appelée par une commande `pnpm data:fiches` qui écrit les valeurs dans `data/raw`. Les valeurs dépendent du rang THE : on prend la borne basse pour une tranche (`401-450` donne 401), et une université non classée (reporter) compte comme un rang de 2001.
+Déterministe, versionnée et testée : une fonction pure dans `packages/generator` (à côté de `prestige`), appelée par une commande `pnpm data:fiches` qui écrit les valeurs dans `data/raw`. Les valeurs dépendent du rang THE, calculé comme dans le générateur d'étudiants (`parseRank`) : le milieu pour une tranche (`401-450` donne 425,5), 1 500 pour une université non classée (reporter).
 
 | Palier | Rang | Nombre | Places | GPA min | Anglais min |
 |---|---|---|---|---|---|
 | A | ≤ 100 | 16 | 2 à 4 | 3,4 | C1 |
 | B | 101 à 300 | 21 | 5 à 7 | 3,0 | B2 |
 | C | 301 à 800 | 27 | 8 à 11 | 2,6 | B2 |
-| D | 801 et plus, ou non classée | 36 | 10 à 14 | 2,2 | B1 |
+| D | 801 et plus, ou non classée | 36 | 12 à 14 | 2,2 | B1 |
 
 Les seuils sont calés sur la cohorte de référence (`pnpm data:students`, graine par défaut), dont le GPA médian est de 2,94 et le 10e centile de 2,26. Les seuils sont atteints par 17 % des étudiants pour le palier A, 45 % pour le B, 74 % pour le C et 93 % pour le D. Avec un seuil de 2,7 pour le palier D, un tiers des étudiants n'aurait été admissible **nulle part**. Pour l'anglais (TOEIC ou IELTS convertis en CECRL), la cohorte compte 19 % de C1, 44 % de B2, 36 % de B1 et 1 % de A2.
 
 - La variation à l'intérieur d'un palier (places) vient d'un hash de l'`id` : le résultat est reproductible et ne dépend pas de l'ordre des entrées.
 - Exigence d'anglais : un cran de moins (sans descendre sous B1) quand l'anglais n'est pas une langue d'enseignement. L'étudiant doit alors surtout suivre les cours dans la langue locale.
-- **Total des places visé : 850 à 950** pour 1 000 étudiants. Il reste ainsi des étudiants non affectés, ce qui rend la métrique « % non-affectés » parlante. On recale le barème si le total sort de cette fourchette.
+- Les intervalles de places ne se chevauchent pas d'un palier à l'autre, pour garantir la monotonie.
+- **Total des places visé : 850 à 950** (888 avec la règle actuelle) pour 1 000 étudiants. Il reste ainsi des étudiants non affectés, ce qui rend la métrique « % non-affectés » parlante. On recale le barème si le total sort de cette fourchette.
 - `duration_months` et `period` : un semestre (5 mois, S1 ou S2 selon un hash) par défaut ; une année (10 mois) pour une partie du palier D, afin de couvrir les trois valeurs.
 - `tuition_fees_eur` : 0 partout. Dans un accord d'échange, l'étudiant reste inscrit dans son école et ne paie pas de frais à l'université d'accueil ; la fiche affiche « exonéré ».
 - Tests : déterminisme, monotonie (un meilleur rang ne donne jamais plus de places ni des seuils plus bas), total des places dans la fourchette, et part des étudiants de la cohorte de référence admissibles dans au moins une destination ≥ 90 %.

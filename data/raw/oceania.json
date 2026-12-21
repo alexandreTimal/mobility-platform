@@ -26,7 +26,13 @@
       "website": "https://www.wikidata.org/wiki/Q319078#P856",
       "engineering_programs": "https://eng.unimelb.edu.au/about/departments"
     },
-    "notes": "Coordonnées : campus principal de Parkville. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Coordonnées : campus principal de Parkville. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 3,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "unsw-sydney",
@@ -55,7 +61,13 @@
       "website": "https://www.wikidata.org/wiki/Q734764#P856",
       "engineering_programs": "https://www.unsw.edu.au/engineering/our-schools"
     },
-    "notes": "Nom légal (libellé Wikidata) : « University of New South Wales » ; « UNSW Sydney » est le nom d'usage international. Coordonnées = campus principal de Kensington (quartier de Sydney), où se trouvent la plupart des facultés."
+    "notes": "Nom légal (libellé Wikidata) : « University of New South Wales » ; « UNSW Sydney » est le nom d'usage international. Coordonnées = campus principal de Kensington (quartier de Sydney), où se trouvent la plupart des facultés.",
+    "seats": 3,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "qut",
@@ -84,7 +96,13 @@
       "website": "https://www.wikidata.org/wiki/Q1144750#P856",
       "engineering_programs": "https://www.qut.edu.au/about/faculty-of-engineering"
     },
-    "notes": "Coordonnées : campus de Gardens Point (centre de Brisbane), où est dispensé le Bachelor of Engineering (Honours) d'après la fiche de la formation (https://www.qut.edu.au/courses/bachelor-of-engineering-honours). Page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Coordonnées : campus de Gardens Point (centre de Brisbane), où est dispensé le Bachelor of Engineering (Honours) d'après la fiche de la formation (https://www.qut.edu.au/courses/bachelor-of-engineering-honours). Page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 6,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "curtin",
@@ -113,7 +131,13 @@
       "website": "https://www.wikidata.org/wiki/Q1145497#P856",
       "engineering_programs": "https://www.curtin.edu.au/about/learning-teaching/science-engineering/"
     },
-    "notes": "Coordonnées = campus principal de Bentley, dans l'agglomération de Perth (Wikidata P131 mélange tous les campus). La Western Australian School of Mines a aussi un campus à Kalgoorlie."
+    "notes": "Coordonnées = campus principal de Bentley, dans l'agglomération de Perth (Wikidata P131 mélange tous les campus). La Western Australian School of Mines a aussi un campus à Kalgoorlie.",
+    "seats": 6,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "canterbury",
@@ -142,7 +166,13 @@
       "website": "https://www.wikidata.org/wiki/Q432475#P856",
       "engineering_programs": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-engineering-with-honours"
     },
-    "notes": null
+    "notes": null,
+    "seats": 11,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-the-south-pacific",
@@ -171,6 +201,12 @@
       "website": "https://www.wikidata.org/wiki/Q1062121#P856",
       "engineering_programs": "https://www.usp.ac.fj/usp-stemp/"
     },
-    "notes": "Université régionale détenue par 12 États du Pacifique : on retient Fidji, où se trouvent le siège et le campus principal de Laucala (Suva). Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Université régionale détenue par 12 États du Pacifique : on retient Fidji, où se trouvent le siège et le campus principal de Laucala (Suva). Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   }
 ]

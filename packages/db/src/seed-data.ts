@@ -11,21 +11,7 @@ export const STUDENTS_SCENARIO = 'reference';
 export const DEFAULT_CAMPAIGN_NAME = 'Campagne de mobilité internationale';
 
 /** Colonnes de `destinations` fournies par data/ : les seules que le seed met à jour. */
-export type DestinationRow = Omit<
-  typeof destinations.$inferInsert,
-  | 'id'
-  | 'seats'
-  | 'minGpa'
-  | 'minEnglishLevel'
-  | 'teachingLanguages'
-  | 'durationMonths'
-  | 'period'
-  | 'tuitionFeesEur'
-  | 'description'
-  | 'costOfLiving'
-  | 'createdAt'
-  | 'updatedAt'
->;
+export type DestinationRow = Omit<typeof destinations.$inferInsert, 'id' | 'createdAt' | 'updatedAt'>;
 
 /** Colonnes de `students` fournies par le générateur (ni `attributes` ni `wishes_version`). */
 export type StudentRow = Omit<
@@ -102,6 +88,15 @@ export function toDestinationRow(d: Destination): DestinationRow {
     engineeringPrograms: d.engineering_programs,
     sources: d.sources,
     notes: d.notes,
+    seats: d.seats,
+    minGpa: d.min_gpa,
+    minEnglishLevel: d.min_english_level,
+    teachingLanguages: d.teaching_languages ?? null,
+    durationMonths: d.duration_months,
+    period: d.period,
+    tuitionFeesEur: d.tuition_fees_eur,
+    description: d.description ?? null,
+    costOfLiving: d.cost_of_living ?? null,
   };
 }
 

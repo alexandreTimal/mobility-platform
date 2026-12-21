@@ -8,7 +8,7 @@ import { describe, expect, it } from 'vitest';
 
 const SRC = fileURLToPath(new URL('.', import.meta.url));
 const coreFiles = readdirSync(SRC).filter(
-  (name) => name.endsWith('.ts') && name !== 'cli.ts' && !/\.test(-utils)?\.ts$/.test(name),
+  (name) => name.endsWith('.ts') && name !== 'cli.ts' && name !== 'fiches-cli.ts' && !/\.test(-utils)?\.ts$/.test(name),
 );
 
 describe('cœur pur', () => {
@@ -23,6 +23,7 @@ describe('cœur pur', () => {
   it('couvre les modules attendus', () => {
     expect(coreFiles.sort()).toEqual([
       'canonical-json.ts',
+      'conditions.ts',
       'generate.ts',
       'index.ts',
       'random.ts',

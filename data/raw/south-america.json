@@ -26,7 +26,13 @@
       "website": "https://www.wikidata.org/wiki/Q835960#P856",
       "engineering_programs": "https://www.poli.usp.br/ensino/graduacao/cursos-e-habilitacoes/"
     },
-    "notes": "Coordonnées : campus de Butantã (Cidade Universitária), où se trouve l'École polytechnique ; l'université compte d'autres campus, notamment à São Carlos et Lorena. Wikidata indique deux sites officiels (https://www.usp.br et https://www5.usp.br/#english) ; le premier est retenu (il redirige vers https://www5.usp.br/)."
+    "notes": "Coordonnées : campus de Butantã (Cidade Universitária), où se trouve l'École polytechnique ; l'université compte d'autres campus, notamment à São Carlos et Lorena. Wikidata indique deux sites officiels (https://www.usp.br et https://www5.usp.br/#english) ; le premier est retenu (il redirige vers https://www5.usp.br/).",
+    "seats": 7,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "unicamp",
@@ -55,7 +61,13 @@
       "website": "https://www.wikidata.org/wiki/Q2060678#P856",
       "engineering_programs": "https://www.unicamp.br/faculdades-e-institutos/"
     },
-    "notes": "Coordonnées : campus principal de Barão Geraldo (Campinas), qui regroupe les facultés d'ingénierie ; la Faculté de technologie est à Limeira. Wikidata indique le site en http (http://www.unicamp.br) ; la version https répond."
+    "notes": "Coordonnées : campus principal de Barão Geraldo (Campinas), qui regroupe les facultés d'ingénierie ; la Faculté de technologie est à Limeira. Wikidata indique le site en http (http://www.unicamp.br) ; la version https répond.",
+    "seats": 9,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "national-university-of-la-plata",
@@ -84,7 +96,13 @@
       "website": "https://www.wikidata.org/wiki/Q784171#P856",
       "engineering_programs": "https://ing.unlp.edu.ar/grado/carreras/"
     },
-    "notes": "Remplace l'Université de Buenos Aires (UBA), absente du classement THE 2027. Coordonnées = bâtiment central de la Facultad de Ingeniería (calle 1 y 47) ; le point Wikidata de la faculté (Q16566043) tombe sur le bâtiment voisin de la Facultad de Ciencias Exactas, et celui de l'université sur la présidence."
+    "notes": "Remplace l'Université de Buenos Aires (UBA), absente du classement THE 2027. Coordonnées = bâtiment central de la Facultad de Ingeniería (calle 1 y 47) ; le point Wikidata de la faculté (Q16566043) tombe sur le bâtiment voisin de la Facultad de Ciencias Exactas, et celui de l'université sur la présidence.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "itba",
@@ -113,7 +131,13 @@
       "website": "https://www.wikidata.org/wiki/Q3068593#P856",
       "engineering_programs": "https://www.itba.edu.ar/grado/"
     },
-    "notes": "Sites listés sur la page officielle https://www.itba.edu.ar/la-universidad/institucional/sedes/ : Sede Distrito Tecnológico (Lavardén 315), Sede Rectorado (Iguazú 341) et Sede Distrito Financiero (San Martín 202) ; un campus unique est en construction à Núñez. Point retenu : Sede Distrito Tecnológico, ouverte en 2016, qui abrite le centre d'ingénierie mécanique CIDIM (Wikipédia en espagnol) ; elle est à 450 m du rectorat, dans le même quartier de Parque Patricios."
+    "notes": "Sites listés sur la page officielle https://www.itba.edu.ar/la-universidad/institucional/sedes/ : Sede Distrito Tecnológico (Lavardén 315), Sede Rectorado (Iguazú 341) et Sede Distrito Financiero (San Martín 202) ; un campus unique est en construction à Núñez. Point retenu : Sede Distrito Tecnológico, ouverte en 2016, qui abrite le centre d'ingénierie mécanique CIDIM (Wikipédia en espagnol) ; elle est à 450 m du rectorat, dans le même quartier de Parque Patricios.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "puc-chile",
@@ -142,7 +166,13 @@
       "website": "https://www.wikidata.org/wiki/Q1129925#P856",
       "engineering_programs": "https://www.ing.uc.cl/programas-de-estudio/pregrado/"
     },
-    "notes": "Coordonnées = campus San Joaquín (commune de Macul, Grand Santiago), où se trouve l'école d'ingénierie ; les coordonnées Wikidata désignaient la Casa Central, au centre de Santiago."
+    "notes": "Coordonnées = campus San Joaquín (commune de Macul, Grand Santiago), où se trouve l'école d'ingénierie ; les coordonnées Wikidata désignaient la Casa Central, au centre de Santiago.",
+    "seats": 9,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "utfsm",
@@ -171,7 +201,13 @@
       "website": "https://www.wikidata.org/wiki/Q457793#P856",
       "engineering_programs": "https://usm.cl/universidad/departamentos/"
     },
-    "notes": "Coordonnées : campus Casa Central de Valparaíso ; l'université a aussi des campus à San Joaquín et Vitacura (Santiago) et des sièges à Viña del Mar et Concepción."
+    "notes": "Coordonnées : campus Casa Central de Valparaíso ; l'université a aussi des campus à San Joaquín et Vitacura (Santiago) et des sièges à Viña del Mar et Concepción.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "uniandes",
@@ -200,7 +236,13 @@
       "website": "https://www.wikidata.org/wiki/Q1569421#P856",
       "engineering_programs": "https://ingenieria.uniandes.edu.co/es/programas/pregrados"
     },
-    "notes": "Coordonnées : campus central (Santa Fe, Bogotá), où la faculté d'ingénierie occupe l'édifice Mario Laserna ; l'université a aussi un site à Carthagène. Le certificat TLS du site officiel est rejeté par curl (chaîne incomplète, 21/12/2026) mais la page s'affiche normalement dans un navigateur : programmes rédigés d'après la page des licences de la faculté d'ingénierie."
+    "notes": "Coordonnées : campus central (Santa Fe, Bogotá), où la faculté d'ingénierie occupe l'édifice Mario Laserna ; l'université a aussi un site à Carthagène. Le certificat TLS du site officiel est rejeté par curl (chaîne incomplète, 21/12/2026) mais la page s'affiche normalement dans un navigateur : programmes rédigés d'après la page des licences de la faculté d'ingénierie.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "pucp",
@@ -229,7 +271,13 @@
       "website": "https://www.wikidata.org/wiki/Q200601#P856",
       "engineering_programs": "https://facultad-ciencias-ingenieria.pucp.edu.pe/"
     },
-    "notes": "Campus principal avenue Universitaria (district de San Miguel, Lima), qui accueille la faculté des sciences et de l'ingénierie. Le site officiel s'ouvre dans un navigateur mais curl rejette son certificat TLS (25/11/2026)."
+    "notes": "Campus principal avenue Universitaria (district de San Miguel, Lima), qui accueille la faculté des sciences et de l'ingénierie. Le site officiel s'ouvre dans un navigateur mais curl rejette son certificat TLS (25/11/2026).",
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ort-uruguay",
@@ -258,7 +306,13 @@
       "website": "https://www.wikidata.org/wiki/Q3772943#P856",
       "engineering_programs": "https://fi.ort.edu.uy/carreras-universitarias"
     },
-    "notes": "Remplace l'Universidad de la República (Udelar), absente du classement THE 2027. Coordonnées = campus Centro (Cuareim 1451), où OpenStreetMap situe la faculté d'ingénierie (node/1197823187) ; l'université a un second campus à Pocitos. La liste des cursus est générée en JavaScript (consultée dans un navigateur)."
+    "notes": "Remplace l'Universidad de la República (Udelar), absente du classement THE 2027. Coordonnées = campus Centro (Cuareim 1451), où OpenStreetMap situe la faculté d'ingénierie (node/1197823187) ; l'université a un second campus à Pocitos. La liste des cursus est générée en JavaScript (consultée dans un navigateur).",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "espol",
@@ -287,6 +341,12 @@
       "website": "https://www.wikidata.org/wiki/Q3732873#P856",
       "engineering_programs": "https://www.espol.edu.ec/es/educacion/grado"
     },
-    "notes": "Le libellé anglais Wikidata reprend le nom espagnol ; le nom anglais retenu est celui de l'article Wikipédia en anglais. Coordonnées = bâtiment de la faculté d'électricité et d'informatique (FIEC), au cœur du pôle des facultés d'ingénierie du campus Gustavo Galindo ; le point Wikidata tombait sur la route d'accès, hors de l'enceinte."
+    "notes": "Le libellé anglais Wikidata reprend le nom espagnol ; le nom anglais retenu est celui de l'article Wikipédia en anglais. Coordonnées = bâtiment de la faculté d'électricité et d'informatique (FIEC), au cœur du pôle des facultés d'ingénierie du campus Gustavo Galindo ; le point Wikidata tombait sur la route d'accès, hors de l'enceinte.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   }
 ]

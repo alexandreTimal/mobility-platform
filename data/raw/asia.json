@@ -26,7 +26,13 @@
       "website": "https://www.wikidata.org/wiki/Q738236#P856",
       "engineering_programs": "https://cde.nus.edu.sg/undergraduate/programmes/"
     },
-    "notes": "Campus de Kent Ridge. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées."
+    "notes": "Campus de Kent Ridge. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "seats": 3,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ntu-singapore",
@@ -55,7 +61,13 @@
       "website": "https://www.wikidata.org/wiki/Q721064#P856",
       "engineering_programs": "https://www.ntu.edu.sg/education/colleges-schools"
     },
-    "notes": null
+    "notes": null,
+    "seats": 4,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tsinghua",
@@ -65,7 +77,7 @@
     "country": "Chine",
     "country_code": "CN",
     "continent": "asia",
-    "latitude": 40.0,
+    "latitude": 40,
     "longitude": 116.3267,
     "wikidata_id": "Q16955",
     "website": "https://www.tsinghua.edu.cn/en/",
@@ -84,7 +96,13 @@
       "website": "https://www.wikidata.org/wiki/Q16955#P856",
       "engineering_programs": "https://www.tsinghua.edu.cn/en/Schools___Departments.htm"
     },
-    "notes": null
+    "notes": null,
+    "seats": 3,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "kaist",
@@ -113,7 +131,13 @@
       "website": "https://www.wikidata.org/wiki/Q39949#P856",
       "engineering_programs": "https://www.kaist.ac.kr/en/html/edu/03.html"
     },
-    "notes": null
+    "notes": null,
+    "seats": 2,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tohoku",
@@ -142,7 +166,13 @@
       "website": "https://www.wikidata.org/wiki/Q1062129#P856",
       "engineering_programs": "https://www.eng.tohoku.ac.jp/english/academics/studies/"
     },
-    "notes": "Coordonnées du campus d'Aobayama (Sendai), où se trouve l'école d'ingénierie (Aobayama East Campus) ; le point Wikidata de l'université tombe sur le campus de Katahira (siège)."
+    "notes": "Coordonnées du campus d'Aobayama (Sendai), où se trouve l'école d'ingénierie (Aobayama East Campus) ; le point Wikidata de l'université tombe sur le campus de Katahira (siège).",
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "kfupm",
@@ -171,7 +201,13 @@
       "website": "https://www.wikidata.org/wiki/Q4116241#P856",
       "engineering_programs": "https://www.kfupm.edu.sa/study/colleges"
     },
-    "notes": null
+    "notes": null,
+    "seats": 6,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "universiti-malaya",
@@ -200,7 +236,13 @@
       "website": "https://www.wikidata.org/wiki/Q1142924#P856",
       "engineering_programs": "https://engine.um.edu.my/undergraduate"
     },
-    "notes": "L'informatique relève d'une faculté distincte, la Faculty of Computer Science and Information Technology (liste des facultés : https://www.um.edu.my/faculties)."
+    "notes": "L'informatique relève d'une faculté distincte, la Faculty of Computer Science and Information Technology (liste des facultés : https://www.um.edu.my/faculties).",
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "qatar-university",
@@ -229,7 +271,13 @@
       "website": "https://www.wikidata.org/wiki/Q1574578#P856",
       "engineering_programs": "https://www.qu.edu.qa/en-us/colleges/engineering"
     },
-    "notes": "Le site officiel ne répond pas à curl le 25/11/2026 (chaîne de certificats TLS incomplète) mais s'ouvre dans un navigateur ; pages vérifiées ainsi. Les coordonnées tombent sur le bâtiment du College of Engineering (campus principal, Doha)."
+    "notes": "Le site officiel ne répond pas à curl le 25/11/2026 (chaîne de certificats TLS incomplète) mais s'ouvre dans un navigateur ; pages vérifiées ainsi. Les coordonnées tombent sur le bâtiment du College of Engineering (campus principal, Doha).",
+    "seats": 7,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "khalifa-university",
@@ -258,7 +306,13 @@
       "website": "https://www.wikidata.org/wiki/Q6399651#P856",
       "engineering_programs": "https://www.ku.ac.ae/academics/undergraduate-programs"
     },
-    "notes": "Deux campus à Abou Dabi : Main Campus (île d'Abou Dabi) et Sas Al Nakhl. Les coordonnées Wikidata, retenues, tombent dans le quartier de Hadbat Al Za'faranah sur l'île, a priori le Main Campus."
+    "notes": "Deux campus à Abou Dabi : Main Campus (île d'Abou Dabi) et Sas Al Nakhl. Les coordonnées Wikidata, retenues, tombent dans le quartier de Hadbat Al Za'faranah sur l'île, a priori le Main Campus.",
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "iisc-bangalore",
@@ -287,7 +341,13 @@
       "website": "https://www.wikidata.org/wiki/Q948720#P856",
       "engineering_programs": "https://www.iisc.ac.in/academics/departments/"
     },
-    "notes": "Établissement surtout orienté master et doctorat ; il propose aussi un Bachelor of Science (Research) et un B.Tech (https://www.iisc.ac.in/ug/)."
+    "notes": "Établissement surtout orienté master et doctorat ; il propose aussi un Bachelor of Science (Research) et un B.Tech (https://www.iisc.ac.in/ug/).",
+    "seats": 5,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "metu",
@@ -316,7 +376,13 @@
       "website": "https://www.wikidata.org/wiki/Q756126#P856",
       "engineering_programs": "https://www.metu.edu.tr/undergraduate-programs-and-degrees"
     },
-    "notes": "Campus d'Ankara retenu ; l'université a aussi un campus en Chypre du Nord (METU Northern Cyprus Campus)."
+    "notes": "Campus d'Ankara retenu ; l'université a aussi un campus en Chypre du Nord (METU Northern Cyprus Campus).",
+    "seats": 11,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "nthu",
@@ -345,7 +411,13 @@
       "website": "https://www.wikidata.org/wiki/Q43406#P856",
       "engineering_programs": "https://nthu-en.site.nthu.edu.tw/p/404-1003-77287.php"
     },
-    "notes": null
+    "notes": null,
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "nazarbayev-university",
@@ -374,7 +446,13 @@
       "website": "https://www.wikidata.org/wiki/Q2783344#P856",
       "engineering_programs": "https://nu.edu.kz/admissions/programs/"
     },
-    "notes": null
+    "notes": null,
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "chulalongkorn",
@@ -403,7 +481,13 @@
       "website": "https://www.wikidata.org/wiki/Q855730#P856",
       "engineering_programs": "https://www.eng.chula.ac.th/en/academics/bachelor"
     },
-    "notes": null
+    "notes": null,
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "itu",
@@ -432,7 +516,13 @@
       "website": "https://www.wikidata.org/wiki/Q344334#P856",
       "engineering_programs": "https://www.itu.edu.tr/en/faculty-list"
     },
-    "notes": "Campus principal d'Ayazağa (Maslak, Sarıyer), où se trouvent la plupart des facultés ; la faculté de génie mécanique est sur le campus de Gümüşsuyu, également à Istanbul."
+    "notes": "Campus principal d'Ayazağa (Maslak, Sarıyer), où se trouvent la plupart des facultés ; la faculté de génie mécanique est sur le campus de Gümüşsuyu, également à Istanbul.",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-the-philippines",
@@ -461,7 +551,13 @@
       "engineering_programs": "https://web.archive.org/web/20260812230109/https://coe.upd.edu.ph/academics-overview/undergraduate-degree-programs/",
       "website": "https://www.wikidata.org/wiki/Q746592#P856"
     },
-    "notes": "Système universitaire national, classé dans son ensemble par THE. Coordonnées : College of Engineering (Melchor Hall) du campus de Diliman, d'après OpenStreetMap ; les programmes cités sont ceux de ce College. Le site du College (coe.upd.edu.ph) présente un certificat TLS refusé par curl et par le navigateur le 25/11/2026 : programmes vérifiés sur la copie de la page officielle archivée par Internet Archive le 12/08/2026."
+    "notes": "Système universitaire national, classé dans son ensemble par THE. Coordonnées : College of Engineering (Melchor Hall) du campus de Diliman, d'après OpenStreetMap ; les programmes cités sont ceux de ce College. Le site du College (coe.upd.edu.ph) présente un certificat TLS refusé par curl et par le navigateur le 25/11/2026 : programmes vérifiés sur la copie de la page officielle archivée par Internet Archive le 12/08/2026.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "itb",
@@ -490,7 +586,13 @@
       "website": "https://www.wikidata.org/wiki/Q1579397#P856",
       "engineering_programs": "https://itb.ac.id/fakultas-dan-sekolah"
     },
-    "notes": "Campus de Ganesha (Bandung) retenu ; Wikidata indique aussi le campus de Jatinangor, situé dans le kabupaten de Sumedang, hors de Bandung."
+    "notes": "Campus de Ganesha (Bandung) retenu ; Wikidata indique aussi le campus de Jatinangor, situé dans le kabupaten de Sumedang, hors de Bandung.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "hust",
@@ -519,7 +621,13 @@
       "website": "https://www.wikidata.org/wiki/Q3075696#P856",
       "engineering_programs": "https://hust.edu.vn/en/organization/schools-and-faculties-551527.html"
     },
-    "notes": "L'URL Wikidata (http://www.hust.edu.vn) ne répond pas le 25/11/2026 ; https://hust.edu.vn/ retenue."
+    "notes": "L'URL Wikidata (http://www.hust.edu.vn) ne répond pas le 25/11/2026 ; https://hust.edu.vn/ retenue.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "buet",
@@ -548,7 +656,13 @@
       "website": "https://www.wikidata.org/wiki/Q506330#P856",
       "engineering_programs": "https://www.buet.ac.bd/web/#/department"
     },
-    "notes": "Nom bengali : Wikipédia donne « বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় », Wikidata « বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় » ; la valeur Wikidata a été retenue, non confirmée sur le site officiel."
+    "notes": "Nom bengali : Wikipédia donne « বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় », Wikidata « বাংলাদেশ প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় » ; la valeur Wikidata a été retenue, non confirmée sur le site officiel.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "georgian-technical-university",
@@ -577,6 +691,12 @@
       "website": "https://www.wikidata.org/wiki/Q1425119#P856",
       "engineering_programs": "https://gtu.ge/en/GTU/Structure/faculties.php"
     },
-    "notes": null
+    "notes": null,
+    "seats": 13,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   }
 ]

@@ -12,6 +12,7 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 - Synchronisation automatique du tableau GitHub Projects et vérification des conventions de PR (Action « Suivi du projet »).
 - `CLAUDE.md` commun au groupe.
 - Rituel de suivi des tâches (`scripts/task.sh`).
+- Conditions d'accès et infos pratiques fictives des 100 destinations (`pnpm data:fiches`), format des fiches complètes (descriptif, langues, coût de la vie) et leur chargement par le seed (#12).
 - `CONTRIBUTING.md`, `LICENSE` (MIT), `CODE_OF_CONDUCT.md` et ce journal.
 - Les 100 universités partenaires et leurs données d'identité sourcées (`data/raw`), avec leur validation (`packages/db`) et la méthode de collecte (`docs/donnees`).
 - Lint et format avec Biome (`pnpm lint`, `pnpm format`), hooks git Lefthook : Biome avant chaque commit, commitlint (Conventional Commits, scopes du projet) sur chaque message.

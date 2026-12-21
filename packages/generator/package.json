@@ -9,7 +9,8 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "generate": "tsx src/cli.ts"
+    "generate": "tsx src/cli.ts",
+    "fiches": "tsx src/fiches-cli.ts"
   },
   "devDependencies": {
     "@types/node": "24.19.3",

@@ -46,6 +46,10 @@ const text = serializeDataset(dataset); // JSON canonique, identique à l'octet 
 
 Génération de 1 000 étudiants sur 100 universités : environ 25 ms (cœur seul), environ 0,25 s pour la commande complète.
 
+## Conditions fictives des destinations
+
+`pnpm data:fiches` écrit dans `data/raw/*.json` les places, seuils et infos pratiques fictives de chaque destination, déduits du rang THE (`src/conditions.ts`, cœur pur ; `src/fiches-cli.ts` fait les I/O). `--check` vérifie sans écrire. Règle : [`data/README.md`](../../data/README.md#champs-fictifs).
+
 ## Tests
 
 ```bash

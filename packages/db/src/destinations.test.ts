@@ -39,6 +39,12 @@ const delft: Destination = {
     engineering_programs: 'https://www.tudelft.nl/en/education',
   },
   notes: null,
+  seats: 3,
+  min_gpa: 3.4,
+  min_english_level: 'C1',
+  duration_months: 5,
+  period: 'S1',
+  tuition_fees_eur: 0,
 };
 
 /** Jeu complet et valide : le bon nombre de destinations par continent, ids et QID uniques. */
@@ -124,6 +130,41 @@ describe('validateDestinations', () => {
     files.europe[2] = { ...delft, id: 'c', wikidata_id: 'Q9003', engineering_programs: 'x'.repeat(301) };
     const fields = problemsOf(files).map((p) => p.split(' : ')[1]);
     expect(fields).toEqual(['latitude', 'longitude', 'engineering_programs']);
+  });
+
+  it('accepte une fiche complète (#12) et refuse ses champs mal formés', () => {
+    const description = Array.from({ length: 90 }, () => 'mot').join(' ');
+    const cost = {
+      housing_eur: 900,
+      food_eur: 350,
+      transport_eur: null,
+      total_monthly_eur: 1400,
+      original: { currency: 'EUR', total_monthly: 1400 },
+      fx_rate: null,
+      source: 'https://www.tudelft.nl/en/cost-of-living',
+      source_type: 'university' as const,
+      retrieved_on: '2026-12-22',
+    };
+    const full = { ...delft, description, teaching_languages: ['en', 'nl'], cost_of_living: cost };
+    const files = validFiles();
+    files.europe[0] = { ...full, id: 'a', wikidata_id: 'Q9001' };
+    expect(problemsOf(files)).toEqual([]);
+
+    files.europe[0] = { ...full, id: 'a', wikidata_id: 'Q9001', description: 'Trop court.' };
+    files.europe[1] = { ...full, id: 'b', wikidata_id: 'Q9002', teaching_languages: ['Anglais'] };
+    files.europe[2] = {
+      ...full,
+      id: 'c',
+      wikidata_id: 'Q9003',
+      cost_of_living: { ...cost, original: { currency: 'USD', total_monthly: 1500 } },
+    };
+    files.europe[3] = { ...full, id: 'd', wikidata_id: 'Q9004', min_english_level: 'B3' as 'B2' };
+    expect(problemsOf(files).map((p) => p.split(' : ')[1])).toEqual([
+      'description',
+      'teaching_languages.0',
+      'cost_of_living.fx_rate',
+      'min_english_level',
+    ]);
   });
 
   it('refuse un classement autre que THE 2027', () => {

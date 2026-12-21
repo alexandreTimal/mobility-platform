@@ -26,7 +26,13 @@
       "website": "https://www.wikidata.org/wiki/Q180865#P856",
       "engineering_programs": "https://discover.engineering.utoronto.ca/programs/"
     },
-    "notes": "Coordonnées = campus St. George (centre de Toronto), où se trouve la faculté d'ingénierie ; l'université a aussi des campus à Mississauga et Scarborough."
+    "notes": "Coordonnées = campus St. George (centre de Toronto), où se trouve la faculté d'ingénierie ; l'université a aussi des campus à Mississauga et Scarborough.",
+    "seats": 4,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "university-of-waterloo",
@@ -55,7 +61,13 @@
       "website": "https://www.wikidata.org/wiki/Q1049470#P856",
       "engineering_programs": "https://uwaterloo.ca/engineering/undergraduate-students/programs-engineering"
     },
-    "notes": "Remplace Polytechnique Montréal, absente du classement THE 2027."
+    "notes": "Remplace Polytechnique Montréal, absente du classement THE 2027.",
+    "seats": 6,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "universite-laval",
@@ -84,7 +96,13 @@
       "website": "https://www.wikidata.org/wiki/Q1067935#P856",
       "engineering_programs": "https://www.fsg.ulaval.ca/etudes/programmes-detudes"
     },
-    "notes": "Campus de la Cité universitaire, à Québec (Wikidata : quartier Cité-Universitaire), où se trouve la Faculté des sciences et de génie."
+    "notes": "Campus de la Cité universitaire, à Québec (Wikidata : quartier Cité-Universitaire), où se trouve la Faculté des sciences et de génie.",
+    "seats": 11,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "uiuc",
@@ -113,7 +131,13 @@
       "website": "https://www.wikidata.org/wiki/Q457281#P856",
       "engineering_programs": "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
     },
-    "notes": "Le campus est à cheval sur Urbana et Champaign (Wikidata indique les deux) ; le point Wikidata tombe dans l'emprise OpenStreetMap de l'université, côté Urbana. Le site officiel ne répond pas aux requêtes automatisées mais s'ouvre dans un navigateur (25/11/2026)."
+    "notes": "Le campus est à cheval sur Urbana et Champaign (Wikidata indique les deux) ; le point Wikidata tombe dans l'emprise OpenStreetMap de l'université, côté Urbana. Le site officiel ne répond pas aux requêtes automatisées mais s'ouvre dans un navigateur (25/11/2026).",
+    "seats": 3,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "georgia-tech",
@@ -142,7 +166,13 @@
       "website": "https://www.wikidata.org/wiki/Q864855#P856",
       "engineering_programs": "https://coe.gatech.edu/schools/schools-college-engineering"
     },
-    "notes": null
+    "notes": null,
+    "seats": 4,
+    "min_gpa": 3.4,
+    "min_english_level": "C1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "virginia-tech",
@@ -171,7 +201,13 @@
       "website": "https://www.wikidata.org/wiki/Q65379#P856",
       "engineering_programs": "https://eng.vt.edu/about/departments.html"
     },
-    "notes": "Nom usuel : Virginia Tech. Coordonnées Wikidata peu précises (3 décimales), mais situées à Blacksburg."
+    "notes": "Nom usuel : Virginia Tech. Coordonnées Wikidata peu précises (3 décimales), mais situées à Blacksburg.",
+    "seats": 7,
+    "min_gpa": 3,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "nc-state",
@@ -200,7 +236,13 @@
       "website": "https://www.wikidata.org/wiki/Q1132346#P856",
       "engineering_programs": "https://www.engr.ncsu.edu/departments/"
     },
-    "notes": "Coordonnées = Centennial Campus (Raleigh), qui regroupe l'ensemble des enseignements et de la recherche en ingénierie (Wikipédia, article « Centennial Campus ») ; l'ancien point Wikidata de l'université tombait sur le campus nord. Coordonnées Wikidata du campus peu précises (3 décimales)."
+    "notes": "Coordonnées = Centennial Campus (Raleigh), qui regroupe l'ensemble des enseignements et de la recherche en ingénierie (Wikipédia, article « Centennial Campus ») ; l'ancien point Wikidata de l'université tombait sur le campus nord. Coordonnées Wikidata du campus peu précises (3 décimales).",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "colorado-school-of-mines",
@@ -229,7 +271,13 @@
       "website": "https://www.wikidata.org/wiki/Q1111367#P856",
       "engineering_programs": "https://www.mines.edu/academics/departments/"
     },
-    "notes": "Remplace University of Colorado Boulder, absente du classement THE 2027."
+    "notes": "Remplace University of Colorado Boulder, absente du classement THE 2027.",
+    "seats": 8,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "rit",
@@ -258,7 +306,13 @@
       "website": "https://www.wikidata.org/wiki/Q2140778#P856",
       "engineering_programs": "https://www.rit.edu/engineering/departments"
     },
-    "notes": "Campus à Henrietta, dans l'agglomération de Rochester (État de New York), conformément à Wikidata."
+    "notes": "Campus à Henrietta, dans l'agglomération de Rochester (État de New York), conformément à Wikidata.",
+    "seats": 10,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "unam",
@@ -287,7 +341,13 @@
       "website": "https://www.wikidata.org/wiki/Q222738#P856",
       "engineering_programs": "https://www.ingenieria.unam.mx/"
     },
-    "notes": "Coordonnées = Ciudad Universitaria (Coyoacán), où se trouve la Facultad de Ingeniería."
+    "notes": "Coordonnées = Ciudad Universitaria (Coyoacán), où se trouve la Facultad de Ingeniería.",
+    "seats": 11,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tec-de-monterrey",
@@ -316,7 +376,13 @@
       "website": "https://www.wikidata.org/wiki/Q1343885#P856",
       "engineering_programs": "https://eic.tec.mx/en/academic-excellence/undergraduate"
     },
-    "notes": "Système multicampus ; coordonnées Wikidata = campus de Monterrey (campus historique). La liste des programmes de la School of Engineering and Sciences est paginée : seules les deux premières pages ont été lues."
+    "notes": "Système multicampus ; coordonnées Wikidata = campus de Monterrey (campus historique). La liste des programmes de la School of Engineering and Sciences est paginée : seules les deux premières pages ont été lues.",
+    "seats": 9,
+    "min_gpa": 2.6,
+    "min_english_level": "B2",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   },
   {
     "id": "ipn",
@@ -345,7 +411,13 @@
       "website": "https://www.wikidata.org/wiki/Q1539696#P856",
       "engineering_programs": "https://www.ipn.mx/oferta-educativa/educacion-superior/"
     },
-    "notes": "Coordonnées Wikidata = Unidad Profesional Adolfo López Mateos (Zacatenco), au nord de Mexico, adresse indiquée sur le site officiel ; ESIME et ESIA y ont une unité, mais d'autres écoles d'ingénierie sont sur d'autres sites (Culhuacán, Ticomán, Azcapotzalco…)."
+    "notes": "Coordonnées Wikidata = Unidad Profesional Adolfo López Mateos (Zacatenco), au nord de Mexico, adresse indiquée sur le site officiel ; ESIME et ESIA y ont une unité, mais d'autres écoles d'ingénierie sont sur d'autres sites (Culhuacán, Ticomán, Azcapotzalco…).",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S1",
+    "tuition_fees_eur": 0
   },
   {
     "id": "universidad-de-costa-rica",
@@ -374,7 +446,13 @@
       "website": "https://www.wikidata.org/wiki/Q1305486#P856",
       "engineering_programs": "https://fing.ucr.ac.cr/"
     },
-    "notes": "Campus Rodrigo Facio (San Pedro, canton de Montes de Oca), dans l'agglomération de San José, siège de la Facultad de Ingeniería."
+    "notes": "Campus Rodrigo Facio (San Pedro, canton de Montes de Oca), dans l'agglomération de San José, siège de la Facultad de Ingeniería.",
+    "seats": 14,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 10,
+    "period": "year",
+    "tuition_fees_eur": 0
   },
   {
     "id": "tec-costa-rica",
@@ -403,6 +481,12 @@
       "website": "https://www.wikidata.org/wiki/Q5174858#P856",
       "engineering_programs": "https://www.tec.ac.cr/carreras"
     },
-    "notes": "Remplace la Universidad Tecnológica de Panamá, absente du classement THE 2027. Coordonnées : campus central (Campus Tecnológico Central) de Cartago, dans l'emprise OpenStreetMap du campus (https://www.openstreetmap.org/way/40819609). La liste officielle des filières ne précise pas le campus de chacune."
+    "notes": "Remplace la Universidad Tecnológica de Panamá, absente du classement THE 2027. Coordonnées : campus central (Campus Tecnológico Central) de Cartago, dans l'emprise OpenStreetMap du campus (https://www.openstreetmap.org/way/40819609). La liste officielle des filières ne précise pas le campus de chacune.",
+    "seats": 12,
+    "min_gpa": 2.2,
+    "min_english_level": "B1",
+    "duration_months": 5,
+    "period": "S2",
+    "tuition_fees_eur": 0
   }
 ]

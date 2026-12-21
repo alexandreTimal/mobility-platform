@@ -20,6 +20,8 @@ export const CONTINENTS = Object.keys(CONTINENT_QUOTAS) as Continent[];
 export const RANKING_NAME = 'THE World University Rankings 2027';
 const THE_PAGE = 'https://www.timeshighereducation.com/world-university-rankings/';
 const MAX_PROGRAMS_LENGTH = 300;
+/** Longueur du descriptif d'une fiche, en mots (#12). */
+export const DESCRIPTION_WORDS = { min: 80, max: 120 } as const;
 
 const url = z.url({ protocol: /^https?$/ });
 const text = z.string().trim().min(1);
@@ -52,6 +54,36 @@ const rankingSchema = z
     path: ['tied'],
   });
 
+const isoDate = z.iso.date();
+/** Montant mensuel en euros arrondi à l'unité ; `null` si la source ne donne pas ce poste. */
+const monthlyEuros = z.number().int().nonnegative().nullable();
+
+/** Coût de la vie mensuel (réel, estimation sourcée) : format dans data/README.md. */
+export const costOfLivingSchema = z
+  .strictObject({
+    housing_eur: monthlyEuros,
+    food_eur: monthlyEuros,
+    transport_eur: monthlyEuros,
+    total_monthly_eur: z.number().int().positive(),
+    original: z.strictObject({
+      currency: z.string().regex(/^[A-Z]{3}$/, 'code ISO 4217 attendu'),
+      total_monthly: z.number().positive(),
+    }),
+    /** Taux de référence BCE (1 EUR = rate × devise) ; `null` si la source est déjà en euros. */
+    fx_rate: z.strictObject({ rate: z.number().positive(), date: isoDate, source: url }).nullable(),
+    source: url,
+    source_type: z.enum(['university', 'national', 'aggregator']),
+    retrieved_on: isoDate,
+  })
+  .refine((c) => (c.original.currency === 'EUR') === (c.fx_rate === null), {
+    message: 'fx_rate vaut null si et seulement si la devise d’origine est EUR',
+    path: ['fx_rate'],
+  });
+
+export type CostOfLiving = z.infer<typeof costOfLivingSchema>;
+
+const wordCount = (value: string) => value.trim().split(/\s+/).length;
+
 export const destinationSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'slug attendu (a-z, 0-9, tirets)'),
   name: text,
@@ -71,8 +103,29 @@ export const destinationSchema = z.strictObject({
     coordinates: url,
     website: url,
     engineering_programs: url,
+    // Facultatives tant que la collecte de #12 est en cours.
+    description: z.array(url).min(1).optional(),
+    teaching_languages: url.optional(),
   }),
   notes: text.nullable(),
+  // Fiche (#12) : contenu réel, facultatif tant que la collecte est en cours.
+  description: text
+    .refine((value) => wordCount(value) >= DESCRIPTION_WORDS.min && wordCount(value) <= DESCRIPTION_WORDS.max, {
+      message: `descriptif attendu entre ${DESCRIPTION_WORDS.min} et ${DESCRIPTION_WORDS.max} mots`,
+    })
+    .optional(),
+  teaching_languages: z
+    .array(z.string().regex(/^[a-z]{2}$/, 'code ISO 639-1 attendu'))
+    .min(1)
+    .optional(),
+  cost_of_living: costOfLivingSchema.optional(),
+  // Fiche (#12) : conditions fictives, écrites par `pnpm data:fiches`.
+  seats: z.number().int().positive(),
+  min_gpa: z.number().min(0).max(4),
+  min_english_level: z.enum(['A2', 'B1', 'B2', 'C1', 'C2']),
+  duration_months: z.number().int().positive(),
+  period: z.enum(['S1', 'S2', 'year']),
+  tuition_fees_eur: z.number().int().nonnegative(),
 });
 
 export type Destination = z.infer<typeof destinationSchema>;
