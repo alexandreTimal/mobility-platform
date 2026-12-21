@@ -193,14 +193,14 @@
       "the_name": "University of the Andes, Colombia",
       "source": "https://www.timeshighereducation.com/world-university-rankings/university-andes-colombia"
     },
-    "engineering_programs": "Faculté d'ingénierie : départements et programmes d'ingénierie biomédicale, civile et environnementale, électrique et électronique, industrielle, mécanique, chimique et alimentaire, systèmes et informatique (sistemas y computación).",
+    "engineering_programs": "Faculté d'ingénierie : licences (pregrados) en génie environnemental, biomédical, civil, alimentaire, électrique, électronique, industriel, mécanique et chimique, en ingénierie des systèmes et informatique (sistemas y computación) et en science des données.",
     "sources": {
       "identity": "https://www.wikidata.org/wiki/Q1569421",
       "coordinates": "https://www.wikidata.org/wiki/Q1569421#P625",
       "website": "https://www.wikidata.org/wiki/Q1569421#P856",
-      "engineering_programs": "https://es.wikipedia.org/wiki/Universidad_de_los_Andes_(Colombia)"
+      "engineering_programs": "https://ingenieria.uniandes.edu.co/es/programas/pregrados"
     },
-    "notes": "Coordonnées : campus central (Santa Fe, Bogotá), où la faculté d'ingénierie occupe l'édifice Mario Laserna ; l'université a aussi un site à Carthagène. Le site officiel (uniandes.edu.co) bloque les accès automatisés (Cloudflare) et curl rejette son certificat TLS (25/11/2026) : URL conservée d'après Wikidata, programmes rédigés d'après Wikipédia."
+    "notes": "Coordonnées : campus central (Santa Fe, Bogotá), où la faculté d'ingénierie occupe l'édifice Mario Laserna ; l'université a aussi un site à Carthagène. Le certificat TLS du site officiel est rejeté par curl (chaîne incomplète, 21/12/2026) mais la page s'affiche normalement dans un navigateur : programmes rédigés d'après la page des licences de la faculté d'ingénierie."
   },
   {
     "id": "pucp",
