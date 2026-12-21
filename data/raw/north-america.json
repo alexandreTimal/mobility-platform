@@ -24,15 +24,41 @@
       "identity": "https://www.wikidata.org/wiki/Q180865",
       "coordinates": "https://www.wikidata.org/wiki/Q180865#P625",
       "website": "https://www.wikidata.org/wiki/Q180865#P856",
-      "engineering_programs": "https://discover.engineering.utoronto.ca/programs/"
+      "engineering_programs": "https://discover.engineering.utoronto.ca/programs/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Toronto",
+        "https://discover.engineering.utoronto.ca/programs/engineering-programs/",
+        "https://www.studentlife.utoronto.ca/task/living-costs-in-toronto/"
+      ],
+      "teaching_languages": "https://learningabroad.utoronto.ca/inbound-visiting/inbound-exchange/am-i-eligible/"
     },
-    "notes": "Coordonnées = campus St. George (centre de Toronto), où se trouve la faculté d'ingénierie ; l'université a aussi des campus à Mississauga et Scarborough.",
+    "notes": "Coordonnées = campus St. George (centre de Toronto), où se trouve la faculté d'ingénierie ; l'université a aussi des campus à Mississauga et Scarborough.\nCoût de la vie : dépenses mensuelles moyennes d'un étudiant vivant hors campus dans le Grand Toronto, estimation 2026 ; total non publié, calculé comme la somme des postes de vie publiés (logement, électricité 65+, internet 60-115, téléphone 50-100, assurance locataire 30-50, alimentation 350+, transport, vêtements 50-100, loisirs 200), hors livres et fonds d'urgence ; alimentation et électricité sont des minimums (« + ») ; milieu des fourchettes, montants mensuels.",
     "seats": 4,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1827 par charte royale sous le nom de King's College, l'Université de Toronto est une université publique de recherche répartie sur trois campus : St. George, Mississauga et Scarborough. Elle compte plus de 100 000 étudiants et propose plus de 700 programmes de premier cycle. Sa Faculty of Applied Science & Engineering offre huit programmes de génie (chimique, civil, informatique, électrique, industriel, des matériaux, minéral et mécanique) ainsi que le programme Engineering Science ; un stage de 12 à 16 mois (PEY Co-op) est possible après la troisième année. À Toronto, la plupart des étudiants n'ont pas de voiture et utilisent les transports en commun de la TTC ; la colocation aide à réduire le coût du logement.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 1260,
+      "food_eur": 225,
+      "transport_eur": 48,
+      "total_monthly_eur": 1883,
+      "original": {
+        "currency": "CAD",
+        "total_monthly": 2928
+      },
+      "fx_rate": {
+        "rate": 1.555,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CAD.EUR.SP00.A"
+      },
+      "source": "https://www.studentlife.utoronto.ca/task/living-costs-in-toronto/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-waterloo",
@@ -59,15 +85,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1049470",
       "coordinates": "https://www.wikidata.org/wiki/Q1049470#P625",
       "website": "https://www.wikidata.org/wiki/Q1049470#P856",
-      "engineering_programs": "https://uwaterloo.ca/engineering/undergraduate-students/programs-engineering"
+      "engineering_programs": "https://uwaterloo.ca/engineering/undergraduate-students/programs-engineering",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Waterloo",
+        "https://uwaterloo.ca/engineering/undergraduate-students/programs-engineering",
+        "https://uwaterloo.ca/international-experience/exchange-and-study-abroad/come-waterloo/life-at-waterloo"
+      ],
+      "teaching_languages": "https://uwaterloo.ca/international-experience/exchange-and-study-abroad/come-waterloo/how-to-apply"
     },
-    "notes": "Remplace Polytechnique Montréal, absente du classement THE 2027.",
+    "notes": "Remplace Polytechnique Montréal, absente du classement THE 2027.\nCoût de la vie : coût de la vie par trimestre (4 mois) publié pour les étudiants en échange ; total calculé comme la somme logement + alimentation + dépenses personnelles (2 140), hors livres (500-1 500) et frais accessoires (600) ; le transport est « Included » (abonnement de bus fourni) ; milieu des fourchettes, montants semestriels, ramenés au mois (4 mois).",
     "seats": 6,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Issue d'une structure créée en 1956 et devenue université en 1959 pour former des ingénieurs et des techniciens, l'Université de Waterloo est une université publique de recherche de l'Ontario. Son campus principal de 404 hectares jouxte le centre de Waterloo et le parc Waterloo ; elle comptait environ 36 000 étudiants de premier cycle et 6 200 aux cycles supérieurs en 2020. Son programme d'enseignement coopératif (co-op) réunit plus de 20 000 étudiants. La Faculty of Engineering propose notamment le génie architectural, biomédical, chimique, civil, électrique, environnemental, géologique, mécanique, mécatronique, logiciel et des nanotechnologies. Les étudiants en échange reçoivent un abonnement de bus du réseau Grand River pour leurs déplacements locaux.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 740,
+      "food_eur": 273,
+      "transport_eur": null,
+      "total_monthly_eur": 1357,
+      "original": {
+        "currency": "CAD",
+        "total_monthly": 2110
+      },
+      "fx_rate": {
+        "rate": 1.555,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CAD.EUR.SP00.A"
+      },
+      "source": "https://uwaterloo.ca/international-experience/exchange-and-study-abroad/come-waterloo/life-at-waterloo",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "universite-laval",
@@ -94,15 +146,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1067935",
       "coordinates": "https://www.wikidata.org/wiki/Q1067935#P625",
       "website": "https://www.wikidata.org/wiki/Q1067935#P856",
-      "engineering_programs": "https://www.fsg.ulaval.ca/etudes/programmes-detudes"
+      "engineering_programs": "https://www.fsg.ulaval.ca/etudes/programmes-detudes",
+      "description": [
+        "https://fr.wikipedia.org/wiki/Universit%C3%A9_Laval",
+        "https://www.fsg.ulaval.ca/etudes/programmes-detudes",
+        "https://www.ulaval.ca/en/ulaval-experience/plan-your-studies/fees-and-budgeting"
+      ],
+      "teaching_languages": "https://www.ulaval.ca/international/mobilite/etudiants-de-linternational/echanges-etudiants"
     },
-    "notes": "Campus de la Cité universitaire, à Québec (Wikidata : quartier Cité-Universitaire), où se trouve la Faculté des sciences et de génie.",
+    "notes": "Campus de la Cité universitaire, à Québec (Wikidata : quartier Cité-Universitaire), où se trouve la Faculté des sciences et de génie.\nCoût de la vie : dépenses annuelles 2026-2027 d'un étudiant international de 1er cycle (sessions d'automne et d'hiver, septembre à avril), logement en résidence ou en colocation hors campus ; total calculé comme logement + épicerie + « dépenses liées aux études, soins de santé et autres dépenses personnelles » (6 170), hors droits de scolarité et assurance santé (900) ; transport inclus dans les droits de scolarité ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (8 mois).",
     "seats": 11,
     "min_gpa": 2.6,
-    "min_english_level": "B2",
+    "min_english_level": "B1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1852 à l'initiative du Séminaire de Québec, l'Université Laval est une université francophone dont le campus principal se trouve dans l'arrondissement de Sainte-Foy–Sillery–Cap-Rouge, à Québec. En 2022, elle proposait environ 550 programmes à 46 586 étudiants et accueillait près de 6 600 étudiants étrangers chaque année. Sa Faculté des sciences et de génie offre des baccalauréats en génie chimique, civil, des eaux, électrique, géologique, industriel, informatique, logiciel, mécanique, physique, des mines et de la minéralurgie, et des matériaux et de la métallurgie. Les étudiants non francophones peuvent suivre des cours de français langue étrangère. Le laissez-passer de transport en commun de Québec et de Lévis est inclus dans les droits de scolarité pour les sessions d'automne et d'hiver.",
+    "teaching_languages": ["fr"],
+    "cost_of_living": {
+      "housing_eur": 605,
+      "food_eur": 495,
+      "transport_eur": null,
+      "total_monthly_eur": 1596,
+      "original": {
+        "currency": "CAD",
+        "total_monthly": 2481
+      },
+      "fx_rate": {
+        "rate": 1.555,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CAD.EUR.SP00.A"
+      },
+      "source": "https://www.ulaval.ca/en/ulaval-experience/plan-your-studies/fees-and-budgeting",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "uiuc",
@@ -129,15 +207,40 @@
       "identity": "https://www.wikidata.org/wiki/Q457281",
       "coordinates": "https://www.wikidata.org/wiki/Q457281#P625",
       "website": "https://www.wikidata.org/wiki/Q457281#P856",
-      "engineering_programs": "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      "engineering_programs": "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+        "https://grainger.illinois.edu/academics/undergraduate/majors-and-minors"
+      ],
+      "teaching_languages": "https://studyabroad.illinois.edu/incoming-students/incoming-application-process/instructions-components/"
     },
-    "notes": "Le campus est à cheval sur Urbana et Champaign (Wikidata indique les deux) ; le point Wikidata tombe dans l'emprise OpenStreetMap de l'université, côté Urbana. Le site officiel ne répond pas aux requêtes automatisées mais s'ouvre dans un navigateur (25/11/2026).",
+    "notes": "Le campus est à cheval sur Urbana et Champaign (Wikidata indique les deux) ; le point Wikidata tombe dans l'emprise OpenStreetMap de l'université, côté Urbana. Le site officiel ne répond pas aux requêtes automatisées mais s'ouvre dans un navigateur (25/11/2026).\nCoût de la vie : dépenses estimées 2026-2027 pour un étudiant de premier cycle non résident/international ; « Food & Housing » regroupés dans housing (chambre double en résidence + plan de repas, seul scénario publié) ; total calculé comme Food & Housing + « Other » (2 840 : transport, vêtements, loisirs, divers), hors frais de campus (dont assurance santé) et livres ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (9 mois).",
     "seats": 3,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1867, l'Université de l'Illinois à Urbana-Champaign est une université publique de recherche bénéficiaire de la loi sur les land-grant colleges et le campus fondateur du système de l'University of Illinois. Elle compte plus de 59 000 étudiants, 16 écoles et collèges et 651 bâtiments sur environ 2 578 hectares. Le Grainger College of Engineering propose notamment le génie aérospatial, agricole et biologique, la bio-ingénierie, le génie chimique, civil, environnemental, électrique, informatique, industriel, des matériaux, mécanique et nucléaire, ainsi que l'informatique. Le campus accueille le National Center for Supercomputing Applications et un parc de recherche réunissant plus de 90 start-up et entreprises. Ses équipes sportives, les Fighting Illini, évoluent dans la Big Ten Conference.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 1615,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1905,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 2078
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://registrar.illinois.edu/tuition-fees/tuition-fee-rates/tf-rates-academic-year/ug-additional-expenses-2627/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "georgia-tech",
@@ -164,15 +267,40 @@
       "identity": "https://www.wikidata.org/wiki/Q864855",
       "coordinates": "https://www.wikidata.org/wiki/Q864855#P625",
       "website": "https://www.wikidata.org/wiki/Q864855#P856",
-      "engineering_programs": "https://coe.gatech.edu/schools/schools-college-engineering"
+      "engineering_programs": "https://coe.gatech.edu/schools/schools-college-engineering",
+      "description": [
+        "https://en.wikipedia.org/wiki/Georgia_Tech",
+        "https://coe.gatech.edu/schools/schools-college-engineering"
+      ],
+      "teaching_languages": "https://isss.oie.gatech.edu/content/undergraduate-exchange-application"
     },
-    "notes": null,
+    "notes": "Coût de la vie : coût d'attendance 2026-2027, étudiant de premier cycle « Current and Transfer Out of Country », logement hors campus (2 semestres) ; total calculé comme logement + plan de repas + dépenses personnelles (2 800) + transport, hors frais de scolarité, frais obligatoires et livres ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (9 mois).",
     "seats": 4,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé en 1885 sous le nom de Georgia School of Technology, le Georgia Institute of Technology est une université publique de recherche et un institut de technologie situé à Atlanta, en Géorgie, avec des campus satellites à Savannah et à Metz. D'abord limité au génie mécanique, son enseignement s'est étendu au génie électrique, civil et chimique dès 1901 ; l'institut compte aujourd'hui sept collèges. Son College of Engineering regroupe des écoles de génie aérospatial, biomédical, chimique et biomoléculaire, civil et environnemental, électrique et informatique, industriel et des systèmes, de science des matériaux et de génie mécanique. Ses équipes sportives concourent en division I de la NCAA, au sein de l'Atlantic Coast Conference.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 1231,
+      "food_eur": 643,
+      "transport_eur": 98,
+      "total_monthly_eur": 2257,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 2462
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://finaid.gatech.edu/costs/undergraduate-costs",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "virginia-tech",
@@ -199,15 +327,37 @@
       "identity": "https://www.wikidata.org/wiki/Q65379",
       "coordinates": "https://www.wikidata.org/wiki/Q65379#P625",
       "website": "https://www.wikidata.org/wiki/Q65379#P856",
-      "engineering_programs": "https://eng.vt.edu/about/departments.html"
+      "engineering_programs": "https://eng.vt.edu/about/departments.html",
+      "description": ["https://en.wikipedia.org/wiki/Virginia_Tech", "https://eng.vt.edu/about/departments.html"],
+      "teaching_languages": "https://www.globaleducation.vt.edu/students/Inbound-Exchange/beforeapplying.html"
     },
-    "notes": "Nom usuel : Virginia Tech. Coordonnées Wikidata peu précises (3 décimales), mais situées à Blacksburg.",
+    "notes": "Nom usuel : Virginia Tech. Coordonnées Wikidata peu précises (3 décimales), mais situées à Blacksburg.\nCoût de la vie : coût d'attendance 2026-2027, étudiant de premier cycle hors État, logement hors campus ; total calculé comme logement + alimentation + dépenses personnelles (3 150) + transport, hors frais de scolarité, frais, fournitures (1 120), frais de prêt et ordinateur ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (9 mois).",
     "seats": 7,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1872 sous le nom de Virginia Agricultural and Mechanical College, Virginia Tech est une université publique de recherche bénéficiaire de la loi sur les land-grant colleges, dont le campus principal se trouve à Blacksburg, en Virginie. Elle propose 280 programmes de premier cycle et de cycles supérieurs à plus de 38 000 étudiants et compte un corps de cadets. Son College of Engineering couvre le génie aérospatial et océanique, des systèmes biologiques, biomédical, chimique, civil et environnemental, électrique et informatique, industriel, des matériaux, mécanique et minier, ainsi que l'informatique et la construction. L'université dispose aussi d'un site d'études à Riva San Vitale, en Suisse. Ses équipes, les Hokies, jouent dans l'Atlantic Coast Conference.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 948,
+      "food_eur": 391,
+      "transport_eur": 307,
+      "total_monthly_eur": 1967,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 2146
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://finaid.vt.edu/content/dam/finaid_vt_edu/Cost_of_Attendance/2627/UGNROF_UPDATED_08262026.pdf",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "nc-state",
@@ -234,15 +384,40 @@
       "identity": "https://www.wikidata.org/wiki/Q1132346",
       "coordinates": "https://www.wikidata.org/wiki/Q24779#P625",
       "website": "https://www.wikidata.org/wiki/Q1132346#P856",
-      "engineering_programs": "https://www.engr.ncsu.edu/departments/"
+      "engineering_programs": "https://www.engr.ncsu.edu/departments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/North_Carolina_State_University",
+        "https://www.engr.ncsu.edu/departments/"
+      ],
+      "teaching_languages": "https://studyabroad.ncsu.edu/incoming-student/english-proficiency/"
     },
-    "notes": "Coordonnées = Centennial Campus (Raleigh), qui regroupe l'ensemble des enseignements et de la recherche en ingénierie (Wikipédia, article « Centennial Campus ») ; l'ancien point Wikidata de l'université tombait sur le campus nord. Coordonnées Wikidata du campus peu précises (3 décimales).",
+    "notes": "Coordonnées = Centennial Campus (Raleigh), qui regroupe l'ensemble des enseignements et de la recherche en ingénierie (Wikipédia, article « Centennial Campus ») ; l'ancien point Wikidata de l'université tombait sur le campus nord. Coordonnées Wikidata du campus peu précises (3 décimales).\nCoût de la vie : coût d'attendance 2026-2027, étudiant de premier cycle hors État (Out-of-State Residents), logement hors campus, semestres d'automne et de printemps ; total calculé comme logement + alimentation + dépenses personnelles (1 650) + transport, hors frais de scolarité, livres et frais de prêt ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (9 mois).",
     "seats": 8,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1887 comme collège agricole et mécanique, North Carolina State University est une université publique de recherche bénéficiaire de la loi sur les land-grant colleges, située à Raleigh, en Caroline du Nord, et membre du système de l'University of North Carolina. Elle accueille près de 40 000 étudiants sur un campus principal en briques rouges, autour du Memorial Belltower, et sur le Centennial Campus, où recherche universitaire et partenaires publics et privés se côtoient. Son College of Engineering propose le génie biomédical, chimique et biomoléculaire, civil, de la construction et environnemental, électrique et informatique, industriel, des matériaux, mécanique et aérospatial, nucléaire, ainsi que l'informatique. Avec Duke et l'UNC Chapel Hill, elle forme le Research Triangle.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 999,
+      "food_eur": 681,
+      "transport_eur": 210,
+      "total_monthly_eur": 2058,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 2245
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://studentservices.ncsu.edu/finances/estimated-cost-of-attendance/undergraduate-student-estimated-cost-of-attendance/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "colorado-school-of-mines",
@@ -269,15 +444,40 @@
       "identity": "https://www.wikidata.org/wiki/Q1111367",
       "coordinates": "https://www.wikidata.org/wiki/Q1111367#P625",
       "website": "https://www.wikidata.org/wiki/Q1111367#P856",
-      "engineering_programs": "https://www.mines.edu/academics/departments/"
+      "engineering_programs": "https://www.mines.edu/academics/departments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Colorado_School_of_Mines",
+        "https://www.mines.edu/academics/departments/"
+      ],
+      "teaching_languages": "https://www.mines.edu/academics/departments/"
     },
-    "notes": "Remplace University of Colorado Boulder, absente du classement THE 2027.",
+    "notes": "Remplace University of Colorado Boulder, absente du classement THE 2027.\nCoût de la vie : budget 2026-2027 hors campus, étudiant de premier cycle non résident du Colorado ; logement et nourriture regroupés dans housing (« Housing/Food Allowance ») ; total non publié pour les seuls frais de vie = logement et nourriture 17 658 + dépenses personnelles 1 696 + transport 1 512 ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (9 mois).",
     "seats": 8,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1874, la Colorado School of Mines est une université publique de recherche située à Golden, dans le Colorado. Elle accueillait 8 247 étudiants à l'automne 2025, dont 6 371 en premier cycle, et ne délivre de diplômes qu'en sciences, ingénierie et mathématiques (plus l'économie), avec une orientation vers l'énergie et l'environnement. Ses départements couvrent notamment le génie chimique et biologique, civil et environnemental, électrique, mécanique, métallurgique et des matériaux, ainsi que l'informatique, les mathématiques appliquées et la physique. Le campus de 151 hectares, au sud-ouest du centre de Golden et bordé par la Clear Creek, réunit deux centres étudiants, huit résidences et des installations sportives.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 1799,
+      "food_eur": null,
+      "transport_eur": 154,
+      "total_monthly_eur": 2126,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 2318
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://www.mines.edu/financial-aid/undergraduates/cost-of-attendance/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "rit",
@@ -304,15 +504,40 @@
       "identity": "https://www.wikidata.org/wiki/Q2140778",
       "coordinates": "https://www.wikidata.org/wiki/Q2140778#P625",
       "website": "https://www.wikidata.org/wiki/Q2140778#P856",
-      "engineering_programs": "https://www.rit.edu/engineering/departments"
+      "engineering_programs": "https://www.rit.edu/engineering/departments",
+      "description": [
+        "https://en.wikipedia.org/wiki/Rochester_Institute_of_Technology",
+        "https://www.rit.edu/engineering/departments"
+      ],
+      "teaching_languages": "https://www.rit.edu/engineering/departments"
     },
-    "notes": "Campus à Henrietta, dans l'agglomération de Rochester (État de New York), conformément à Wikidata.",
+    "notes": "Campus à Henrietta, dans l'agglomération de Rochester (État de New York), conformément à Wikidata.\nCoût de la vie : budget 2026-2027 des nouveaux étudiants de premier cycle à temps plein (chambre double et formule de repas standard) ; RIT applique la même allocation logement et nourriture hors campus ; transport publié seulement dans une ligne regroupant livres, dépenses personnelles, transport et frais de prêt (2 890 USD), donc exclu ; total = somme logement + nourriture ; milieu des fourchettes, montants pour l'année universitaire, ramenés au mois (9 mois).",
     "seats": 10,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé en 1829, le Rochester Institute of Technology est une université privée de recherche installée à Henrietta, en banlieue de Rochester (État de New York). Il comptait 18 532 étudiants de premier cycle et 2 875 de cycles supérieurs à l'automne 2025, et accueille le National Technical Institute for the Deaf. Le Kate Gleason College of Engineering propose le génie biomédical, chimique, informatique, électrique et microélectronique, industriel et des systèmes, et mécanique. Son programme de co-op, lancé en 1912, fait alterner périodes de cours et de travail en entreprise. Le campus de 5,3 km², en partie boisé, compte plus de 150 clubs étudiants, un centre sportif, la Gordon Field House, et des équipes engagées en NCAA Division III.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 1028,
+      "food_eur": 742,
+      "transport_eur": null,
+      "total_monthly_eur": 1770,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 1930
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://www.rit.edu/tuition",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "unam",
@@ -339,15 +564,41 @@
       "identity": "https://www.wikidata.org/wiki/Q222738",
       "coordinates": "https://www.wikidata.org/wiki/Q222738#P625",
       "website": "https://www.wikidata.org/wiki/Q222738#P856",
-      "engineering_programs": "https://www.ingenieria.unam.mx/"
+      "engineering_programs": "https://www.ingenieria.unam.mx/",
+      "description": [
+        "https://en.wikipedia.org/wiki/National_Autonomous_University_of_Mexico",
+        "https://www.ingenieria.unam.mx/",
+        "https://internacional.ingenieria.unam.mx/movilidad_entrante_asignaturas_en.php"
+      ],
+      "teaching_languages": "https://internacional.ingenieria.unam.mx/movilidad_entrante_asignaturas_en.php"
     },
-    "notes": "Coordonnées = Ciudad Universitaria (Coyoacán), où se trouve la Facultad de Ingeniería.",
+    "notes": "Coordonnées = Ciudad Universitaria (Coyoacán), où se trouve la Facultad de Ingeniería.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 11,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée sous sa forme moderne en 1910, l'Université nationale autonome du Mexique est une université publique de recherche qui compte plus de 324 000 étudiants. Son campus principal, la Ciudad Universitaria, situé dans l'arrondissement de Coyoacán au sud de Mexico, est en partie inscrit au patrimoine mondial de l'UNESCO depuis 2007. La Facultad de Ingeniería y propose 15 licences, dont le génie aérospatial, civil, électrique-électronique, informatique, des télécommunications, mécanique, mécatronique, industriel, pétrolier, géologique et les systèmes biomédicaux ; certains groupes y suivent des cours entièrement en anglais. La vie du campus est marquée par le club de football universitaire, qui joue au stade olympique universitaire, et par les offrandes du Jour des morts dressées chaque année sur la place principale.",
+    "teaching_languages": ["es", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1288,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 1405
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://consulmex.sre.gob.mx/houston/images/Visas/2025/residente-temporal-estudiante-2025.pdf",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "tec-de-monterrey",
@@ -374,15 +625,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1343885",
       "coordinates": "https://www.wikidata.org/wiki/Q1343885#P625",
       "website": "https://www.wikidata.org/wiki/Q1343885#P856",
-      "engineering_programs": "https://eic.tec.mx/en/academic-excellence/undergraduate"
+      "engineering_programs": "https://eic.tec.mx/en/academic-excellence/undergraduate",
+      "description": [
+        "https://en.wikipedia.org/wiki/Monterrey_Institute_of_Technology_and_Higher_Education",
+        "https://eic.tec.mx/en/academic-excellence/undergraduate",
+        "https://studyinmexico.tec.mx/sites/g/files/vgjovo1856/files/Tec%20de%20Monterrey%20Student%20Factsheet%202027%20%5BENG%5D%20%281%29.pdf"
+      ],
+      "teaching_languages": "https://studyinmexico.tec.mx/sites/g/files/vgjovo1856/files/Tec%20de%20Monterrey%20Student%20Factsheet%202027%20%5BENG%5D%20%281%29.pdf"
     },
-    "notes": "Système multicampus ; coordonnées Wikidata = campus de Monterrey (campus historique). La liste des programmes de la School of Engineering and Sciences est paginée : seules les deux premières pages ont été lues.",
+    "notes": "Système multicampus ; coordonnées Wikidata = campus de Monterrey (campus historique). La liste des programmes de la School of Engineering and Sciences est paginée : seules les deux premières pages ont été lues.\nCoût de la vie : fiche étudiants en échange 2027, budget par semestre, scénario logement indépendant ; total non publié = somme logement + repas + dépenses personnelles (900-1 500 USD) ; transport non publié ; assurance exclue ; milieu des fourchettes, montants semestriels, ramenés au mois (4.5 mois).",
     "seats": 9,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé en 1943 à Monterrey par un groupe d'entrepreneurs mené par Eugenio Garza Sada, le Tecnológico de Monterrey est une université privée de recherche qui compte aujourd'hui 35 campus répartis dans 25 villes mexicaines ; le campus de Monterrey, inauguré en 1947, en est le campus principal. Sa School of Engineering and Sciences propose notamment le génie mécanique, mécatronique, électronique, industriel et des systèmes, chimique, la robotique et les systèmes numériques, les nanotechnologies, ainsi que la science des données et le génie mathématique. Les étudiants en échange suivent des cours en espagnol ou en anglais, sur des semestres de 17 semaines, et choisissent entre résidence universitaire, famille d'accueil ou logement indépendant.",
+    "teaching_languages": ["es", "en"],
+    "cost_of_living": {
+      "housing_eur": 708,
+      "food_eur": 433,
+      "transport_eur": null,
+      "total_monthly_eur": 1385,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 1511
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://studyinmexico.tec.mx/sites/g/files/vgjovo1856/files/Tec%20de%20Monterrey%20Student%20Factsheet%202027%20%5BENG%5D%20%281%29.pdf",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "ipn",
@@ -409,15 +686,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1539696",
       "coordinates": "https://www.wikidata.org/wiki/Q1539696#P625",
       "website": "https://www.wikidata.org/wiki/Q1539696#P856",
-      "engineering_programs": "https://www.ipn.mx/oferta-educativa/educacion-superior/"
+      "engineering_programs": "https://www.ipn.mx/oferta-educativa/educacion-superior/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Instituto_Polit%C3%A9cnico_Nacional",
+        "https://www.ipn.mx/oferta-educativa/educacion-superior/",
+        "https://www.ipn.mx/assets/files/dri/docs/Formatos/2026/DVI/ipns-english-offer.-2026pdf.pdf"
+      ],
+      "teaching_languages": "https://www.ipn.mx/assets/files/dri/docs/Formatos/2026/DVI/ipns-english-offer.-2026pdf.pdf"
     },
-    "notes": "Coordonnées Wikidata = Unidad Profesional Adolfo López Mateos (Zacatenco), au nord de Mexico, adresse indiquée sur le site officiel ; ESIME et ESIA y ont une unité, mais d'autres écoles d'ingénierie sont sur d'autres sites (Culhuacán, Ticomán, Azcapotzalco…).",
+    "notes": "Coordonnées Wikidata = Unidad Profesional Adolfo López Mateos (Zacatenco), au nord de Mexico, adresse indiquée sur le site officiel ; ESIME et ESIA y ont une unité, mais d'autres écoles d'ingénierie sont sur d'autres sites (Culhuacán, Ticomán, Azcapotzalco…).\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 14,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé le 1er janvier 1936 sous la présidence de Lázaro Cárdenas, l'Institut polytechnique national est une institution publique qui accueille 171 581 élèves et étudiants, du lycée au doctorat, dans 98 unités académiques. Son campus principal, l'unité professionnelle Adolfo López Mateos (Zacatenco), couvre environ 2,1 km² au nord de Mexico. L'ingénierie y est enseignée dans des écoles supérieures comme l'ESIME, l'ESIA, l'ESCOM, l'ESIQIE ou l'UPIITA : génie électrique, civil, mécanique, mécatronique, aéronautique, chimique, informatique et intelligence artificielle, entre autres. L'ESCOM ouvre aux étudiants en échange des cours en anglais en génie des systèmes informatiques. L'institut aligne 27 équipes sportives universitaires et gère la chaîne de télévision publique Canal Once.",
+    "teaching_languages": ["es", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1288,
+      "original": {
+        "currency": "USD",
+        "total_monthly": 1405
+      },
+      "fx_rate": {
+        "rate": 1.0907,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A"
+      },
+      "source": "https://consulmex.sre.gob.mx/houston/images/Visas/2025/residente-temporal-estudiante-2025.pdf",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "universidad-de-costa-rica",
@@ -444,15 +747,24 @@
       "identity": "https://www.wikidata.org/wiki/Q1305486",
       "coordinates": "https://www.wikidata.org/wiki/Q1305486#P625",
       "website": "https://www.wikidata.org/wiki/Q1305486#P856",
-      "engineering_programs": "https://fing.ucr.ac.cr/"
+      "engineering_programs": "https://fing.ucr.ac.cr/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Costa_Rica",
+        "https://fing.ucr.ac.cr/",
+        "https://oaice.ucr.ac.cr/sites/default/files/2026-07/Fact%20Sheet%20UCR%20Espa%C3%B1ol%202027..pdf"
+      ],
+      "teaching_languages": "https://oaice.ucr.ac.cr/sites/default/files/2026-07/Fact%20Sheet%20UCR%20Espa%C3%B1ol%202027..pdf"
     },
-    "notes": "Campus Rodrigo Facio (San Pedro, canton de Montes de Oca), dans l'agglomération de San José, siège de la Facultad de Ingeniería.",
+    "notes": "Campus Rodrigo Facio (San Pedro, canton de Montes de Oca), dans l'agglomération de San José, siège de la Facultad de Ingeniería.\nCoût de la vie : La fiche officielle 2027 des étudiants visiteurs (OAICE) ne donne que les frais de scolarité et indique l'absence de résidence, sans budget de vie. Côté gouvernement, la DGME (migracion.go.cr) n'a pas pu être lue (protection anti-robot, HTTP 403) et les sources secondaires indiquent que la solvabilité des étudiants se prouve par une attestation d'expert-comptable, sans montant fixe propre aux étudiants. Le seuil général d'entrée de 100 USD par mois de séjour, cité par des résultats de recherche, n'a pas été vérifié sur la page et ne concerne pas spécifiquement le permis d'études.",
     "seats": 14,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 10,
     "period": "year",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Héritière de l'Universidad de Santo Tomás fondée en 1843, l'Université du Costa Rica est une université publique qui accueille environ 45 000 étudiants. Son campus principal, la Ciudad Universitaria Rodrigo Facio, s'étend sur 100 hectares à San Pedro de Montes de Oca, dans l'agglomération de San José, et l'université dispose de campus régionaux dans tout le pays. La Facultad de Ingeniería regroupe les écoles de génie des biosystèmes, civil, électrique, industriel, mécanique, chimique et topographique, ainsi que l'École des sciences informatiques. Les cours sont donnés en espagnol, avec un niveau B2 demandé aux étudiants en échange. L'université n'a pas de résidence pour eux : ils se logent par leurs propres moyens, à l'aide d'offres partagées avant l'arrivée.",
+    "teaching_languages": ["es"],
+    "cost_of_living": null
   },
   {
     "id": "tec-costa-rica",
@@ -479,14 +791,23 @@
       "identity": "https://www.wikidata.org/wiki/Q5174858",
       "coordinates": "https://www.wikidata.org/wiki/Q5174858#P625",
       "website": "https://www.wikidata.org/wiki/Q5174858#P856",
-      "engineering_programs": "https://www.tec.ac.cr/carreras"
+      "engineering_programs": "https://www.tec.ac.cr/carreras",
+      "description": [
+        "https://en.wikipedia.org/wiki/Costa_Rica_Institute_of_Technology",
+        "https://www.tec.ac.cr/carreras",
+        "https://www.tec.ac.cr/sites/default/files/media/doc/itcr_programa_de_movilidad_estudiantil_2020.pdf"
+      ],
+      "teaching_languages": "https://www.tec.ac.cr/sites/default/files/media/doc/itcr_programa_de_movilidad_estudiantil_2020.pdf"
     },
-    "notes": "Remplace la Universidad Tecnológica de Panamá, absente du classement THE 2027. Coordonnées : campus central (Campus Tecnológico Central) de Cartago, dans l'emprise OpenStreetMap du campus (https://www.openstreetmap.org/way/40819609). La liste officielle des filières ne précise pas le campus de chacune.",
+    "notes": "Remplace la Universidad Tecnológica de Panamá, absente du classement THE 2027. Coordonnées : campus central (Campus Tecnológico Central) de Cartago, dans l'emprise OpenStreetMap du campus (https://www.openstreetmap.org/way/40819609). La liste officielle des filières ne précise pas le campus de chacune.\nCoût de la vie : Le TEC ne publie pas de budget de vie pour les étudiants en échange (seulement des frais d'assurance et de carte, 10 USD chacun, dans sa fiche 2020). Côté gouvernement, la DGME (migracion.go.cr) n'a pas pu être lue (HTTP 403) et aucun montant fixe propre au permis d'études n'a été trouvé.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créé par la loi n° 4777 du 10 juin 1971, l'Institut technologique du Costa Rica est une institution publique autonome d'enseignement supérieur consacrée à la technologie et aux sciences associées. Son campus principal se trouve dans le district de Dulce Nombre, en périphérie de Cartago, à 24 km à l'est de San José ; d'autres campus existent à San Carlos, San José, Alajuela et Limón. Ses filières couvrent notamment l'informatique, l'électronique, l'électromécanique, la mécatronique, les matériaux, la maintenance industrielle, la construction, le génie environnemental, agricole et forestier, ainsi que la biotechnologie. Les cours sont en espagnol, niveau B2 demandé, et l'institut fournit aux étudiants en échange une base d'offres de logement chez l'habitant ou en appartement étudiant.",
+    "teaching_languages": ["es"],
+    "cost_of_living": null
   }
 ]
