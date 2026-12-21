@@ -24,15 +24,40 @@
       "identity": "https://www.wikidata.org/wiki/Q189022",
       "coordinates": "https://www.wikidata.org/wiki/Q189022#P625",
       "website": "https://www.wikidata.org/wiki/Q189022#P856",
-      "engineering_programs": "https://www.imperial.ac.uk/engineering/departments/"
+      "engineering_programs": "https://www.imperial.ac.uk/engineering/departments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Imperial_College_London",
+        "https://www.imperial.ac.uk/engineering/departments/"
+      ],
+      "teaching_languages": "https://www.imperial.ac.uk/admin-services/placements/student-exchanges/information-for-student-exchange-partner-universities/"
     },
-    "notes": "Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027).",
+    "notes": "Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027).\nCoût de la vie : « Likely costs for living in London – 2026 », scénario logement privé (private sector), mensuel ; total publié haut de fourchette (logement privé + nourriture + transport zones 1-2 + dépenses personnelles £331) ; milieu des fourchettes, montants mensuels.",
     "seats": 2,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Imperial College London est une université publique de recherche née en 1907 de la fusion du Royal College of Science et de la Royal School of Mines, rejoints en 1910 par le City and Guilds College ; elle est indépendante de l'Université de Londres depuis 2007. Elle compte quatre facultés : ingénierie, médecine, sciences naturelles et business. La faculté d'ingénierie regroupe notamment l'aéronautique, la bio-ingénierie, les génies chimique, civil, électrique et mécanique, les matériaux, l'informatique et l'ingénierie du design. Le campus principal se trouve à South Kensington, quartier pensé comme un pôle culturel avec ses musées et le Royal Albert Hall, complété par le campus de White City.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 1384,
+      "food_eur": 342,
+      "transport_eur": 144,
+      "total_monthly_eur": 2266,
+      "original": {
+        "currency": "GBP",
+        "total_monthly": 1893
+      },
+      "fx_rate": {
+        "rate": 0.83543,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A"
+      },
+      "source": "https://www.imperial.ac.uk/students/fees-and-funding/managing-your-money/living-costs/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "eth-zurich",
@@ -59,15 +84,41 @@
       "identity": "https://www.wikidata.org/wiki/Q11942",
       "coordinates": "https://www.wikidata.org/wiki/Q11942#P625",
       "website": "https://www.wikidata.org/wiki/Q11942#P856",
-      "engineering_programs": "https://ethz.ch/en/the-eth-zurich/organisation/departments.html"
+      "engineering_programs": "https://ethz.ch/en/the-eth-zurich/organisation/departments.html",
+      "description": [
+        "https://en.wikipedia.org/wiki/ETH_Zurich",
+        "https://ethz.ch/en/the-eth-zurich/organisation/departments.html",
+        "https://ethz.ch/en/studies/non-degree-courses/exchange/downloads/for-partners/factsheets/worldwide.html"
+      ],
+      "teaching_languages": "https://ethz.ch/en/studies/non-degree-courses/exchange/downloads/for-partners/factsheets/worldwide.html"
     },
-    "notes": "Coordonnées sur le campus Zentrum (informatique, génie électrique, génie mécanique) ; architecture, génie civil et matériaux sont au campus Hönggerberg, également à Zurich (source : https://en.wikipedia.org/wiki/ETH_Zurich). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education).",
+    "notes": "Coordonnées sur le campus Zentrum (informatique, génie électrique, génie mécanique) ; architecture, génie civil et matériaux sont au campus Hönggerberg, également à Zurich (source : https://en.wikipedia.org/wiki/ETH_Zurich). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education).\nCoût de la vie : « Individual living costs » des étudiants internationaux (Financial Aid Office), annuel ; total = somme loyer + repas + transports + dépenses individuelles (1 680) ; le total publié de 22 100 inclut l'assurance maladie (1 320), exclue ici ; milieu des fourchettes, montants annuels ramenés au mois (÷ 12).",
     "seats": 4,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1854 par le gouvernement fédéral suisse, l'ETH Zurich est une université publique qui enseigne et mène des recherches principalement en sciences, technologies, ingénierie et mathématiques. Elle appartient, avec l'EPFL, au domaine des écoles polytechniques fédérales et comptait 26 942 étudiants en 2025, dont 4 266 doctorants. Ses départements d'ingénierie couvrent l'architecture, le génie civil, environnemental et géomatique, les sciences des biosystèmes, l'informatique, les technologies de l'information et le génie électrique, les matériaux ainsi que le génie mécanique et des procédés. Les étudiants en échange peuvent combiner des cours de bachelor et de master, enseignés en anglais ou en allemand selon les cours, et doivent valider au moins 20 ECTS par semestre.",
+    "teaching_languages": ["de", "en"],
+    "cost_of_living": {
+      "housing_eur": 1024,
+      "food_eur": 653,
+      "transport_eur": 53,
+      "total_monthly_eur": 1882,
+      "original": {
+        "currency": "CHF",
+        "total_monthly": 1730
+      },
+      "fx_rate": {
+        "rate": 0.9193,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CHF.EUR.SP00.A"
+      },
+      "source": "https://ethz.ch/content/dam/ethz/main/education/finanzielles/files-en/cost-of-living.pdf",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "tu-munich",
@@ -94,15 +145,37 @@
       "identity": "https://www.wikidata.org/wiki/Q157808",
       "coordinates": "https://www.wikidata.org/wiki/Q56010779#P625",
       "website": "https://www.wikidata.org/wiki/Q157808#P856",
-      "engineering_programs": "https://www.ed.tum.de/ed/ueber-uns/departments/"
+      "engineering_programs": "https://www.ed.tum.de/ed/ueber-uns/departments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Technical_University_of_Munich",
+        "https://www.ed.tum.de/ed/ueber-uns/departments/",
+        "https://www.global.tum.de/en/global/exchangestudents/general-information-for-international-students/preparing-your-stay/"
+      ],
+      "teaching_languages": "https://www.cit.tum.de/en/cit/international/studies/incoming/electrical-computer-engineering/"
     },
-    "notes": "Coordonnées du campus de recherche de Garching (Hochschul- und Forschungszentrum Garching, Q56010779), distinct du siège à Munich (Arcisstraße) ; la School of Computation, Information and Technology est aussi présente à Munich et Heilbronn.",
+    "notes": "Coordonnées du campus de recherche de Garching (Hochschul- und Forschungszentrum Garching, Q56010779), distinct du siège à Munich (Arcisstraße) ; la School of Computation, Information and Technology est aussi présente à Munich et Heilbronn.\nCoût de la vie : budget des étudiants en échange (TUM Global & Alumni Office), logement sur le marché privé ; total publié « au moins 1 200 € », loyer compris, loisirs non compris ; transport non chiffré (Deutschlandticket optionnel) ; milieu des fourchettes, montants mensuels.",
     "seats": 3,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1868 par le roi Louis II de Bavière, l'Université technique de Munich est une université publique de recherche spécialisée en ingénierie, technologies, médecine et sciences appliquées et naturelles. Elle compte 51 954 étudiants et plusieurs campus, dont Garching, le plus grand, Freising, Heilbronn et Singapour. Sa School of Engineering and Design réunit huit départements : aéronautique, espace et géodésie ; architecture ; génie civil et environnemental ; énergie et procédés ; physique de l'ingénieur ; matériaux ; génie mécanique ; systèmes de mobilité. L'université prévient que la vie à Munich est chère et estime le budget d'un étudiant en échange à au moins 1 200 € par mois, loyer compris.",
+    "teaching_languages": ["de", "en"],
+    "cost_of_living": {
+      "housing_eur": 800,
+      "food_eur": 300,
+      "transport_eur": null,
+      "total_monthly_eur": 1200,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1200
+      },
+      "fx_rate": null,
+      "source": "https://www.global.tum.de/en/global/exchangestudents/general-information-for-international-students/preparing-your-stay/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "epfl",
@@ -129,15 +202,41 @@
       "identity": "https://www.wikidata.org/wiki/Q262760",
       "coordinates": "https://www.wikidata.org/wiki/Q262760#P625",
       "website": "https://www.wikidata.org/wiki/Q262760#P856",
-      "engineering_programs": "https://www.epfl.ch/education/master/programs/"
+      "engineering_programs": "https://www.epfl.ch/education/master/programs/",
+      "description": [
+        "https://en.wikipedia.org/wiki/EPFL",
+        "https://www.epfl.ch/education/master/programs/",
+        "https://www.epfl.ch/education/international/en/coming-to-epfl/semester-courses/conditions/"
+      ],
+      "teaching_languages": "https://www.epfl.ch/education/international/en/coming-to-epfl/semester-courses/conditions/"
     },
-    "notes": "Campus situé sur la commune d'Ecublens, en périphérie de Lausanne (Wikidata indique Lausanne en P131). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education).",
+    "notes": "Campus situé sur la commune d'Ecublens, en périphérie de Lausanne (Wikidata indique Lausanne en P131). Suisse : non associée à Erasmus+ 2021-2027 (« solution suisse » compatible, gérée par Movetia) ; association visée pour 2027 via l'accord EUPA signé le 10/11/2025, financement encore soumis au Parlement suisse (source : https://www.sbfi.admin.ch/en/international-mobility-and-cooperation-in-education).\nCoût de la vie : budget approximatif des étudiants étrangers, mensuel ; total = somme logement + nourriture + transports + autres dépenses (250) ; le total publié de 2 107 CHF inclut assurances, fournitures, taxe de séjour et redevance radio-TV, exclues ici ; milieu des fourchettes, montants mensuels.",
     "seats": 2,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1969, l'École polytechnique fédérale de Lausanne est une université publique qui enseigne et mène des recherches principalement en sciences, technologies, ingénierie et mathématiques. Comme l'ETH Zurich, elle fait partie du domaine des écoles polytechniques fédérales ; elle comptait 14 072 étudiants de plus de 130 pays en 2025. Son campus urbain s'étend le long du lac Léman et accueille l'EPFL Innovation Park. Ses masters en ingénierie couvrent notamment le génie électrique et électronique, la mécanique, la microtechnique, la robotique, la science des matériaux, l'énergie, l'informatique, la cybersécurité, la science des données et le génie civil. Les cours de bachelor sont surtout donnés en français, ceux de master principalement en anglais.",
+    "teaching_languages": ["fr", "en"],
+    "cost_of_living": {
+      "housing_eur": 979,
+      "food_eur": 653,
+      "transport_eur": 65,
+      "total_monthly_eur": 1969,
+      "original": {
+        "currency": "CHF",
+        "total_monthly": 1810
+      },
+      "fx_rate": {
+        "rate": 0.9193,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CHF.EUR.SP00.A"
+      },
+      "source": "https://www.epfl.ch/education/studies/en/financing-study/cost-of-living/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "ku-leuven",
@@ -164,15 +263,37 @@
       "identity": "https://www.wikidata.org/wiki/Q833670",
       "coordinates": "https://www.wikidata.org/wiki/Q1522076#P625",
       "website": "https://www.wikidata.org/wiki/Q833670#P856",
-      "engineering_programs": "https://eng.kuleuven.be/en/research/research-at-the-faculty-of-engineering-science"
+      "engineering_programs": "https://eng.kuleuven.be/en/research/research-at-the-faculty-of-engineering-science",
+      "description": [
+        "https://en.wikipedia.org/wiki/KU_Leuven",
+        "https://eng.kuleuven.be/en/research/research-at-the-faculty-of-engineering-science",
+        "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51977178.htm"
+      ],
+      "teaching_languages": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51977178.htm"
     },
-    "notes": "Coordonnées du château d'Arenberg (Q1522076), sur le campus Arenberg à Heverlee (commune de Louvain), où se trouve la Faculty of Engineering Science ; le siège (University Hall) est au centre de Louvain. La seule coordonnée de Q833670 est marquée obsolète sur Wikidata.",
+    "notes": "Coordonnées du château d'Arenberg (Q1522076), sur le campus Arenberg à Heverlee (commune de Louvain), où se trouve la Faculty of Engineering Science ; le siège (University Hall) est au centre de Louvain. La seule coordonnée de Q833670 est marquée obsolète sur Wikidata.\nCoût de la vie : estimation globale mensuelle de KU Leuven pour vivre en Belgique, sans détail par poste ; inclut matériel d'études et frais médicaux et d'assurance, non séparables ; milieu des fourchettes, montants mensuels.",
     "seats": 2,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "KU Leuven est une université publique de recherche installée à Louvain, avec des campus satellites dans une douzaine de villes belges, dont Bruxelles, Gand et Anvers. Plus grande université de Belgique et plus grande université néerlandophone au monde, elle accueillait plus de 65 000 étudiants en 2021-2022, dont 21 % d'internationaux. Sa principale langue d'enseignement est le néerlandais, mais plusieurs programmes, surtout de master, sont dispensés en anglais. La Faculté des sciences de l'ingénieur regroupe les départements d'architecture, de génie chimique, de génie civil, d'informatique, de génie électrique (ESAT), de génie des matériaux et de génie mécanique. Ses étudiants en échange choisissent parmi les cours de master enseignés en anglais qui leur sont ouverts.",
+    "teaching_languages": ["nl", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1300,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1300
+      },
+      "fx_rate": null,
+      "source": "https://www.kuleuven.be/english/life-at-ku-leuven/money-matters/cost-of-living-in-belgium",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "tu-delft",
@@ -199,15 +320,37 @@
       "identity": "https://www.wikidata.org/wiki/Q752663",
       "coordinates": "https://www.wikidata.org/wiki/Q752663#P625",
       "website": "https://www.wikidata.org/wiki/Q752663#P856",
-      "engineering_programs": "https://www.tudelft.nl/en/research/faculties-and-institutes"
+      "engineering_programs": "https://www.tudelft.nl/en/research/faculties-and-institutes",
+      "description": [
+        "https://en.wikipedia.org/wiki/Delft_University_of_Technology",
+        "https://www.tudelft.nl/en/research/faculties-and-institutes",
+        "https://www.tudelft.nl/en/education/admission-and-application/exchange-students"
+      ],
+      "teaching_languages": "https://www.tudelft.nl/en/education/admission-and-application/exchange-students"
     },
-    "notes": null,
+    "notes": "Coût de la vie : moyenne calculée par TU Delft pour un étudiant logé en chambre à Delft, mensuel ; aucun détail par poste publié ; milieu des fourchettes, montants mensuels.",
     "seats": 2,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée le 8 janvier 1842 par le roi Guillaume II comme académie royale, TU Delft est la plus ancienne et la plus grande université technique publique des Pays-Bas. Elle compte huit facultés, environ 27 000 étudiants et plus de 3 500 doctorants, et appartient notamment aux réseaux IDEA League et 4TU. Ses facultés couvrent l'aérospatiale, les sciences appliquées, l'architecture et l'environnement bâti, le génie civil et les géosciences, le génie électrique, les mathématiques et l'informatique, le design industriel, le génie mécanique ainsi que la technologie, la politique et le management. Tous ses masters sont enseignés en anglais, tout comme quatre bachelors, dont l'aérospatiale et l'informatique.",
+    "teaching_languages": ["nl", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 909,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 909
+      },
+      "fx_rate": null,
+      "source": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/tw/bachelor-of-applied-mathematics/from-application-to-enrollment/tuition-and-fees",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "rwth-aachen",
@@ -234,15 +377,37 @@
       "identity": "https://www.wikidata.org/wiki/Q273263",
       "coordinates": "https://www.wikidata.org/wiki/Q273263#P625",
       "website": "https://www.wikidata.org/wiki/Q273263#P856",
-      "engineering_programs": "https://www.rwth-aachen.de/cms/root/wir/Einrichtungen/~oha/Fakultaeten/lidx/1/"
+      "engineering_programs": "https://www.rwth-aachen.de/cms/root/wir/Einrichtungen/~oha/Fakultaeten/lidx/1/",
+      "description": [
+        "https://en.wikipedia.org/wiki/RWTH_Aachen_University",
+        "https://www.rwth-aachen.de/cms/root/wir/Einrichtungen/~oha/Fakultaeten/lidx/1/",
+        "https://www.rwth-aachen.de/cms/root/studium/im-studium/internationales/exchange-incomings/bewerbung/~iply/sprachliche-vorbereitung/?lidx=1"
+      ],
+      "teaching_languages": "https://www.rwth-aachen.de/cms/root/studium/im-studium/internationales/exchange-incomings/bewerbung/~iply/sprachliche-vorbereitung/?lidx=1"
     },
-    "notes": "Campus répartis dans Aix-la-Chapelle (centre-ville et quartier de Melaten) ; coordonnées sur le centre-ville (Templergraben).",
+    "notes": "Campus répartis dans Aix-la-Chapelle (centre-ville et quartier de Melaten) ; coordonnées sur le centre-ville (Templergraben).\nCoût de la vie : « Costs of Studying in Aachen 2026 », coûts mensuels minimaux ; total = somme logement + nourriture + internet/téléphone (20-50) + frais divers (50-200) ; le minimum publié de 1 100 € inclut assurance maladie et matériel d'études, exclus ici ; transport compris dans la cotisation semestrielle ; milieu des fourchettes, montants mensuels.",
     "seats": 4,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1870 sous le nom d'École polytechnique royale rhéno-westphalienne, la RWTH Aachen est une université publique de recherche située à Aix-la-Chapelle, en Rhénanie-du-Nord-Westphalie. Elle accueille environ 45 000 étudiants et compte dix facultés et quelque 290 instituts. Financée depuis 2007 au titre de l'initiative d'excellence allemande, elle est membre de l'IDEA League et du réseau allemand TU9. Ses facultés d'ingénierie couvrent l'architecture, le génie civil, le génie mécanique, les géoressources et les matériaux, le génie électrique et les technologies de l'information, ainsi que l'informatique. Les étudiants en échange peuvent suivre des cours en allemand ou en anglais, avec un niveau B1.1 exigé dans la langue des cours choisis.",
+    "teaching_languages": ["de", "en"],
+    "cost_of_living": {
+      "housing_eur": 500,
+      "food_eur": 250,
+      "transport_eur": null,
+      "total_monthly_eur": 910,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 910
+      },
+      "fx_rate": null,
+      "source": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/internationale-studieninteressierte/organisation-des-studienaufenthaltes/internationale-studierende/~bqmo/kosten/?lidx=1",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "kth",
@@ -269,15 +434,41 @@
       "identity": "https://www.wikidata.org/wiki/Q854280",
       "coordinates": "https://www.wikidata.org/wiki/Q854280#P625",
       "website": "https://www.wikidata.org/wiki/Q854280#P856",
-      "engineering_programs": "https://www.kth.se/en/om/organisation/kth-s-skolor-1.1071092"
+      "engineering_programs": "https://www.kth.se/en/om/organisation/kth-s-skolor-1.1071092",
+      "description": [
+        "https://en.wikipedia.org/wiki/KTH_Royal_Institute_of_Technology",
+        "https://www.kth.se/en/om/organisation/kth-s-skolor-1.1071092",
+        "https://www.kth.se/en/studies/exchange"
+      ],
+      "teaching_languages": "https://www.kth.se/en/studies/exchange"
     },
-    "notes": null,
+    "notes": "Coût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 7,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Le KTH, Institut royal de technologie, est une université publique de recherche de Stockholm et la plus grande université technique de Suède. Établi en 1827 sous le nom de Teknologiska institutet, il porte son nom actuel depuis 1877 et a pour mécène le roi Carl XVI Gustaf. Depuis 2018, il est organisé en cinq écoles réparties sur quatre campus à Stockholm et dans ses environs : architecture et environnement bâti ; génie électrique et informatique ; sciences de l'ingénieur ; chimie, biotechnologie et santé ; génie industriel et management. Le KTH accueille des étudiants d'environ 200 universités partenaires, qui peuvent suivre plus de 1 000 cours de niveau master en anglais.",
+    "teaching_languages": ["sv", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 952,
+      "original": {
+        "currency": "SEK",
+        "total_monthly": 10656
+      },
+      "fx_rate": {
+        "rate": 11.196,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.SEK.EUR.SP00.A"
+      },
+      "source": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "dtu",
@@ -304,15 +495,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1269766",
       "coordinates": "https://www.wikidata.org/wiki/Q1269766#P625",
       "website": "https://www.wikidata.org/wiki/Q1269766#P856",
-      "engineering_programs": "https://www.dtu.dk/english/research/departments-and-groups"
+      "engineering_programs": "https://www.dtu.dk/english/research/departments-and-groups",
+      "description": [
+        "https://en.wikipedia.org/wiki/Technical_University_of_Denmark",
+        "https://www.dtu.dk/english/research/departments-and-groups",
+        "https://www.dtu.dk/english/education/incoming-students"
+      ],
+      "teaching_languages": "https://www.dtu.dk/english/-/media/dtu-endk/education/exchange-students/information-sheets.pdf"
     },
-    "notes": null,
+    "notes": "Coût de la vie : budget « living outside of Campus » publié par DTU (lié depuis le guide « Living in Denmark ») ; transport = abonnement Ungdomskort ; le total publié inclut aussi charges (50-110 EUR), laverie, téléphone, repas à emporter et sorties ; livres exclus ; budget publié en 2022 (métadonnées du PDF), toujours cité par la page officielle actuelle « Living in Denmark », faute de montant gouvernemental vérifiable (site du SIRI injoignable le 21/12/2026) ; milieu des fourchettes, montants mensuels.",
     "seats": 5,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1829 à l'initiative de Hans Christian Ørsted, l'Université technique du Danemark (DTU) est la première école polytechnique du pays. Cette université publique comptait environ 11 000 étudiants en 2016 et son campus se trouve à Kongens Lyngby, à 12 km au nord du centre de Copenhague. Elle est membre de l'alliance EuroTech Universities. Ses départements couvrent notamment l'informatique (DTU Compute), le génie électrique (DTU Electro), la construction (DTU Construct), l'énergie, l'éolien (DTU Wind), le génie chimique, la bio-ingénierie et le spatial (DTU Space). Les étudiants en échange choisissent parmi plus de 1 200 cours enseignés en anglais, de la licence au master, en sciences naturelles et techniques.",
+    "teaching_languages": ["da", "en"],
+    "cost_of_living": {
+      "housing_eur": 1400,
+      "food_eur": 240,
+      "transport_eur": 90,
+      "total_monthly_eur": 2225,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 2225
+      },
+      "fx_rate": null,
+      "source": "https://www.dtu.dk/english/-/media/dtu-endk/education/student-guide/living-in-denmark/budget-living-expenses.pdf",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "polimi",
@@ -339,15 +552,37 @@
       "identity": "https://www.wikidata.org/wiki/Q392904",
       "coordinates": "https://www.wikidata.org/wiki/Q392904#P625",
       "website": "https://www.wikidata.org/wiki/Q392904#P856",
-      "engineering_programs": "https://www.polimi.it/en/il-politecnico/governance/strutture/schools"
+      "engineering_programs": "https://www.polimi.it/en/il-politecnico/governance/strutture/schools",
+      "description": [
+        "https://en.wikipedia.org/wiki/Polytechnic_University_of_Milan",
+        "https://www.polimi.it/en/il-politecnico/governance/strutture/schools",
+        "https://www.polimi.it/en/information-for/international-prospective-students/life/living-in-italy/useful-information/cost-of-living"
+      ],
+      "teaching_languages": "https://www.polimi.it/fileadmin/user_upload/mobilita_internazionale/Sito_IN/2026-2027_Information_Sheet_Exchange_def.pdf"
     },
-    "notes": "Coordonnées sur le campus Leonardo (Città Studi), siège historique ; le campus Bovisa (Milan) accueille aussi l'ingénierie et l'école de design.",
+    "notes": "Coordonnées sur le campus Leonardo (Città Studi), siège historique ; le campus Bovisa (Milan) accueille aussi l'ingénierie et l'école de design.\nCoût de la vie : page « Cost of living » de Polimi pour les étudiants internationaux ; total non publié : somme des postes publiés (logement, nourriture, transport, téléphone 10-30 EUR) ; milieu des fourchettes, montants mensuels.",
     "seats": 5,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé en 1863 par Francesco Brioschi, le Politecnico di Milano est la plus grande université technique publique d'Italie, avec environ 40 000 étudiants, dont près de 8 000 internationaux venus de plus de 100 pays. Ses deux campus principaux, Leonardo et Bovisa, sont à Milan, complétés par des sites en Lombardie et en Émilie-Romagne. L'enseignement est organisé en écoles : ingénierie industrielle et de l'information, ingénierie civile, environnementale et du territoire, architecture, urbanisme et ingénierie de la construction, et design. À Milan, l'université estime le logement entre 400 et 700 euros par mois et la nourriture entre 150 et 200 euros.",
+    "teaching_languages": ["it", "en"],
+    "cost_of_living": {
+      "housing_eur": 550,
+      "food_eur": 175,
+      "transport_eur": 25,
+      "total_monthly_eur": 770,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 770
+      },
+      "fx_rate": null,
+      "source": "https://www.polimi.it/en/information-for/international-prospective-students/life/living-in-italy/useful-information/cost-of-living",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "trinity-college-dublin",
@@ -374,15 +609,37 @@
       "identity": "https://www.wikidata.org/wiki/Q258464",
       "coordinates": "https://www.wikidata.org/wiki/Q258464#P625",
       "website": "https://www.wikidata.org/wiki/Q258464#P856",
-      "engineering_programs": "https://www.tcd.ie/structure/faculties-and-schools/"
+      "engineering_programs": "https://www.tcd.ie/structure/faculties-and-schools/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Trinity_College_Dublin",
+        "https://www.tcd.ie/structure/faculties-and-schools/",
+        "https://www.tcd.ie/study/international/welcome/cost-of-living/"
+      ],
+      "teaching_languages": "https://www.tcd.ie/study/international/how-to-apply/entry-requirements.php"
     },
-    "notes": null,
+    "notes": "Coût de la vie : estimation annuelle de Trinity pour un étudiant de premier cycle, logement « Other city centre accommodation » (1 année civile) ; total recalculé = logement + charges (1 000-2 000) + repas + divers (2 500) + transport + vie personnelle et sociale (2 000-3 000), hors assurance santé, frais d'immigration et billets d'avion ; le total publié (19 937-29 050 EUR) inclut ces postes exclus ; milieu des fourchettes, montants annuels ramenés au mois (÷ 12).",
     "seats": 5,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé en 1592 par une charte royale d'Élisabeth Ire, Trinity College Dublin est la plus ancienne université d'Irlande et le seul collège de l'Université de Dublin. Il comptait environ 14 000 étudiants de premier cycle et 6 400 de cycles supérieurs en 2023-2024, et sa bibliothèque abrite le Livre de Kells depuis 1661. Au sein de la faculté STEM, la School of Engineering couvre le génie civil, structurel et environnemental, le génie électronique et électrique, et le génie mécanique, de production et biomédical, aux côtés de la School of Computer Science and Statistics. À Dublin, l'université estime les repas entre 3 000 et 5 000 euros par an.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 917,
+      "food_eur": 333,
+      "transport_eur": 83,
+      "total_monthly_eur": 1875,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1875
+      },
+      "fx_rate": null,
+      "source": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "aalto",
@@ -409,15 +666,37 @@
       "identity": "https://www.wikidata.org/wiki/Q300980",
       "coordinates": "https://www.wikidata.org/wiki/Q300980#P625",
       "website": "https://www.wikidata.org/wiki/Q300980#P856",
-      "engineering_programs": "https://www.aalto.fi/en/aalto-university/schools-departments-and-units"
+      "engineering_programs": "https://www.aalto.fi/en/aalto-university/schools-departments-and-units",
+      "description": [
+        "https://en.wikipedia.org/wiki/Aalto_University",
+        "https://www.aalto.fi/en/aalto-university/schools-departments-and-units",
+        "https://www.aalto.fi/en/international-students/moving-to-finland-and-financial-matters"
+      ],
+      "teaching_languages": "https://www.aalto.fi/en/international-students/incoming-exchange-students-to-the-schools-of-technology"
     },
-    "notes": null,
+    "notes": "Coût de la vie : dépenses mensuelles publiées par Aalto (page mise à jour le 13/08/2026), logement étudiant ; seul scénario détaillé (le parc privé est indiqué « à partir de 600 EUR ») ; total publié « 800 - 1300+ » ; milieu des fourchettes, montants mensuels.",
     "seats": 7,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créée en 2010 par la fusion de trois établissements d'Helsinki (technologie, économie, art et design), Aalto University est une université publique de recherche nommée en hommage à l'architecte Alvar Aalto. Elle réunit six écoles, près de 17 000 étudiants et 4 000 employés, et son campus principal se situe à Otaniemi, à Espoo, dans la région d'Helsinki. En ingénierie, elle compte des départements d'informatique, de génie électrique et automatique, d'électronique et nano-ingénierie, de communications, d'énergie et génie mécanique, de génie civil, de génie chimique et métallurgique, et de génie industriel. L'université estime les dépenses mensuelles d'un étudiant entre 800 et 1 300 euros.",
+    "teaching_languages": ["fi", "en"],
+    "cost_of_living": {
+      "housing_eur": 400,
+      "food_eur": 300,
+      "transport_eur": 60,
+      "total_monthly_eur": 1050,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1050
+      },
+      "fx_rate": null,
+      "source": "https://www.aalto.fi/en/international-students/moving-to-finland-and-financial-matters",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-twente",
@@ -444,15 +723,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1547084",
       "coordinates": "https://www.wikidata.org/wiki/Q1547084#P625",
       "website": "https://www.wikidata.org/wiki/Q1547084#P856",
-      "engineering_programs": "https://www.utwente.nl/en/about-us/structure/"
+      "engineering_programs": "https://www.utwente.nl/en/about-us/structure/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Twente",
+        "https://www.utwente.nl/en/about-us/structure/",
+        "https://www.utwente.nl/en/education/student-services/upcoming-students/money-matters/cost-of-living/"
+      ],
+      "teaching_languages": "https://www.utwente.nl/en/education/electives/exchange/"
     },
-    "notes": null,
+    "notes": "Coût de la vie : moyennes mensuelles Nibud reprises par l'université (page mise à jour le 24/07/2026) ; total recalculé = loyer + nourriture + transport + loisirs (239) + vêtements (60) + téléphone (16), hors manuels (41) et assurances (60 + 23) ; le total publié est 1 311 EUR ; milieu des fourchettes, montants mensuels.",
     "seats": 7,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1961 sous le nom de Technische Hogeschool Twente, l'Université de Twente est une université technique publique d'Enschede, dans l'est des Pays-Bas. Elle comptait environ 12 500 étudiants en 2020 et a été construite sur l'ancien domaine de Drienerlo, un campus de 140 hectares où étudiants et personnels vivent, travaillent et pratiquent leurs loisirs. Elle collabore avec Delft, Eindhoven et Wageningen au sein de la fédération 4TU. Ses facultés couvrent la technologie de l'ingénieur, le génie électrique, les mathématiques et l'informatique, les sciences et technologies, ainsi que la géo-information et l'observation de la Terre. L'université estime le loyer moyen d'un étudiant à 561 euros par mois.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 561,
+      "food_eur": 244,
+      "transport_eur": 67,
+      "total_monthly_eur": 1187,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1187
+      },
+      "fx_rate": null,
+      "source": "https://www.utwente.nl/en/education/student-services/upcoming-students/money-matters/cost-of-living/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-luxembourg",
@@ -479,15 +780,37 @@
       "identity": "https://www.wikidata.org/wiki/Q59668",
       "coordinates": "https://www.wikidata.org/wiki/Q59668#P625",
       "website": "https://www.wikidata.org/wiki/Q59668#P856",
-      "engineering_programs": "https://www.uni.lu/en/about/organisation/faculties-departments/"
+      "engineering_programs": "https://www.uni.lu/en/about/organisation/faculties-departments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Luxembourg",
+        "https://www.uni.lu/en/about/organisation/faculties-departments/",
+        "https://www.uni.lu/life-en/financial-support/cost-of-living/"
+      ],
+      "teaching_languages": "https://www.uni.lu/fstm-en/study-programs/bachelor-in-engineering-mechanical-engineering/"
     },
-    "notes": "Coordonnées sur le campus de Belval (site principal) ; une partie du département d'ingénierie et le siège du SnT sont au campus Kirchberg (Luxembourg-ville).",
+    "notes": "Coordonnées sur le campus de Belval (site principal) ; une partie du département d'ingénierie et le siège du SnT sont au campus Kirchberg (Luxembourg-ville).\nCoût de la vie : « Estimated monthly budget for a student » de l'université (2026) : loyer minimal en résidence universitaire, repas au restaurant universitaire (5 EUR/repas), transports publics gratuits ; total non publié : somme loyer + repas + abonnement mobile (40) + loisirs (150), hors frais d'inscription, assurance et matériel didactique ; milieu des fourchettes, montants mensuels.",
     "seats": 5,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 2003, l'Université du Luxembourg est l'unique université publique du pays. Elle compte plus de 6 700 étudiants (mai 2025) répartis sur trois campus : Belval, à Esch-sur-Alzette, ouvert en 2015 sur une ancienne friche sidérurgique dont il a conservé des hauts fourneaux, ainsi que Kirchberg et Limpertsberg, à Luxembourg-Ville. Université multilingue, elle enseigne principalement en français, en anglais et en allemand. L'ingénierie relève de la Faculté des sciences, des technologies et de médecine, qui comprend des départements d'informatique, d'ingénierie, de mathématiques, et de physique et science des matériaux. Les transports publics sont gratuits au Luxembourg, et l'université estime le loyer d'une résidence universitaire à au moins 450 euros par mois.",
+    "teaching_languages": ["fr", "de", "en"],
+    "cost_of_living": {
+      "housing_eur": 450,
+      "food_eur": 360,
+      "transport_eur": 0,
+      "total_monthly_eur": 1000,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1000
+      },
+      "fx_rate": null,
+      "source": "https://www.uni.lu/life-en/financial-support/cost-of-living/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "chalmers",
@@ -514,15 +837,41 @@
       "identity": "https://www.wikidata.org/wiki/Q836805",
       "coordinates": "https://www.wikidata.org/wiki/Q836805#P625",
       "website": "https://www.wikidata.org/wiki/Q836805#P856",
-      "engineering_programs": "https://www.chalmers.se/en/departments/"
+      "engineering_programs": "https://www.chalmers.se/en/departments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Chalmers_University_of_Technology",
+        "https://www.chalmers.se/en/departments/",
+        "https://www.chalmers.se/en/education/study-at-chalmers/living-in-sweden/cost-of-living/"
+      ],
+      "teaching_languages": "https://www.chalmers.se/en/education/study-at-chalmers/exchange-studies/"
     },
-    "notes": "Deux campus à Göteborg : Johanneberg (coordonnées retenues) et Lindholmen.",
+    "notes": "Deux campus à Göteborg : Johanneberg (coordonnées retenues) et Lindholmen.\nCoût de la vie : budget mensuel publié par Chalmers (mis à jour le 19/02/2026) ; « food/hygiene » ; total recalculé = logement + nourriture + téléphone/internet (750) + transport + vêtements/loisirs (1 200), hors livres (3 000) et assurance habitation (150) ; le total publié est 14 360-18 360 SEK ; milieu des fourchettes, montants mensuels.",
     "seats": 6,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1829 grâce à un don de William Chalmers, directeur de la Compagnie suédoise des Indes orientales, Chalmers University of Technology est une université de recherche privée de Göteborg, spécialisée en ingénierie, sciences, architecture et études maritimes. Elle compte environ 10 000 étudiants et 3 000 employés, répartis entre le campus Johanneberg et le campus Lindholmen, sur l'île de Hisingen, reliés par tram et bus. Ses départements couvrent l'architecture et le génie civil, la chimie et le génie chimique, l'informatique, le génie électrique, le génie mécanique, la microtechnologie et les nanosciences, ainsi que le management de la technologie. L'université estime le logement entre 4 000 et 8 000 couronnes suédoises par mois.",
+    "teaching_languages": ["sv", "en"],
+    "cost_of_living": {
+      "housing_eur": 536,
+      "food_eur": 393,
+      "transport_eur": 77,
+      "total_monthly_eur": 1180,
+      "original": {
+        "currency": "SEK",
+        "total_monthly": 13210
+      },
+      "fx_rate": {
+        "rate": 11.196,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.SEK.EUR.SP00.A"
+      },
+      "source": "https://www.chalmers.se/en/education/study-at-chalmers/living-in-sweden/cost-of-living/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "ntnu",
@@ -549,15 +898,41 @@
       "identity": "https://www.wikidata.org/wiki/Q314536",
       "coordinates": "https://www.wikidata.org/wiki/Q314536#P625",
       "website": "https://www.wikidata.org/wiki/Q314536#P856",
-      "engineering_programs": "https://www.ntnu.edu/faculties"
+      "engineering_programs": "https://www.ntnu.edu/faculties",
+      "description": [
+        "https://en.wikipedia.org/wiki/Norwegian_University_of_Science_and_Technology",
+        "https://www.ntnu.edu/faculties",
+        "https://www.ntnu.edu/lifeandhousing/trondheim/practical-information"
+      ],
+      "teaching_languages": "https://www.ntnu.edu/studies/exchange/courses"
     },
-    "notes": null,
+    "notes": "Coût de la vie : dépenses mensuelles publiées par NTNU pour Trondheim : chambre individuelle avec cuisine et salle de bain partagées, charges comprises ; nourriture « au moins » 3 600 NOK ; total non publié : somme des trois postes ; milieu des fourchettes, montants mensuels.",
     "seats": 6,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Née en 1996 de la fusion de l'Université de Trondheim et d'autres établissements, l'Université norvégienne de sciences et de technologie (NTNU) est une université publique de recherche, la plus grande de Norvège par ses effectifs, avec environ 42 000 étudiants et 9 000 employés en 2022. Son siège est à Trondheim, avec des campus à Gjøvik et Ålesund, et elle porte la principale responsabilité nationale de l'enseignement de l'ingénierie. Ses facultés couvrent notamment l'informatique, la cybernétique, les systèmes électroniques, le génie mécanique et industriel, la technologie marine, le génie civil et environnemental, l'énergie et les procédés. À Trondheim, une chambre étudiante coûte entre 5 000 et 6 500 couronnes par mois.",
+    "teaching_languages": ["no", "en"],
+    "cost_of_living": {
+      "housing_eur": 538,
+      "food_eur": 337,
+      "transport_eur": 25,
+      "total_monthly_eur": 900,
+      "original": {
+        "currency": "NOK",
+        "total_monthly": 9615
+      },
+      "fx_rate": {
+        "rate": 10.6863,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.NOK.EUR.SP00.A"
+      },
+      "source": "https://www.ntnu.edu/lifeandhousing/trondheim/practical-information",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "tu-wien",
@@ -584,15 +959,37 @@
       "identity": "https://www.wikidata.org/wiki/Q689400",
       "coordinates": "https://www.wikidata.org/wiki/Q689400#P625",
       "website": "https://www.wikidata.org/wiki/Q689400#P856",
-      "engineering_programs": "https://www.tuwien.at/en/faculties"
+      "engineering_programs": "https://www.tuwien.at/en/faculties",
+      "description": [
+        "https://en.wikipedia.org/wiki/TU_Wien",
+        "https://www.tuwien.at/en/faculties",
+        "https://www.tuwien.at/en/studies/international/incoming-exchange-students/arrival-and-stay/accommodation-in-vienna"
+      ],
+      "teaching_languages": "https://www.tuwien.at/en/studies/international/incoming-exchange-students/erasmus-study-joint-study"
     },
-    "notes": "Coordonnées sur le campus Karlsplatz (bâtiment principal) ; les facultés sont réparties dans le centre de Vienne.",
+    "notes": "Coordonnées sur le campus Karlsplatz (bâtiment principal) ; les facultés sont réparties dans le centre de Vienne.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 9,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1815 sous le nom d'Institut polytechnique impérial et royal, la TU Wien est une université publique de recherche qui accueille environ 28 100 étudiants. Son bâtiment principal se dresse sur la Karlsplatz, au cœur de Vienne, et l'université s'organise en huit facultés. Celles-ci couvrent l'architecture et l'urbanisme, le génie civil et environnemental, le génie mécanique et industriel, le génie électrique et les technologies de l'information, l'informatique, la chimie technique, la physique ainsi que les mathématiques et la géoinformation. Plusieurs organismes à but non lucratif gèrent des résidences étudiantes à Vienne : une chambre y coûte d'environ 250 à 700 euros par mois, et les logements privés sont en général plus chers.",
+    "teaching_languages": ["de", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 723,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 723
+      },
+      "fx_rate": null,
+      "source": "https://www.oesterreich.gv.at/de/themen/bildung_und_ausbildung/hochschulen/universitaet/1/1/Seite.160201",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-lisbon",
@@ -619,15 +1016,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1122926",
       "coordinates": "https://www.wikidata.org/wiki/Q1636837#P625",
       "website": "https://www.wikidata.org/wiki/Q1122926#P856",
-      "engineering_programs": "https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/"
+      "engineering_programs": "https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Lisbon",
+        "https://tecnico.ulisboa.pt/en/education/courses/masters-programmes/",
+        "https://aai.tecnico.ulisboa.pt/en/nucleo-de-mobilidade-e-parcerias-internacionais/do-mundo-para-o-tecnico/estudos/erasmus/"
+      ],
+      "teaching_languages": "https://aai.tecnico.ulisboa.pt/en/nucleo-de-mobilidade-e-parcerias-internacionais/do-mundo-para-o-tecnico/estudos/erasmus/"
     },
-    "notes": "Coordonnées de l'Instituto Superior Técnico (campus Alameda, Lisbonne), école d'ingénierie de l'université, distinct de la Cité universitaire ; l'IST a aussi les campus Taguspark (Oeiras) et Tecnológico e Nuclear (Loures). Wikidata ne renseigne pas de ville (P131) pour l'université.",
+    "notes": "Coordonnées de l'Instituto Superior Técnico (campus Alameda, Lisbonne), école d'ingénierie de l'université, distinct de la Cité universitaire ; l'IST a aussi les campus Taguspark (Oeiras) et Tecnológico e Nuclear (Loures). Wikidata ne renseigne pas de ville (P131) pour l'université.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 8,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Née en 2013 de la fusion de l'Université de Lisbonne et de l'Université technique de Lisbonne, l'Université de Lisbonne est une université publique de recherche qui compte dix-neuf écoles réparties dans l'agglomération lisboète. L'ingénierie y relève de l'Instituto Superior Técnico, dont les trois campus se trouvent à Lisbonne (Alameda), à Oeiras et à Loures, entre l'océan Atlantique, le Tage et le centre-ville. Ses masters couvrent le génie aérospatial, civil, mécanique, chimique, électrique et informatique, l'informatique, la science des données, le génie biomédical, le génie des matériaux et l'architecture navale. Au Técnico, les cours de licence se déroulent en portugais et ceux de master en anglais.",
+    "teaching_languages": ["pt", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 920,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 920
+      },
+      "fx_rate": null,
+      "source": "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/means-of-subsistence",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "tu-graz",
@@ -654,15 +1073,37 @@
       "identity": "https://www.wikidata.org/wiki/Q689775",
       "coordinates": "https://www.wikidata.org/wiki/Q689775#P625",
       "website": "https://www.wikidata.org/wiki/Q689775#P856",
-      "engineering_programs": "https://www.tugraz.at/en/faculties-and-institutes/overview-faculties-and-institutes"
+      "engineering_programs": "https://www.tugraz.at/en/faculties-and-institutes/overview-faculties-and-institutes",
+      "description": [
+        "https://en.wikipedia.org/wiki/Graz_University_of_Technology",
+        "https://www.tugraz.at/en/faculties-and-institutes/overview-faculties-and-institutes",
+        "https://www.tugraz.at/en/news/tu-graz-blog/detail/article/student-life-in-graz-a-guide-to-living-costs"
+      ],
+      "teaching_languages": "https://www.tugraz.at/fileadmin/user_upload/tugrazInternal/Studium/International_studieren_und_lehren/Mobilitaetsprogramme/Erasmus_plus_Factsheet.pdf"
     },
-    "notes": "Trois sites à Graz ; coordonnées sur le campus Alte Technik.",
+    "notes": "Trois sites à Graz ; coordonnées sur le campus Alte Technik.\nCoût de la vie : budget mensuel conseillé aux étudiants en échange (fiche Erasmus+ 2026-2027, mise à jour juin 2026), loyer, nourriture et dépenses personnelles ; pas de détail par poste ; milieu des fourchettes, montants mensuels.",
     "seats": 8,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1811 par l'archiduc Jean d'Autriche, l'Université de technologie de Graz (TU Graz) est une université publique de recherche qui compte plus de 17 000 étudiants et sept facultés. Elle occupe trois sites dans la ville, deux au centre de Graz et un au sud-est. Ses facultés couvrent l'architecture, le génie civil, l'informatique et le génie biomédical, le génie électrique et de l'information, le génie mécanique et les sciences économiques, la chimie technique, le génie des procédés et la biotechnologie, ainsi que les mathématiques, la physique et la géodésie. Une chambre en résidence étudiante coûte de 200 à 420 euros par mois, électricité, chauffage et internet compris, et l'abonnement mensuel aux transports de Graz revient à 64,70 euros.",
+    "teaching_languages": ["de", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 900,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 900
+      },
+      "fx_rate": null,
+      "source": "https://www.tugraz.at/fileadmin/user_upload/tugrazInternal/Studium/International_studieren_und_lehren/Mobilitaetsprogramme/Erasmus_plus_Factsheet.pdf",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "polito",
@@ -689,15 +1130,37 @@
       "identity": "https://www.wikidata.org/wiki/Q392897",
       "coordinates": "https://www.wikidata.org/wiki/Q392897#P625",
       "website": "https://www.wikidata.org/wiki/Q392897#P856",
-      "engineering_programs": "https://www.polito.it/en/education/master-s-degree-programmes"
+      "engineering_programs": "https://www.polito.it/en/education/master-s-degree-programmes",
+      "description": [
+        "https://en.wikipedia.org/wiki/Polytechnic_University_of_Turin",
+        "https://www.polito.it/en/education/master-s-degree-programmes",
+        "https://www.polito.it/en/education/international-students/practical-information/cost-of-living"
+      ],
+      "teaching_languages": "https://www.polito.it/en/education/international-students/exchange-students/erasmus-and-bilateral-agreements/language-requirements"
     },
-    "notes": null,
+    "notes": "Coût de la vie : estimations de la page « Cost of living » pour étudiants internationaux (mise à jour juin 2024) : chambre individuelle, nourriture, abonnement transport étudiant ; total non publié, calculé comme la somme des postes publiés, y compris les charges (électricité, eau, internet : 70-100 €/mois) ; milieu des fourchettes, montants mensuels.",
     "seats": 9,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondé en 1859 comme école d'application pour les ingénieurs et devenu école polytechnique en 1906, le Politecnico di Torino est une université technique publique qui compte onze départements et environ 35 000 étudiants. Ses principaux campus se trouvent à Turin, avec des sites dans quatre autres villes du Piémont et du Val d'Aoste. Ses masters couvrent le génie aérospatial, automobile, biomédical, civil, informatique, électrique, électronique, mécanique et mécatronique, la cybersécurité, la science des données, l'énergie et le nucléaire, ainsi que l'architecture et le design. À Turin, l'abonnement mensuel aux transports pour étudiants coûte environ 26 euros, et musées, cinémas et événements culturels proposent souvent des réductions aux étudiants.",
+    "teaching_languages": ["it", "en"],
+    "cost_of_living": {
+      "housing_eur": 500,
+      "food_eur": 250,
+      "transport_eur": 26,
+      "total_monthly_eur": 861,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 861
+      },
+      "fx_rate": null,
+      "source": "https://www.polito.it/en/education/international-students/practical-information/cost-of-living",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-porto",
@@ -724,15 +1187,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1422903",
       "coordinates": "https://www.wikidata.org/wiki/Q5428834#P625",
       "website": "https://www.wikidata.org/wiki/Q1422903#P856",
-      "engineering_programs": "https://www.up.pt/feup/pt/ensino/licenciaturas/oferta-formativa/"
+      "engineering_programs": "https://www.up.pt/feup/pt/ensino/licenciaturas/oferta-formativa/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Porto",
+        "https://www.up.pt/feup/pt/ensino/licenciaturas/oferta-formativa/",
+        "https://international.up.pt/public_files/Application_Procedures_2026-2027.pdf"
+      ],
+      "teaching_languages": "https://international.up.pt/public_files/Application_Procedures_2026-2027.pdf"
     },
-    "notes": "Coordonnées de la Faculté d'ingénierie (FEUP, Rua Dr. Roberto Frias), sur le campus d'Asprela au nord de Porto, et non du rectorat situé dans le centre-ville.",
+    "notes": "Coordonnées de la Faculté d'ingénierie (FEUP, Rua Dr. Roberto Frias), sur le campus d'Asprela au nord de Porto, et non du rectorat situé dans le centre-ville.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 11,
     "min_gpa": 2.6,
-    "min_english_level": "B2",
+    "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créée par décret le 22 mars 1911, l'Université de Porto est une université publique de recherche qui réunit quinze unités, dont treize facultés, et comptait 35 815 étudiants en 2024-2025, dont 14 % d'étudiants internationaux. Sa Faculté d'ingénierie (FEUP) propose des licences en génie civil, mécanique, chimique, électrotechnique et des ordinateurs, en ingénierie informatique, aérospatiale, des matériaux et de l'environnement, en génie industriel et gestion, ainsi qu'en intelligence artificielle et science des données. Deuxième ville du pays, Porto s'étend sur la rive nord du Douro et son centre historique est classé au patrimoine mondial de l'UNESCO depuis 1996. La Queima das Fitas, née en 1920, rythme la tradition étudiante.",
+    "teaching_languages": ["pt"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 920,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 920
+      },
+      "fx_rate": null,
+      "source": "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/means-of-subsistence",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "heriot-watt",
@@ -759,15 +1244,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1610024",
       "coordinates": "https://www.wikidata.org/wiki/Q1610024#P625",
       "website": "https://www.wikidata.org/wiki/Q1610024#P856",
-      "engineering_programs": "https://www.hw.ac.uk/about/our-schools/engineering-and-physical-sciences"
+      "engineering_programs": "https://www.hw.ac.uk/about/our-schools/engineering-and-physical-sciences",
+      "description": [
+        "https://en.wikipedia.org/wiki/Heriot-Watt_University",
+        "https://www.hw.ac.uk/about/our-schools/engineering-and-physical-sciences",
+        "https://www.hw.ac.uk/campuses/edinburgh"
+      ],
+      "teaching_languages": "https://www.hw.ac.uk/study/international-students/study-in-the-uk/study-abroad-at-heriot-watt/application-process"
     },
-    "notes": "Coordonnées sur le campus de Riccarton (Currie), en périphérie ouest d'Édimbourg. Le génie civil et l'ingénierie architecturale relèvent de l'École EGIS, l'informatique de l'École MACS (https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences). Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027).",
+    "notes": "Coordonnées sur le campus de Riccarton (Currie), en périphérie ouest d'Édimbourg. Le génie civil et l'ingénierie architecturale relèvent de l'École EGIS, l'informatique de l'École MACS (https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences). Royaume-Uni : hors Erasmus+ 2021-2027 ; l'accord UE–Royaume-Uni finalisé en 2026 prévoit l'association du pays à Erasmus+ en 2027 (source : https://www.gov.uk/government/news/uk-and-eu-finalise-agreement-to-bring-uk-into-erasmus-in-2027).\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 10,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1821 sous le nom d'Edinburgh School of Arts, premier institut de mécanique au monde, Heriot-Watt est une université publique qui a obtenu le statut universitaire par charte royale en 1966. Elle possède trois campus en Écosse ainsi qu'un à Dubaï et un en Malaisie. Le campus principal, à Riccarton, au sud-ouest d'Édimbourg, s'étend sur 380 acres de parc et réunit plus de 10 500 étudiants et personnels, dont environ un tiers venus de l'étranger. L'École d'ingénierie et de sciences physiques enseigne le génie chimique, mécanique, électrique, électronique et informatique, aux côtés de la biologie, de la chimie et de la physique. Le campus offre 2 000 chambres dans des résidences où les étudiants préparent eux-mêmes leurs repas.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1440,
+      "original": {
+        "currency": "GBP",
+        "total_monthly": 1203
+      },
+      "fx_rate": {
+        "rate": 0.83543,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A"
+      },
+      "source": "https://www.gov.uk/student-visa/money",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-cyprus",
@@ -794,15 +1305,20 @@
       "identity": "https://www.wikidata.org/wiki/Q1520608",
       "coordinates": "https://www.openstreetmap.org/relation/19687838",
       "website": "https://www.wikidata.org/wiki/Q1520608#P856",
-      "engineering_programs": "https://www.ucy.ac.cy/about/administration/faculties-and-departments/?lang=en"
+      "engineering_programs": "https://www.ucy.ac.cy/about/administration/faculties-and-departments/?lang=en",
+      "description": ["https://en.wikipedia.org/wiki/University_of_Cyprus", "https://en.wikipedia.org/wiki/Nicosia"],
+      "teaching_languages": "https://en.wikipedia.org/wiki/University_of_Cyprus"
     },
-    "notes": "Coordonnées de la Faculté d'ingénierie sur le campus principal, quartier d'Aglantzia, rattaché à la municipalité de Nicosie ; les coordonnées Wikidata de l'université tombent hors de ce campus. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "notes": "Coordonnées de la Faculté d'ingénierie sur le campus principal, quartier d'Aglantzia, rattaché à la municipalité de Nicosie ; les coordonnées Wikidata de l'université tombent hors de ce campus. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.\nCoût de la vie : Aucune source officielle récente lisible : tout le domaine ucy.ac.cy (FAQ étudiants internationaux, Graduate School, logement) renvoie une protection Cloudflare (403) à curl et WebFetch ; la seule copie archivée lisible (FAQ Graduate School) date d'environ 2016-2017. Le site du ministère de l'Intérieur chypriote (moi.gov.cy, CRMD) ne fournit pas de montant de ressources pour les étudiants (pages en 404) et le portail européen de l'immigration exige des « ressources suffisantes » sans chiffre.",
     "seats": 8,
     "min_gpa": 2.6,
-    "min_english_level": "B2",
+    "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créée en 1989, l'Université de Chypre est une université publique de recherche qui a accueilli ses premiers étudiants en 1992 et compte aujourd'hui environ 7 000 étudiants. Installée à Nicosie, sur le campus d'Aglantzia, elle dispense un enseignement principalement en grec et applique le système européen de crédits ECTS depuis 2005. Sa Faculté d'ingénierie compte quatre départements et plusieurs centres de recherche, dont le centre d'excellence KIOS et le centre FOSS consacré à l'énergie durable. Capitale de Chypre et ville la plus au sud-est parmi les capitales de l'Union européenne, Nicosie est habitée depuis plus de 5 500 ans et reste la dernière capitale divisée d'Europe.",
+    "teaching_languages": ["el"],
+    "cost_of_living": null
   },
   {
     "id": "university-of-iceland",
@@ -829,15 +1345,41 @@
       "identity": "https://www.wikidata.org/wiki/Q196559",
       "coordinates": "https://www.openstreetmap.org/relation/16794092",
       "website": "https://www.wikidata.org/wiki/Q196559#P856",
-      "engineering_programs": "https://english.hi.is/about-ui/schools-and-faculties/school-engineering-and-natural-sciences"
+      "engineering_programs": "https://english.hi.is/about-ui/schools-and-faculties/school-engineering-and-natural-sciences",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Iceland",
+        "https://english.hi.is/about-ui/schools-and-faculties/school-engineering-and-natural-sciences",
+        "https://english.hi.is/study/living-iceland/housing"
+      ],
+      "teaching_languages": "https://english.hi.is/sites/default/files/2026-03/factsheetui-2026-2027-mars26.pdf"
     },
-    "notes": "Coordonnées : bâtiment Tæknigarður (Dunhagi 5) sur le campus principal de Reykjavik, qui accueille avec le bâtiment Askja le service étudiant de l'École d'ingénierie et des sciences naturelles (page citée en source des programmes).",
+    "notes": "Coordonnées : bâtiment Tæknigarður (Dunhagi 5) sur le campus principal de Reykjavik, qui accueille avec le bâtiment Askja le service étudiant de l'École d'ingénierie et des sciences naturelles (page citée en source des programmes).\nCoût de la vie : coût de la vie estimé pour une personne seule à Reykjavik (fiche 2026-2027 pour étudiants en échange), fondé sur les barèmes d'aide minimale des municipalités ; pas de détail par poste ; milieu des fourchettes, montants mensuels.",
     "seats": 10,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée le 17 juin 1911 par l'Althing, l'Université d'Islande est l'établissement d'enseignement supérieur le plus ancien et le plus grand du pays. Cette université publique de recherche accueille environ 14 000 étudiants dans vingt-cinq facultés, sur un campus regroupé autour de la rue Suðurgata, au centre de Reykjavik. Son École d'ingénierie et des sciences naturelles réunit les facultés de génie civil et environnemental, de génie électrique et informatique, de génie industriel, génie mécanique et informatique, ainsi que de sciences de la Terre, de sciences de la vie et de l'environnement, et de sciences physiques. Les places en résidence étant limitées, beaucoup d'étudiants se logent sur le marché privé, pour 130 000 à 180 000 couronnes par mois environ.",
+    "teaching_languages": ["is", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1804,
+      "original": {
+        "currency": "ISK",
+        "total_monthly": 247572
+      },
+      "fx_rate": {
+        "rate": 137.2,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.ISK.EUR.SP00.A"
+      },
+      "source": "https://english.hi.is/sites/default/files/2026-03/factsheetui-2026-2027-mars26.pdf",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "tu-hamburg",
@@ -864,15 +1406,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1060",
       "coordinates": "https://www.wikidata.org/wiki/Q1060#P625",
       "website": "https://www.wikidata.org/wiki/Q1060#P856",
-      "engineering_programs": "https://www.tuhh.de/tuhh/en/schools"
+      "engineering_programs": "https://www.tuhh.de/tuhh/en/schools",
+      "description": [
+        "https://en.wikipedia.org/wiki/Hamburg_University_of_Technology",
+        "https://www.tuhh.de/tuhh/en/schools",
+        "https://tuhh.de/tuhh/en/education/students/organisational-details-about-your-studies/financing-your-studies/costs/savings-hints/costs-of-living"
+      ],
+      "teaching_languages": "https://www.tuhh.de/tuhh/en/international/mobility/incoming-exchange-students/preparing-your-exchange-stay-at-tuhh"
     },
-    "notes": "Campus unique dans le district de Harburg (Hambourg).",
+    "notes": "Campus unique dans le district de Harburg (Hambourg).\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 8,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1978, l'Université technique de Hambourg (TUHH) est une université publique de recherche, où les premiers cours ont été donnés en 1982-1983. Elle est installée à Harburg, un quartier du sud de Hambourg, et emploie environ 110 professeurs et 1 410 personnes. Son enseignement se répartit en écoles : génie civil ; génie électrique, informatique et mathématiques ; génie mécanique ; génie des procédés et génie chimique ; sciences du management et technologie, autour de la logistique, des infrastructures et de la mobilité. Les étudiants en échange suivent des cours en anglais (niveau B2 demandé) ou en allemand (niveau B1). L'université recommande de prévoir au moins 800 € par mois pour vivre et étudier à Hambourg.",
+    "teaching_languages": ["de", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 992,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 992
+      },
+      "fx_rate": null,
+      "source": "https://www.bundesanzeiger.de/pub/publication/7ZVbxqtVVGzHzr35dka/content/7ZVbxqtVVGzHzr35dka/BAnz%20AT%2029.08.2025%20B1.pdf?inline",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "upc-barcelonatech",
@@ -899,15 +1463,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1640731",
       "coordinates": "https://www.wikidata.org/wiki/Q1640731#P625",
       "website": "https://www.wikidata.org/wiki/Q1640731#P856",
-      "engineering_programs": "https://www.upc.edu/en/the-upc/schools"
+      "engineering_programs": "https://www.upc.edu/en/the-upc/schools",
+      "description": [
+        "https://en.wikipedia.org/wiki/Polytechnic_University_of_Catalonia",
+        "https://www.upc.edu/en/the-upc/schools",
+        "https://www.upc.edu/sri/en/mobility_office/students-mobility-office/incomings/studying-at-the-upc/copy_of_cost-of-living-and-prices"
+      ],
+      "teaching_languages": "https://www.upc.edu/slt/en/upc-language-policy/language-uses-rights/language-uses-rights-upc"
     },
-    "notes": "Université multicampus (Barcelone, Castelldefels, Terrassa, Manresa, Vilanova i la Geltrú…) ; coordonnées sur le Campus Nord à Barcelone.",
+    "notes": "Université multicampus (Barcelone, Castelldefels, Terrassa, Manresa, Vilanova i la Geltrú…) ; coordonnées sur le Campus Nord à Barcelone.\nCoût de la vie : budget mensuel indicatif du bureau de mobilité de l'UPC pour les étudiants internationaux entrants, chambre en appartement partagé ; transport non chiffré (dépend de la zone) ; milieu des fourchettes, montants mensuels.",
     "seats": 8,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université polytechnique de Catalogne (UPC), aussi appelée BarcelonaTech, est née en 1971 de la fusion de plusieurs écoles techniques supérieures plus anciennes. Elle compte 18 écoles réparties entre Barcelone, Castelldefels, Manresa, Sant Cugat del Vallès, Terrassa et Vilanova i la Geltrú, avec plus de 30 000 étudiants en 2024-2025. Son offre couvre le génie industriel, l'informatique, les télécommunications, le génie civil, l'aéronautique, les études nautiques, les mathématiques et l'architecture. En licence, la plupart des cours sont donnés en espagnol ou en catalan, avec quelques cours en anglais ; de nombreux masters sont entièrement en anglais. À Barcelone, une chambre en colocation coûte de 450 à 650 € par mois selon l'université.",
+    "teaching_languages": ["ca", "es", "en"],
+    "cost_of_living": {
+      "housing_eur": 550,
+      "food_eur": 350,
+      "transport_eur": null,
+      "total_monthly_eur": 1400,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1400
+      },
+      "fx_rate": null,
+      "source": "https://www.upc.edu/sri/en/mobility_office/students-mobility-office/incomings/studying-at-the-upc/copy_of_cost-of-living-and-prices",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "upv-valencia",
@@ -934,15 +1520,37 @@
       "identity": "https://www.wikidata.org/wiki/Q2003976",
       "coordinates": "https://www.wikidata.org/wiki/Q2003976#P625",
       "website": "https://www.wikidata.org/wiki/Q2003976#P856",
-      "engineering_programs": "https://www.upv.es/organizacion/escuelas-facultades/index-en.html"
+      "engineering_programs": "https://www.upv.es/organizacion/escuelas-facultades/index-en.html",
+      "description": [
+        "https://en.wikipedia.org/wiki/Polytechnic_University_of_Valencia",
+        "https://www.upv.es/organizacion/escuelas-facultades/index-en.html",
+        "https://www.upv.es/admision/internacional/en/living-in-spain/"
+      ],
+      "teaching_languages": "https://www.upv.es/admision/internacional/en/grades-international-access/"
     },
-    "notes": "Coordonnées sur le campus de Vera (Valence) ; autres campus à Alcoy et Gandia.",
+    "notes": "Coordonnées sur le campus de Vera (Valence) ; autres campus à Alcoy et Gandia.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 10,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université polytechnique de Valence (UPV) a été fondée en 1968 comme École polytechnique supérieure, puis est devenue université en 1971 ; certaines de ses écoles ont plus d'un siècle. Elle s'étend sur trois campus, à Valence, Gandia et Alcoy. Le campus de Valence, piéton, réunit les écoles d'informatique, de télécommunications, de génie industriel, de génie civil, d'aérospatiale et design industriel, d'agronomie, de géodésie, du bâtiment et d'architecture. Les cours sont surtout donnés en espagnol, certains en valencien et en anglais. L'UPV accueille plus de 3 000 étudiants internationaux chaque année et indique que la vie à Valence coûte jusqu'à 30 % de moins qu'à Madrid ou Barcelone, sous un climat méditerranéen.",
+    "teaching_languages": ["es", "ca", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 600,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 600
+      },
+      "fx_rate": null,
+      "source": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "ntua",
@@ -969,15 +1577,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1640726",
       "coordinates": "https://www.openstreetmap.org/relation/3720800",
       "website": "https://www.wikidata.org/wiki/Q1640726#P856",
-      "engineering_programs": "https://www.ntua.gr/en/schools"
+      "engineering_programs": "https://www.ntua.gr/en/schools",
+      "description": [
+        "https://en.wikipedia.org/wiki/National_Technical_University_of_Athens",
+        "https://www.ntua.gr/en/schools",
+        "https://erasmus.ntua.gr/en/student_facilities/"
+      ],
+      "teaching_languages": "https://erasmus.ntua.gr/en/academic-information/"
     },
-    "notes": "Coordonnées du campus de Zografou (Polytechneioupoli), commune de Zografou dans l'agglomération d'Athènes, qui accueille toutes les écoles sauf l'architecture ; celle-ci reste au complexe historique de Patission (centre d'Athènes), désigné par les coordonnées Wikidata de l'université.",
+    "notes": "Coordonnées du campus de Zografou (Polytechneioupoli), commune de Zografou dans l'agglomération d'Athènes, qui accueille toutes les écoles sauf l'architecture ; celle-ci reste au complexe historique de Patission (centre d'Athènes), désigné par les coordonnées Wikidata de l'université.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1837, l'Université nationale technique d'Athènes (NTUA), dite aussi Polytechnique d'Athènes, est la plus ancienne université technique de Grèce. Cet établissement public compte neuf écoles : génie civil, génie mécanique, génie électrique et informatique, architecture, génie chimique, génie rural et topographie, génie minier et métallurgique, architecture navale, ainsi que sciences mathématiques et physiques appliquées. Elle accueille environ 8 500 étudiants de premier cycle et 1 500 en master ou doctorat. Le campus historique de l'avenue Patission conserve des bâtiments néoclassiques, tandis que le campus de Zografou, construit dans les années 1980, possède un restaurant universitaire à prix réduits. La langue officielle d'enseignement est le grec, mais tous les cours peuvent être proposés en anglais aux étudiants en échange.",
+    "teaching_languages": ["el", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 650,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 650
+      },
+      "fx_rate": null,
+      "source": "https://issu.uoa.gr/fileadmin/depts/uoa.gr/issu/uploads/yp-apofasi_225679_2024_GIA_YPSOS_KOSTOYS_DIABIOSIS_FEK_5223.pdf",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "riga-technical-university",
@@ -1004,15 +1634,36 @@
       "identity": "https://www.wikidata.org/wiki/Q411895",
       "coordinates": "https://www.openstreetmap.org/way/221635286",
       "website": "https://www.wikidata.org/wiki/Q411895#P856",
-      "engineering_programs": "https://www.rtu.lv/en/university/structure-and-administration/faculties"
+      "engineering_programs": "https://www.rtu.lv/en/university/structure-and-administration/faculties",
+      "description": [
+        "https://en.wikipedia.org/wiki/Riga_Technical_University",
+        "https://incomingexchange.rtu.lv/contents/content/5-rtu-dormitories-and-alternative-accommodation"
+      ],
+      "teaching_languages": "https://likumi.lv/ta/en/en/id/37967-law-on-higher-education-institutions"
     },
-    "notes": "Coordonnées du campus de Ķīpsala (Riga), où les unités ont été regroupées ; l'administration a quitté en décembre 2021 le bâtiment de Kaļķu iela 1 (vieille ville) que désignent encore les coordonnées Wikidata (Wikipédia en letton). Structure des facultés réorganisée récemment : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "notes": "Coordonnées du campus de Ķīpsala (Riga), où les unités ont été regroupées ; l'administration a quitté en décembre 2021 le bâtiment de Kaļķu iela 1 (vieille ville) que désignent encore les coordonnées Wikidata (Wikipédia en letton). Structure des facultés réorganisée récemment : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié. Langues : le letton est la langue d'enseignement de droit commun (loi lettone sur les établissements d'enseignement supérieur, art. 56, al. 3) ; les pages de RTU sur les cours en anglais pour l'échange n'ont pas pu être lues (403), l'anglais n'est donc pas indiqué.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 10,
     "period": "year",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créée le 14 octobre 1862 sous le nom de Polytechnicum de Riga, l'Université technique de Riga (RTU) est la plus ancienne université technique des pays baltes. Après plusieurs changements de nom, elle porte son nom actuel depuis 1990 et se présente comme la plus grande université scientifique et technique de Lettonie, organisée en facultés. Ses formations couvrent notamment le génie civil et mécanique, l'informatique, les technologies de l'information et l'énergie, ainsi que l'architecture. Son adresse principale est la rue Ķīpsalas, à Riga, et son centre aquatique se trouve à Ķīpsala. Les étudiants en échange peuvent loger dans les résidences de l'université ; selon les anciens étudiants, un logement privé coûte de 200 à 500 € par mois.",
+    "teaching_languages": ["lv"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 780,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 780
+      },
+      "fx_rate": null,
+      "source": "https://www.pmlp.gov.lv/en/necessary-subsistence-0",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "taltech",
@@ -1039,15 +1690,24 @@
       "identity": "https://www.wikidata.org/wiki/Q604487",
       "coordinates": "https://www.openstreetmap.org/relation/1205174",
       "website": "https://www.wikidata.org/wiki/Q604487#P856",
-      "engineering_programs": "https://taltech.ee/en/school-of-engineering"
+      "engineering_programs": "https://taltech.ee/en/school-of-engineering",
+      "description": [
+        "https://en.wikipedia.org/wiki/Tallinn_University_of_Technology",
+        "https://taltech.ee/en/school-of-engineering",
+        "https://studyinestonia.ee/living/living-costs"
+      ],
+      "teaching_languages": "https://www.taltech.ee/en/courses-english"
     },
-    "notes": "Wikidata ne fournit pas de coordonnées : centre de l'emprise du campus de Mustamäe (Ehitajate tee 5, Tallinn) d'après OpenStreetMap. Collèges régionaux à Kuressaare et en Virumaa. Départements de la School of Information Technologies : https://taltech.ee/en/school-of-information-technologies. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "notes": "Wikidata ne fournit pas de coordonnées : centre de l'emprise du campus de Mustamäe (Ehitajate tee 5, Tallinn) d'après OpenStreetMap. Collèges régionaux à Kuressaare et en Virumaa. Départements de la School of Information Technologies : https://taltech.ee/en/school-of-information-technologies. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.\nCoût de la vie : TalTech ne publie pas de budget lisible. La police estonienne fixe le minimum de ressources du titre de séjour d'études à quatre fois le minimum vital, sans montant publié ; l'estimation du portail Study in Estonia (300 à 500 EUR par mois) n'est pas un minimum officiel du visa et n'a pas été retenue.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1918, l'Université de technologie de Tallinn (TalTech) est la seule université technique d'Estonie. Installée dans la capitale, elle forme des ingénieurs mais aussi des étudiants en gestion, administration publique et affaires maritimes, et dispose de collèges à Tartu et Kohtla-Järve. Son École d'ingénierie regroupe les anciennes écoles de génie civil, d'énergie, de génie mécanique et de technologie chimique et des matériaux, héritière d'un siècle d'enseignement technique. Les étudiants en échange choisissent dans une offre de cours enseignés en anglais. Selon le portail officiel Study in Estonia, un étudiant dépense en moyenne 300 à 500 € par mois, une chambre en résidence coûtant de 150 à 350 €.",
+    "teaching_languages": ["et", "en"],
+    "cost_of_living": null
   },
   {
     "id": "university-of-ljubljana",
@@ -1074,15 +1734,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1377",
       "coordinates": "https://www.openstreetmap.org/way/237989287",
       "website": "https://www.wikidata.org/wiki/Q1377#P856",
-      "engineering_programs": "https://www.uni-lj.si/en/university/member-faculties-and-academies-ul"
+      "engineering_programs": "https://www.uni-lj.si/en/university/member-faculties-and-academies-ul",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Ljubljana",
+        "https://www.uni-lj.si/en/university/member-faculties-and-academies-ul",
+        "https://www.uni-lj.si/en/study/international-students/accommodation-transport-and-cost-of-living"
+      ],
+      "teaching_languages": "https://www.fs.uni-lj.si/en/study/international-exchange-students/programme-information/"
     },
-    "notes": "Facultés d'ingénierie dispersées dans Ljubljana : coordonnées de la Faculté d'informatique et des sciences de l'information (Večna pot 113), à la même adresse que la Faculté de chimie et de technologie chimique ; les coordonnées Wikidata de l'université désignent le centre-ville (Kongresni trg 12).",
+    "notes": "Facultés d'ingénierie dispersées dans Ljubljana : coordonnées de la Faculté d'informatique et des sciences de l'information (Večna pot 113), à la même adresse que la Faculté de chimie et de technologie chimique ; les coordonnées Wikidata de l'université désignent le centre-ville (Kongresni trg 12).\nCoût de la vie : montant minimal recommandé par l'université aux étudiants internationaux (hors frais de scolarité) ; logement = chambre privée ; transport = carte de bus étudiant subventionnée ; milieu des fourchettes, montants mensuels.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université de Ljubljana est la plus ancienne et la plus grande université de Slovénie, avec environ 38 000 étudiants, 23 facultés et trois académies d'art. Son bâtiment central et la plupart de ses facultés se trouvent au centre de la capitale. En ingénierie, elle compte notamment les facultés de génie électrique, d'informatique, de génie mécanique, de génie civil et géodésie, de chimie, d'études maritimes et de transport, et d'architecture. La Faculté de génie mécanique propose aux étudiants Erasmus de master 36 cours entièrement en anglais. Les résidences réservent quelques lits aux étudiants en échange ; l'abonnement de bus étudiant coûte 20 € par mois et la ville dispose de vélos en libre-service.",
+    "teaching_languages": ["sl", "en"],
+    "cost_of_living": {
+      "housing_eur": 350,
+      "food_eur": null,
+      "transport_eur": 20,
+      "total_monthly_eur": 700,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 700
+      },
+      "fx_rate": null,
+      "source": "https://www.uni-lj.si/en/study/international-students/accommodation-transport-and-cost-of-living",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-malta",
@@ -1109,15 +1791,37 @@
       "identity": "https://www.wikidata.org/wiki/Q426045",
       "coordinates": "https://www.wikidata.org/wiki/Q426045#P625",
       "website": "https://www.wikidata.org/wiki/Q426045#P856",
-      "engineering_programs": "https://www.um.edu.mt/eng/ourdepartments/"
+      "engineering_programs": "https://www.um.edu.mt/eng/ourdepartments/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Malta",
+        "https://www.um.edu.mt/eng/ourdepartments/",
+        "https://www.um.edu.mt/international/students/livingcosts/"
+      ],
+      "teaching_languages": "https://www.um.edu.mt/study/admissionsadvice/international/englishlanguagerequirements/"
     },
-    "notes": "Campus principal à Msida. Une Faculté des TIC distincte couvre l'intelligence artificielle, l'informatique, le génie informatique et des communications (https://www.um.edu.mt/ict/ourdepartments/).",
+    "notes": "Campus principal à Msida. Une Faculté des TIC distincte couvre l'intelligence artificielle, l'informatique, le génie informatique et des communications (https://www.um.edu.mt/ict/ourdepartments/).\nCoût de la vie : guide mensuel du bureau international pour les étudiants internationaux, colocation (2 ou 3 personnes) ; total non publié = somme des postes publiés (logement, nourriture, mobile/wifi 30, blanchisserie 80-100, électricité/eau 50, autres 200-300) ; transport public gratuit avec permis de résidence électronique ; milieu des fourchettes, montants mensuels.",
     "seats": 13,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 10,
     "period": "year",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université de Malte est l'université publique nationale du pays, installée à Msida et à La Valette. Elle propose des licences, des masters et des doctorats, et fait partie de plusieurs réseaux universitaires européens, dont le réseau d'Utrecht et le groupe de Compostelle. L'anglais est sa langue d'enseignement. Sa Faculté d'ingénierie compte des départements de génie électrique, de systèmes électroniques, de génie industriel et de production, de génie mécanique, de métallurgie et matériaux, et de systèmes et automatique. Pour la vie quotidienne, l'université estime qu'une colocation coûte de 550 à 700 € par mois et la nourriture environ 450 € ; les transports publics sont gratuits pour les titulaires d'un permis de résidence électronique.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 625,
+      "food_eur": 450,
+      "transport_eur": null,
+      "total_monthly_eur": 1495,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1495
+      },
+      "fx_rate": null,
+      "source": "https://www.um.edu.mt/international/students/livingcosts/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "ctu-prague",
@@ -1144,15 +1848,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1329478",
       "coordinates": "https://www.wikidata.org/wiki/Q1329478#P625",
       "website": "https://www.wikidata.org/wiki/Q1329478#P856",
-      "engineering_programs": "https://www.cvut.cz/en/faculties-institutes-and-other-parts"
+      "engineering_programs": "https://www.cvut.cz/en/faculties-institutes-and-other-parts",
+      "description": [
+        "https://en.wikipedia.org/wiki/Czech_Technical_University_in_Prague",
+        "https://www.cvut.cz/en/faculties-institutes-and-other-parts",
+        "https://international.cvut.cz/wp-content/uploads/sites/2/2025/08/Fact-sheet-Exchange-3_compressed.pdf"
+      ],
+      "teaching_languages": "https://international.cvut.cz/students/incoming-students/erasmus-and-exchange/courses-for-ee-students-prospectus/"
     },
-    "notes": "Coordonnées sur le campus de Dejvice (Prague 6), où se trouve notamment la Faculté de génie électrique.",
+    "notes": "Coordonnées sur le campus de Dejvice (Prague 6), où se trouve notamment la Faculté de génie électrique.\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 14,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1707 comme institut d'enseignement de l'ingénierie, l'Université technique tchèque de Prague (ČVUT) compte environ 18 000 étudiants, dont près de 3 700 internationaux venus de plus de 100 pays. Ses huit facultés couvrent le génie civil, mécanique et électrique, les sciences nucléaires et l'ingénierie physique, l'architecture, les sciences des transports, l'ingénierie biomédicale et les technologies de l'information. Les étudiants en échange choisissent leurs cours dans un catalogue enseigné en anglais. À Prague, l'International Student Club organise une semaine d'orientation, un programme de parrainage, des excursions et des activités sportives. Les cantines universitaires proposent un repas de base entre 1,50 et 2 euros.",
+    "teaching_languages": ["cs", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 396,
+      "original": {
+        "currency": "CZK",
+        "total_monthly": 9651
+      },
+      "fx_rate": {
+        "rate": 24.357,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CZK.EUR.SP00.A"
+      },
+      "source": "https://mzv.gov.cz/losangeles/en/visa_information/long_term_residence_permit/study.html",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "ktu",
@@ -1179,15 +1909,37 @@
       "identity": "https://www.wikidata.org/wiki/Q625158",
       "coordinates": "https://www.openstreetmap.org/way/851646567",
       "website": "https://www.wikidata.org/wiki/Q625158#P856",
-      "engineering_programs": "https://en.ktu.edu/faculties/"
+      "engineering_programs": "https://en.ktu.edu/faculties/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Kaunas_University_of_Technology",
+        "https://en.ktu.edu/faculties/",
+        "https://admissions.ktu.edu/news/study-in-kaunas/"
+      ],
+      "teaching_languages": "https://admissions.ktu.edu/exchange-students/"
     },
-    "notes": "Wikidata ne fournit pas de coordonnées pour l'université : coordonnées du campus de la rue Studentų (Kaunas, OpenStreetMap), où se trouvent les facultés de génie civil et architecture, de génie électrique et électronique, d'informatique et de génie mécanique ; la Faculté de technologie chimique est rue Radvilėnų et le siège au K. Donelaičio g. 73 (centre-ville).",
+    "notes": "Wikidata ne fournit pas de coordonnées pour l'université : coordonnées du campus de la rue Studentų (Kaunas, OpenStreetMap), où se trouvent les facultés de génie civil et architecture, de génie électrique et électronique, d'informatique et de génie mécanique ; la Faculté de technologie chimique est rue Radvilėnų et le siège au K. Donelaičio g. 73 (centre-ville).\nCoût de la vie : estimation 2026 du budget mensuel d'un étudiant à Kaunas publiée par KTU Admissions ; logement = chambre en colocation privée ; total publié, logement compris ; milieu des fourchettes, montants mensuels.",
     "seats": 13,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université de technologie de Kaunas (KTU) trouve ses origines dans l'Université de Lituanie, créée en 1922, et compte plus de 9 000 étudiants. Elle propose des formations en technologies, ingénierie, informatique, sciences, commerce, arts et sciences humaines. Ses facultés d'ingénierie couvrent le génie civil et l'architecture, la technologie chimique, le génie électrique et électronique, l'informatique, le génie mécanique et le design, ainsi que les mathématiques et les sciences naturelles ; une faculté des technologies et du commerce est installée à Panevėžys. L'université offre 62 programmes enseignés en anglais. Kaunas accueille plus de 40 000 étudiants, et le pass de transport étudiant coûte environ 5,60 euros par mois.",
+    "teaching_languages": ["lt", "en"],
+    "cost_of_living": {
+      "housing_eur": 255,
+      "food_eur": 225,
+      "transport_eur": 6,
+      "total_monthly_eur": 725,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 725
+      },
+      "fx_rate": null,
+      "source": "https://admissions.ktu.edu/news/study-in-kaunas/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "upm-madrid",
@@ -1214,15 +1966,37 @@
       "identity": "https://www.wikidata.org/wiki/Q25864",
       "coordinates": "https://www.wikidata.org/wiki/Q25864#P625",
       "website": "https://www.wikidata.org/wiki/Q25864#P856",
-      "engineering_programs": "https://www.upm.es/UPM/Centros"
+      "engineering_programs": "https://www.upm.es/UPM/Centros",
+      "description": [
+        "https://en.wikipedia.org/wiki/Technical_University_of_Madrid",
+        "https://www.upm.es/UPM/Centros",
+        "https://blogs.upm.es/guideforinternationalstudents/practical-information/"
+      ],
+      "teaching_languages": "https://blogs.upm.es/guideforinternationalstudents/international-exchange-programs/"
     },
-    "notes": "Écoles réparties entre quatre campus (Ciudad Universitaria, Madrid Ciudad, Campus Sur, Montegancedo) ; coordonnées sur le campus de la Ciudad Universitaria (Madrid).",
+    "notes": "Écoles réparties entre quatre campus (Ciudad Universitaria, Madrid Ciudad, Campus Sur, Montegancedo) ; coordonnées sur le campus de la Ciudad Universitaria (Madrid).\nCoût de la vie : minimum officiel de ressources exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville et le détail par poste n'est pas publié.",
     "seats": 13,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 10,
     "period": "year",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université polytechnique de Madrid (UPM) est une université publique fondée en 1971 par la fusion d'écoles techniques d'ingénierie et d'architecture dont l'origine remonte en majorité au XVIIIe siècle. Elle accueille plus de 35 000 étudiants au cours de l'année. Ses écoles couvrent le génie civil, les télécommunications, le génie industriel, l'aéronautique et l'espace, le génie naval, les mines et l'énergie, l'agronomie, les forêts, la topographie, l'informatique, ainsi que l'architecture et le bâtiment. L'UPM fait partie du réseau TIME, qui regroupe une cinquantaine d'écoles d'ingénieurs en Europe. À Madrid, les étudiants de moins de 26 ans disposent d'un abonnement mensuel de transport à 20 euros valable dans toute la région.",
+    "teaching_languages": ["es", "en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 600,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 600
+      },
+      "fx_rate": null,
+      "source": "https://www.exteriores.gob.es/Consulados/sanfrancisco/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "bme-budapest",
@@ -1249,15 +2023,37 @@
       "identity": "https://www.wikidata.org/wiki/Q1186843",
       "coordinates": "https://www.wikidata.org/wiki/Q1186843#P625",
       "website": "https://www.wikidata.org/wiki/Q1186843#P856",
-      "engineering_programs": "https://www.bme.hu/en/faculties"
+      "engineering_programs": "https://www.bme.hu/en/faculties",
+      "description": [
+        "https://en.wikipedia.org/wiki/Budapest_University_of_Technology_and_Economics",
+        "https://www.bme.hu/en/faculties",
+        "https://xplore.bme.hu/frequently_asked_questions/"
+      ],
+      "teaching_languages": "https://xplore.bme.hu/exchange/"
     },
-    "notes": null,
+    "notes": "Coût de la vie : budget mensuel moyen d'un étudiant publié par la BME (« EUR 700 or more ») ; logement = chambre en colocation ; nourriture non chiffrée séparément ; total publié, logement compris ; milieu des fourchettes, montants mensuels.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université de technologie et d'économie de Budapest (BME), fondée en 1782, est une université publique de recherche. Ses huit facultés réunissent plus de 110 départements et instituts : génie civil, génie mécanique, architecture, technologie chimique et biotechnologie, génie électrique et informatique, ingénierie des transports et des véhicules, sciences naturelles, sciences économiques et sociales. Elle compte environ 21 000 étudiants, dont près de 1 400 étrangers venus d'une cinquantaine de pays, et délivre environ 70 % des diplômes d'ingénieur de Hongrie. Les formations sont dispensées en cinq langues, dont le hongrois et l'anglais. À Budapest, une équipe de mentors internationaux aide à trouver un logement.",
+    "teaching_languages": ["hu", "en"],
+    "cost_of_living": {
+      "housing_eur": 350,
+      "food_eur": null,
+      "transport_eur": 10,
+      "total_monthly_eur": 700,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 700
+      },
+      "fx_rate": null,
+      "source": "https://xplore.bme.hu/frequently_asked_questions/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "stu-bratislava",
@@ -1284,15 +2080,24 @@
       "identity": "https://www.wikidata.org/wiki/Q1778355",
       "coordinates": "https://www.wikidata.org/wiki/Q12765702#P625",
       "website": "https://www.wikidata.org/wiki/Q1778355#P856",
-      "engineering_programs": "https://www.stuba.sk/en/university/organisational-structure/faculties-and-the-university-institute"
+      "engineering_programs": "https://www.stuba.sk/en/university/organisational-structure/faculties-and-the-university-institute",
+      "description": [
+        "https://en.wikipedia.org/wiki/Slovak_University_of_Technology_in_Bratislava",
+        "https://www.stuba.sk/en/university/organisational-structure/faculties-and-the-university-institute",
+        "https://www.stuba.sk/dokumenty/docs/UMV/Erasmus_studenti/Bratislava_Survival_Guide.pdf"
+      ],
+      "teaching_languages": "https://www.stuba.sk/en/cooperation/international-activities/exchange-students"
     },
-    "notes": "Coordonnées de la Faculté de génie électrique et des technologies de l'information (Mlynská dolina, Bratislava IV), voisine de la Faculté d'informatique (FIIT, Wikidata Q5428992) ; les coordonnées Wikidata de l'université désignent un bâtiment de la rue Vazovova, dans le centre-ville. Faculté des sciences des matériaux à Trnava.",
+    "notes": "Coordonnées de la Faculté de génie électrique et des technologies de l'information (Mlynská dolina, Bratislava IV), voisine de la Faculté d'informatique (FIIT, Wikidata Q5428992) ; les coordonnées Wikidata de l'université désignent un bâtiment de la rue Vazovova, dans le centre-ville. Faculté des sciences des matériaux à Trnava.\nCoût de la vie : L'université ne publie pas de budget. Le minimum vital slovaque (295,22 EUR par mois au 1er juillet 2026) n'est relié à la condition de ressources du titre de séjour d'études que par le portail européen de l'immigration, sans confirmation sur une page du ministère de l'Intérieur slovaque : il n'a pas été retenu.",
     "seats": 14,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université technique slovaque de Bratislava (STU) est la plus grande et la plus ancienne université de technologie de Slovaquie. Près de 11 000 étudiants y suivent les cours de sept facultés : génie civil, génie mécanique, génie électrique et technologies de l'information, technologie chimique et alimentaire, architecture et design, informatique et technologies de l'information, et sciences des matériaux à Trnava. L'université détient le label ECTS et appartient à l'alliance européenne EULiST. La section ESN STUBA accompagne les étudiants en échange avec un système de parrainage et un guide pratique de Bratislava. Les résidences universitaires proposent des chambres entre 80 et 140 euros par mois.",
+    "teaching_languages": ["sk"],
+    "cost_of_living": null
   },
   {
     "id": "warsaw-university-of-technology",
@@ -1319,15 +2124,24 @@
       "identity": "https://www.wikidata.org/wiki/Q1718656",
       "coordinates": "https://www.wikidata.org/wiki/Q1718656#P625",
       "website": "https://www.wikidata.org/wiki/Q1718656#P856",
-      "engineering_programs": "https://www.pw.edu.pl/uczelnia/terazniejszosc"
+      "engineering_programs": "https://www.pw.edu.pl/uczelnia/terazniejszosc",
+      "description": [
+        "https://en.wikipedia.org/wiki/Warsaw_University_of_Technology",
+        "https://www.pw.edu.pl/uczelnia/terazniejszosc",
+        "https://erasmus.pw.edu.pl/erasmusen/Incoming-Students/Accommodation"
+      ],
+      "teaching_languages": "https://erasmus.pw.edu.pl/erasmusen/Incoming-Students/How-to-apply"
     },
-    "notes": "Coordonnées du campus central (Śródmieście, Varsovie) ; les facultés de génie mécanique et production, automobiles, mécatronique et matériaux sont sur le campus sud (Mokotów). Filiale à Płock.",
+    "notes": "Coordonnées du campus central (Śródmieście, Varsovie) ; les facultés de génie mécanique et production, automobiles, mécatronique et matériaux sont sur le campus sud (Mokotów). Filiale à Płock.\nCoût de la vie : L'université ne publie pas de budget complet. Le minimum officiel polonais pour le visa d'études (776 PLN par mois, selon le portail européen de l'immigration) exclut le logement : il n'est donc pas comparable aux autres coûts et n'a pas été retenu.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'École polytechnique de Varsovie (Politechnika Warszawska) remonte à 1826, date du début de l'enseignement de l'ingénierie à l'Institut technologique de Varsovie. Elle compte près de 21 000 étudiants et 19 facultés, toutes à Varsovie sauf une à Płock. Ses facultés couvrent notamment l'électronique et les technologies de l'information, le génie électrique, la mécanique énergétique et aéronautique, la mécatronique, l'automobile, le génie civil, l'environnement, la chimie, les matériaux, la géodésie, les transports, les mathématiques et l'informatique. Les étudiants en échange peuvent loger dans l'une des dix résidences universitaires, où une chambre partagée coûte environ 150 euros par mois, après une procédure de candidature ouverte deux fois par an.",
+    "teaching_languages": ["pl", "en"],
+    "cost_of_living": null
   },
   {
     "id": "upb-bucharest",
@@ -1354,15 +2168,24 @@
       "identity": "https://www.wikidata.org/wiki/Q1465448",
       "coordinates": "https://www.wikidata.org/wiki/Q1465448#P625",
       "website": "https://www.wikidata.org/wiki/Q1465448#P856",
-      "engineering_programs": "https://upb.ro/en/faculties/"
+      "engineering_programs": "https://upb.ro/en/faculties/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Politehnica_University_of_Bucharest",
+        "https://upb.ro/en/faculties/",
+        "https://international.upb.ro/about-us/key-figures"
+      ],
+      "teaching_languages": "https://international.upb.ro/education/learning-opportunities/scholarships-programs/european-project-semester"
     },
-    "notes": "Nom roumain officiel relevé sur upb.ro ; le nom anglais en est la traduction. Wikidata et Wikipédia utilisent encore « Politehnica University of Bucharest », THE « Polytechnic University of Bucharest ».",
+    "notes": "Nom roumain officiel relevé sur upb.ro ; le nom anglais en est la traduction. Wikidata et Wikipédia utilisent encore « Politehnica University of Bucharest », THE « Polytechnic University of Bucharest ».\nCoût de la vie : Aucun budget de vie publié par l'université. La règle gouvernementale est connue (ressources au moins égales au salaire minimum mensuel pour toute la durée du visa, selon l'Inspection générale de l'immigration, igi.mai.gov.ro/en/studies/), mais je n'ai trouvé aucune page officielle lisible donnant le montant actuel du salaire minimum ; valeur laissée à null plutôt que d'inventer un chiffre.",
     "seats": 13,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université nationale de science et technologie POLITEHNICA de Bucarest trouve ses racines en 1818, lorsque Gheorghe Lazăr fonda la première école technique supérieure enseignant en roumain. Elle compte environ 40 000 étudiants, dont plus de 1 400 étudiants internationaux venus de plus de 70 pays, et plus de 90 laboratoires de recherche. Ses quinze facultés couvrent notamment l'automatique et l'informatique, l'électronique et les télécommunications, le génie électrique, l'énergétique, le génie mécanique et la mécatronique, l'aérospatial, les transports, la robotique, l'ingénierie médicale et la science des matériaux. L'université appartient à l'alliance européenne EELISA et a signé plus de 1 000 conventions de stage avec des entreprises.",
+    "teaching_languages": ["ro", "en"],
+    "cost_of_living": null
   },
   {
     "id": "university-of-zagreb",
@@ -1389,14 +2212,36 @@
       "identity": "https://www.wikidata.org/wiki/Q675848",
       "coordinates": "https://www.wikidata.org/wiki/Q3514081#P625",
       "website": "https://www.wikidata.org/wiki/Q675848#P856",
-      "engineering_programs": "https://www.unizg.hr/homepage/about-university/constituent-units/faculties/"
+      "engineering_programs": "https://www.unizg.hr/homepage/about-university/constituent-units/faculties/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Zagreb",
+        "https://www.unizg.hr/homepage/international-exchange/exchange-students/engineering/",
+        "https://www.unizg.hr/homepage/international-exchange/exchange-students/living-studying-in-zagreb/"
+      ],
+      "teaching_languages": "https://www.unizg.hr/homepage/international-exchange/exchange-students/engineering/"
     },
-    "notes": "Facultés dispersées : coordonnées de la Faculté de génie électrique et d'informatique (FER, Unska 3, Zagreb), et non du bâtiment du centre-ville (Trg Republike Hrvatske 14) retenu par Wikidata pour l'université.",
+    "notes": "Facultés dispersées : coordonnées de la Faculté de génie électrique et d'informatique (FER, Unska 3, Zagreb), et non du bâtiment du centre-ville (Trg Republike Hrvatske 14) retenu par Wikidata pour l'université.\nCoût de la vie : estimation mensuelle publiée par l'université pour les étudiants en échange, scénario logement privé (chambre louée, charges comprises) ; le total publié inclut aussi 200 EUR de dépenses diverses ; milieu des fourchettes, montants mensuels.",
     "seats": 12,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "L'Université de Zagreb est une université publique de recherche dont l'histoire commence en 1669 avec l'Académie jésuite de Zagreb ; l'université moderne a ouvert en 1874. C'est la plus grande université de Croatie, avec 29 facultés, trois académies d'art et plus de 70 000 étudiants. Ses facultés techniques couvrent le génie électrique et l'informatique, le génie mécanique et l'architecture navale, le génie civil, le génie chimique, la géodésie, les mines et le pétrole, les transports et l'architecture ; la plupart proposent des cours en anglais aux étudiants en échange. Zagreb, centre culturel du pays, compte 15 théâtres et une douzaine de salles de concert ; le tram et le bus fonctionnent jour et nuit.",
+    "teaching_languages": ["hr", "en"],
+    "cost_of_living": {
+      "housing_eur": 600,
+      "food_eur": 250,
+      "transport_eur": 15,
+      "total_monthly_eur": 1100,
+      "original": {
+        "currency": "EUR",
+        "total_monthly": 1100
+      },
+      "fx_rate": null,
+      "source": "https://www.unizg.hr/homepage/international-exchange/exchange-students/living-studying-in-zagreb/",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   }
 ]
