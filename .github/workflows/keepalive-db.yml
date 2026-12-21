@@ -1,0 +1,44 @@
+name: Maintien des bases Supabase
+
+# Les projets Supabase gratuits sont mis en pause après 7 jours sans activité : le
+# déploiement de preview tombe alors en « tenant/user not found » (incident du 08/12/2026).
+# Ce workflow lit la base des deux projets deux fois par semaine (au plus 4 jours
+# d'écart), avec les secrets des environnements `preview` et `production`.
+# Exploitation : docs/technique/deploiement.md
+
+on:
+  schedule:
+    # Lundi et jeudi à 06:17 UTC (minute décalée : les plannings à l'heure pile sont
+    # les plus retardés par GitHub).
+    - cron: '17 6 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    name: Ping ${{ matrix.environment }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: [preview, production]
+    environment:
+      name: ${{ matrix.environment }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - name: Installer les dépendances
+        run: pnpm install --frozen-lockfile
+      - name: Lire la base
+        run: pnpm db:ping
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
