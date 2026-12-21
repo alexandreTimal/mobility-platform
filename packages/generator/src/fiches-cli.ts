@@ -38,11 +38,11 @@ export function pendingChanges(dir: string): { file: string; text: string }[] {
     .map((name) => join(dir, name));
   if (files.length === 0) throw new GeneratorInputError(`aucun fichier JSON dans ${dir}`);
   return files.flatMap((file) => {
-    const before = readFileSync(file, 'utf8');
-    const data: unknown = JSON.parse(before);
+    const data: unknown = JSON.parse(readFileSync(file, 'utf8'));
     if (!Array.isArray(data)) throw new GeneratorInputError(`${file} : un tableau d'universités est attendu`);
-    const text = serialize(data.map((entry: Entry) => withConditions(entry)));
-    return text === before ? [] : [{ file, text }];
+    const updated = data.map((entry: Entry) => withConditions(entry));
+    // Comparaison des données, pas du texte : Biome reformate les JSON au commit.
+    return JSON.stringify(updated) === JSON.stringify(data) ? [] : [{ file, text: serialize(updated) }];
   });
 }
 

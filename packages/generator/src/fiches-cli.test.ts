@@ -54,6 +54,14 @@ describe('runFichesCli', () => {
     expect(readFileSync(join(dir, 'europe.json'), 'utf8')).toBe(written);
   });
 
+  it('ignore la mise en forme : un fichier reformaté (Biome) reste à jour', () => {
+    const dir = rawDir([entry]);
+    run(dir);
+    const compact = JSON.stringify(JSON.parse(readFileSync(join(dir, 'europe.json'), 'utf8')));
+    writeFileSync(join(dir, 'europe.json'), compact);
+    expect(run(dir, '--check').code).toBe(0);
+  });
+
   it('--check échoue sans rien écrire quand data/raw n’est pas à jour', () => {
     const dir = rawDir([entry]);
     const before = readFileSync(join(dir, 'europe.json'), 'utf8');
