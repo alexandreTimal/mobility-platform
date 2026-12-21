@@ -23,6 +23,7 @@ Toute la documentation est en français, versionnée ici en Markdown.
 |---|---|
 | [Mini charte Isthme](charte/README.md) | Nom, logo, couleurs, typographie, ton et accessibilité, en deux pages (#7) |
 | [Règles détaillées](charte/regles.md), [couleurs](charte/couleurs.md), [composants](charte/composants.md) | Référence complète pour le web et le mobile ; tokens dans `packages/shared/src/design/` |
+| [Maquettes UX](design/README.md) | Parcours étudiant et admin, web et Android : planches finales, démo du catalogue, fiches des composants, couverture des parcours (#39) |
 
 ## Guides
 
