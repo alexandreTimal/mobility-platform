@@ -233,6 +233,7 @@ Prérequis : Node ≥ 24.3, pnpm 12 (`npm install -g pnpm@12` ; version exacte f
 | `pnpm db:migrate` | Applique les migrations (`DATABASE_URL_MIGRATIONS`, sinon `DATABASE_URL`) |
 | `pnpm db:seed` | Charge les données de démo (idempotent) |
 | `pnpm db:reset` | Vide la base preview avant migrations et seed (CI de preview uniquement : refuse sans `DB_RESET_ALLOWED=preview`) |
+| `pnpm db:ping` | Lit la base (`DATABASE_URL`) pour vérifier qu'elle répond ; lancé deux fois par semaine par la CI pour éviter la mise en pause des projets Supabase |
 | `pnpm data:students` | Génère les étudiants fictifs (`--universities`, `--seed`, `--scenario`, `--count`, `--out` ; voir `packages/generator/README.md`) |
 
 Hooks git (Lefthook, installés par `pnpm install` ; `pnpm exec lefthook install` sinon) : pre-commit lance Biome sur les fichiers indexés (corrige et réindexe, refuse une erreur non corrigeable), commit-msg lance commitlint (Conventional Commits, scopes `web`, `mobile`, `engine`, `api`, `db`, `shared`, `data`, `docs`, `ci`, `design`, `generator`, `deps`, facultatifs ; sujet en minuscule). Ne jamais utiliser `--no-verify`. Mobile : à venir (#18).

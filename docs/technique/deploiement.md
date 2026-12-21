@@ -54,6 +54,16 @@ Sans cette étape, une migration d'une PR déjà déployée resterait appliquée
 
 En production, rien n'est effacé : les migrations s'appliquent à la suite des précédentes et le seed est idempotent (relançable sans casse).
 
+## Éviter la mise en pause des bases Supabase
+
+Sur l'offre gratuite, Supabase met en pause un projet resté **7 jours sans activité**. Les déploiements échouent alors dès la première connexion, avec `(ENOTFOUND) tenant/user postgres.<ref> not found` (incident du 08/12/2026 sur la base preview, après une semaine sans PR).
+
+Le workflow [`.github/workflows/keepalive-db.yml`](../../.github/workflows/keepalive-db.yml) (« Maintien des bases Supabase ») lance `pnpm db:ping` ([`packages/db/src/ping.ts`](../../packages/db/src/ping.ts)) sur les deux projets, **le lundi et le jeudi** (au plus 4 jours d'écart), avec le secret `DATABASE_URL` des environnements `preview` et `production`. Le ping est une vraie lecture SQL (nombre de destinations), car la Data API est désactivée (voir *Réglages externes*). Il ne modifie rien.
+
+- Lancement manuel : onglet *Actions*, « Maintien des bases Supabase », *Run workflow* ; ou `gh workflow run keepalive-db.yml`.
+- Un ping rouge signale une base injoignable : vérifier dans le tableau de bord Supabase si le projet est en pause et cliquer sur *Restore project*.
+- GitHub désactive les workflows planifiés d'un dépôt resté 60 jours sans commit : le réactiver depuis l'onglet *Actions* si besoin.
+
 ## Suivre un déploiement
 
 - Onglet *Actions* du dépôt, workflow « Déploiement web » ; ou `gh run list --workflow deploy-web.yml` puis `gh run watch <id>`.
