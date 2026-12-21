@@ -49,17 +49,19 @@ Déterministe, versionnée et testée : une fonction pure dans `packages/generat
 
 | Palier | Rang | Nombre | Places | GPA min | Anglais min |
 |---|---|---|---|---|---|
-| A | ≤ 100 | 16 | 2 à 4 | 3,5 | C1 |
-| B | 101 à 300 | 21 | 5 à 7 | 3,2 | B2 |
-| C | 301 à 800 | 27 | 8 à 11 | 3,0 | B2 |
-| D | 801 et plus, ou non classée | 36 | 10 à 14 | 2,7 | B1 |
+| A | ≤ 100 | 16 | 2 à 4 | 3,4 | C1 |
+| B | 101 à 300 | 21 | 5 à 7 | 3,0 | B2 |
+| C | 301 à 800 | 27 | 8 à 11 | 2,6 | B2 |
+| D | 801 et plus, ou non classée | 36 | 10 à 14 | 2,2 | B1 |
+
+Les seuils sont calés sur la cohorte de référence (`pnpm data:students`, graine par défaut), dont le GPA médian est de 2,94 et le 10e centile de 2,26. Les seuils sont atteints par 17 % des étudiants pour le palier A, 45 % pour le B, 74 % pour le C et 93 % pour le D. Avec un seuil de 2,7 pour le palier D, un tiers des étudiants n'aurait été admissible **nulle part**. Pour l'anglais (TOEIC ou IELTS convertis en CECRL), la cohorte compte 19 % de C1, 44 % de B2, 36 % de B1 et 1 % de A2.
 
 - La variation à l'intérieur d'un palier (places) vient d'un hash de l'`id` : le résultat est reproductible et ne dépend pas de l'ordre des entrées.
 - Exigence d'anglais : un cran de moins (sans descendre sous B1) quand l'anglais n'est pas une langue d'enseignement. L'étudiant doit alors surtout suivre les cours dans la langue locale.
 - **Total des places visé : 850 à 950** pour 1 000 étudiants. Il reste ainsi des étudiants non affectés, ce qui rend la métrique « % non-affectés » parlante. On recale le barème si le total sort de cette fourchette.
 - `duration_months` et `period` : un semestre (5 mois, S1 ou S2 selon un hash) par défaut ; une année (10 mois) pour une partie du palier D, afin de couvrir les trois valeurs.
-- `tuition_fees_eur` : 0 (frais exonérés, comme dans un accord d'échange) sauf pour quelques universités hors accord-cadre, où l'on prend un forfait fictif. Le choix est documenté.
-- Tests : déterminisme, monotonie (un meilleur rang ne donne jamais plus de places ni des seuils plus bas), total des places dans la fourchette.
+- `tuition_fees_eur` : 0 partout. Dans un accord d'échange, l'étudiant reste inscrit dans son école et ne paie pas de frais à l'université d'accueil ; la fiche affiche « exonéré ».
+- Tests : déterminisme, monotonie (un meilleur rang ne donne jamais plus de places ni des seuils plus bas), total des places dans la fourchette, et part des étudiants de la cohorte de référence admissibles dans au moins une destination ≥ 90 %.
 
 ## 4. Lots et ordre
 
@@ -72,7 +74,10 @@ Déterministe, versionnée et testée : une fonction pure dans `packages/generat
 | 5 | Amérique du Sud | 10 | Sites souvent en espagnol ou en portugais |
 | 6 | Afrique | 10 | Sources de coût de la vie les plus rares, donc plus de recours aux agrégateurs |
 
-Les champs fictifs (§3) ne dépendent que du classement : on les fait **avant** les lots, en une seule fois.
+Avant les lots, en une seule fois :
+1. Le mapping du seed (`seed-data.ts`) pour tous les nouveaux champs (`null` s'ils sont absents), afin que chaque lot commité apparaisse tout de suite dans l'API.
+2. Le validateur Zod, avec des nouveaux champs **facultatifs** pendant la collecte (sinon le test, qui lit le vrai `data/raw`, casserait la CI dès le premier lot). Ils deviennent obligatoires avec le dernier lot.
+3. Les champs fictifs (§3), qui ne dépendent que du classement.
 
 Déroulé d'un lot :
 1. Collecte par des sous-agents (un pour 5 à 7 universités), qui reçoivent des consignes strictes : URL réelles uniquement, aucune valeur sans source, signaler un doute plutôt qu'inventer.
@@ -80,7 +85,13 @@ Déroulé d'un lot :
 3. Relecture humaine des cas signalés, et d'un échantillon d'au moins 20 % du lot vérifié sur la source.
 4. Commit du lot (`feat(data): complète les fiches <continent> (#12)`).
 
-## 5. Livrables de #12
+## 5. À aligner avec l'API (#14, PR #73) avant de lancer
+
+La PR #73 de Pierre-Alain lit déjà ces colonnes, et deux de ses hypothèses diffèrent de ce plan :
+- **`teaching_languages`** : la PR attend des noms en français (`["Français", "Anglais"]`) et compare le filtre `language` en minuscules. Le plan propose des codes ISO 639-1 (`["fr", "en"]`), plus robustes, avec un libellé produit à l'affichage. Il faut choisir un des deux formats.
+- **`cost_of_living`** : le type `CostOfLivingRow` de la PR déclare les quatre montants comme `number` (jamais `null`), et le mapping ne garde que `source`. Le plan autorise `null` pour un poste absent de la source et ajoute `original`, `fx_rate`, `source_type` et `retrieved_on`. Il faut soit adapter le type de l'API, soit compléter chaque poste manquant par une seconde source.
+
+## 6. Livrables de #12
 
 - [ ] `data/raw/*.json` : les 100 fiches complètes.
 - [ ] `packages/generator` : règle des champs fictifs et ses tests, commande `pnpm data:fiches`.
@@ -92,7 +103,7 @@ Déroulé d'un lot :
 
 Hors périmètre : les photos (#13).
 
-## 6. Corrections faites avant de commencer (21/12/2026)
+## 7. Corrections faites avant de commencer (21/12/2026)
 
 - Universiti Malaya : la source des programmes renvoyait une 404 et pointe désormais vers `engine.um.edu.my/undergraduate`.
 - Uniandes : la source n'est plus Wikipédia ES mais la page officielle des licences de la faculté d'ingénierie, et la liste des programmes a été complétée.
