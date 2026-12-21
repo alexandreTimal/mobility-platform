@@ -107,13 +107,15 @@ Coût de la vie, montants mensuels en euros arrondis à l'unité :
   "fx_rate": null,
   "source": "<URL de la page consultée>",
   "source_type": "university",
-  "retrieved_on": "2026-12-22"
+  "retrieved_on": "2026-12-21"
 }
 ```
 
 - Un poste que la source ne donne pas vaut `null` ; le total est celui de la source.
 - `original` garde le total dans la devise de la source ; `fx_rate` donne le taux de référence BCE utilisé (une seule date pour tout le jeu), ou `null` si la source est en euros.
-- `source_type` : `university` (page de l'université pour les étudiants internationaux), `national` (source officielle du pays) ou `aggregator` (Numbeo, Expatistan), dans cet ordre de préférence.
+- `source_type` : `university` quand l'université publie un budget (on retient la colocation, milieu des fourchettes, tarifs hebdomadaires ramenés au mois par × 52/12) ; sinon `government`, le minimum annuel officiel exigé pour le visa étudiant, ramené au mois (un total sans détail par poste, identique pour tout le pays).
+- `cost_of_living` vaut `null` quand aucune source officielle récente n'existe ; la raison est dans `notes`. Les agrégateurs (Numbeo, Expatistan) ne sont pas utilisés : leurs conditions interdisent la collecte automatisée.
+- Le détail du calcul (scénario retenu, conversion) est consigné dans `notes`.
 
 ### Champs fictifs
 

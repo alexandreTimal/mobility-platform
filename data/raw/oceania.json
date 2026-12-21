@@ -24,15 +24,41 @@
       "identity": "https://www.wikidata.org/wiki/Q319078",
       "coordinates": "https://www.wikidata.org/wiki/Q319078#P625",
       "website": "https://www.wikidata.org/wiki/Q319078#P856",
-      "engineering_programs": "https://eng.unimelb.edu.au/about/departments"
+      "engineering_programs": "https://eng.unimelb.edu.au/about/departments",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Melbourne",
+        "https://eng.unimelb.edu.au/about/departments",
+        "https://study.unimelb.edu.au/student-life/cost-of-living"
+      ],
+      "teaching_languages": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements"
     },
-    "notes": "Coordonnées : campus principal de Parkville. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "notes": "Coordonnées : campus principal de Parkville. Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.\nCoût de la vie : minimum annuel officiel exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville, et le détail par poste n'est pas publié.",
     "seats": 3,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1853, l'Université de Melbourne est la deuxième plus ancienne université d'Australie et la plus ancienne de l'État de Victoria. Membre du Group of Eight, elle compte dix lauréats du prix Nobel parmi ses enseignants, chercheurs et anciens élèves. Son campus principal se trouve à Parkville, un quartier proche du centre de Melbourne, entouré de collèges résidentiels qui logent une partie des étudiants. En ingénierie, la Faculty of Engineering and Information Technology couvre l'informatique et les systèmes d'information, ainsi que le génie biomédical, chimique, électrique et électronique, mécanique et des infrastructures. Le logement est le principal poste de dépense : le loyer médian d'un appartement d'une chambre y atteint 475 dollars australiens par semaine.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1509,
+      "original": {
+        "currency": "AUD",
+        "total_monthly": 2476
+      },
+      "fx_rate": {
+        "rate": 1.6403,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.AUD.EUR.SP00.A"
+      },
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "unsw-sydney",
@@ -59,15 +85,41 @@
       "identity": "https://www.wikidata.org/wiki/Q734764",
       "coordinates": "https://www.wikidata.org/wiki/Q734764#P625",
       "website": "https://www.wikidata.org/wiki/Q734764#P856",
-      "engineering_programs": "https://www.unsw.edu.au/engineering/our-schools"
+      "engineering_programs": "https://www.unsw.edu.au/engineering/our-schools",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_New_South_Wales",
+        "https://www.unsw.edu.au/engineering/our-schools",
+        "https://www.unsw.edu.au/study/your-future/cost-of-living-sydney"
+      ],
+      "teaching_languages": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements"
     },
-    "notes": "Nom légal (libellé Wikidata) : « University of New South Wales » ; « UNSW Sydney » est le nom d'usage international. Coordonnées = campus principal de Kensington (quartier de Sydney), où se trouvent la plupart des facultés.",
+    "notes": "Nom légal (libellé Wikidata) : « University of New South Wales » ; « UNSW Sydney » est le nom d'usage international. Coordonnées = campus principal de Kensington (quartier de Sydney), où se trouvent la plupart des facultés.\nCoût de la vie : colocation (share house), tableau hebdomadaire de mai 2025, milieu des fourchettes, montants hebdomadaires ramenés au mois (× 52/12).",
     "seats": 3,
     "min_gpa": 3.4,
     "min_english_level": "C1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créée en 1949, UNSW Sydney (University of New South Wales) est une université publique de recherche, membre fondateur du Group of Eight. Son campus principal se trouve à Kensington, à sept kilomètres du centre de Sydney, et l'université entretient des partenariats d'échange avec plus de deux cents universités dans le monde. Sa faculté d'ingénierie est organisée en écoles : génie biomédical, chimique, civil et environnemental, informatique, électrique et télécommunications, mécanique et fabrication, génie minier et énergétique, ainsi qu'une école consacrée au photovoltaïque et aux énergies renouvelables. Le coût de la vie à Sydney est en général plus élevé que dans les autres grandes villes australiennes, ce qui rend la colocation ou le logement sur le campus intéressants.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 766,
+      "food_eur": 489,
+      "transport_eur": 145,
+      "total_monthly_eur": 1810,
+      "original": {
+        "currency": "AUD",
+        "total_monthly": 2968
+      },
+      "fx_rate": {
+        "rate": 1.6403,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.AUD.EUR.SP00.A"
+      },
+      "source": "https://www.unsw.edu.au/study/your-future/cost-of-living-sydney",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "qut",
@@ -94,15 +146,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1144750",
       "coordinates": "https://www.wikidata.org/wiki/Q1144750#P625",
       "website": "https://www.wikidata.org/wiki/Q1144750#P856",
-      "engineering_programs": "https://www.qut.edu.au/about/faculty-of-engineering"
+      "engineering_programs": "https://www.qut.edu.au/about/faculty-of-engineering",
+      "description": [
+        "https://en.wikipedia.org/wiki/Queensland_University_of_Technology",
+        "https://www.qut.edu.au/about/faculty-of-engineering",
+        "https://www.qut.edu.au/study/student-life/living-in-brisbane"
+      ],
+      "teaching_languages": "https://www.qut.edu.au/study/international/study-abroad-program/what-can-i-study/study-abroad-with-english"
     },
-    "notes": "Coordonnées : campus de Gardens Point (centre de Brisbane), où est dispensé le Bachelor of Engineering (Honours) d'après la fiche de la formation (https://www.qut.edu.au/courses/bachelor-of-engineering-honours). Page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "notes": "Coordonnées : campus de Gardens Point (centre de Brisbane), où est dispensé le Bachelor of Engineering (Honours) d'après la fiche de la formation (https://www.qut.edu.au/courses/bachelor-of-engineering-honours). Page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.\nCoût de la vie : colocation (private share house), tableau mensuel, milieu des fourchettes.",
     "seats": 6,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Héritière du Queensland Institute of Technology fondé en 1965, la Queensland University of Technology a obtenu le statut d'université en 1988. Avec plus de cinquante mille étudiants en 2022, c'est l'une des plus grandes universités d'Australie. Elle dispose de deux campus à Brisbane : Gardens Point, en plein centre-ville, où sont enseignées les formations d'ingénierie, et Kelvin Grove. Sa faculté d'ingénierie regroupe le génie civil et environnemental, électrique et robotique, mécanique, médical et des procédés, ainsi que l'architecture. Brisbane offre un climat doux, avec plus de deux cent quatre-vingts jours de soleil par an, une population cosmopolite et un accès rapide aux plages de la Gold Coast et de la Sunshine Coast, à moins de deux heures de route.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": 732,
+      "food_eur": 628,
+      "transport_eur": 76,
+      "total_monthly_eur": 1587,
+      "original": {
+        "currency": "AUD",
+        "total_monthly": 2602
+      },
+      "fx_rate": {
+        "rate": 1.6403,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.AUD.EUR.SP00.A"
+      },
+      "source": "https://www.qut.edu.au/study/student-life/living-in-brisbane",
+      "source_type": "university",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "curtin",
@@ -129,15 +207,41 @@
       "identity": "https://www.wikidata.org/wiki/Q1145497",
       "coordinates": "https://www.wikidata.org/wiki/Q1145497#P625",
       "website": "https://www.wikidata.org/wiki/Q1145497#P856",
-      "engineering_programs": "https://www.curtin.edu.au/about/learning-teaching/science-engineering/"
+      "engineering_programs": "https://www.curtin.edu.au/about/learning-teaching/science-engineering/",
+      "description": [
+        "https://en.wikipedia.org/wiki/Curtin_University",
+        "https://www.curtin.edu.au/about/learning-teaching/science-engineering/",
+        "https://www.curtin.edu.au/study/international-students/living-australia/budget-planning/"
+      ],
+      "teaching_languages": "https://www.curtin.edu.au/study/applying/english-language-requirements/"
     },
-    "notes": "Coordonnées = campus principal de Bentley, dans l'agglomération de Perth (Wikidata P131 mélange tous les campus). La Western Australian School of Mines a aussi un campus à Kalgoorlie.",
+    "notes": "Coordonnées = campus principal de Bentley, dans l'agglomération de Perth (Wikidata P131 mélange tous les campus). La Western Australian School of Mines a aussi un campus à Kalgoorlie.\nCoût de la vie : minimum annuel officiel exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville, et le détail par poste n'est pas publié.",
     "seats": 6,
     "min_gpa": 3,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S1",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Curtin University, qui porte le nom de John Curtin, Premier ministre australien de 1941 à 1945, est la plus grande université d'Australie-Occidentale, avec près de soixante mille étudiants en 2022. Issue du Western Australian Institute of Technology créé en 1966, elle est devenue une université en 1986. Son campus principal se trouve à Bentley, dans l'agglomération de Perth. La Faculty of Science & Engineering propose le génie civil, mécanique, mécatronique, électrique et électronique ainsi que l'informatique, et accueille la Western Australian School of Mines. Perth est la capitale australienne la plus ensoleillée ; ses plages, ses parcs et sa vie culturelle complètent la vie de campus.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 1509,
+      "original": {
+        "currency": "AUD",
+        "total_monthly": 2476
+      },
+      "fx_rate": {
+        "rate": 1.6403,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.AUD.EUR.SP00.A"
+      },
+      "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "canterbury",
@@ -164,15 +268,41 @@
       "identity": "https://www.wikidata.org/wiki/Q432475",
       "coordinates": "https://www.wikidata.org/wiki/Q432475#P625",
       "website": "https://www.wikidata.org/wiki/Q432475#P856",
-      "engineering_programs": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-engineering-with-honours"
+      "engineering_programs": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-engineering-with-honours",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_Canterbury",
+        "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-engineering-with-honours",
+        "https://www.canterbury.ac.nz/study/international/study-and-living-costs"
+      ],
+      "teaching_languages": "https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrolment-topics/english-language-proficiency"
     },
-    "notes": null,
+    "notes": "Coût de la vie : minimum annuel officiel exigé pour le visa étudiant, ramené au mois ; ce n'est pas un budget propre à la ville, et le détail par poste n'est pas publié.",
     "seats": 11,
     "min_gpa": 2.6,
     "min_english_level": "B2",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Fondée en 1873 sous le nom de Canterbury College, l'Université de Canterbury est la deuxième plus ancienne université de Nouvelle-Zélande. Elle a quitté ses bâtiments néogothiques du centre de Christchurch, devenus l'Arts Centre de la ville, pour s'installer entièrement en 1975 sur son campus d'Ilam, en banlieue. Son Bachelor of Engineering with Honours, en quatre ans, est accrédité par Engineering New Zealand et couvre le génie chimique et des procédés, civil, informatique, électrique et électronique, forestier, mécanique, mécatronique et le génie logiciel. Christchurch est la grande ville la plus abordable du pays, nettement moins chère qu'Auckland, ce qui en fait une destination accessible pour un semestre d'échange.",
+    "teaching_languages": ["en"],
+    "cost_of_living": {
+      "housing_eur": null,
+      "food_eur": null,
+      "transport_eur": null,
+      "total_monthly_eur": 832,
+      "original": {
+        "currency": "NZD",
+        "total_monthly": 1667
+      },
+      "fx_rate": {
+        "rate": 2.0037,
+        "date": "2026-12-01",
+        "source": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.NZD.EUR.SP00.A"
+      },
+      "source": "https://www.studywithnewzealand.govt.nz/en/how-to-apply/cost-of-living",
+      "source_type": "government",
+      "retrieved_on": "2026-12-21"
+    }
   },
   {
     "id": "university-of-the-south-pacific",
@@ -199,14 +329,22 @@
       "identity": "https://www.wikidata.org/wiki/Q1062121",
       "coordinates": "https://www.wikidata.org/wiki/Q1062121#P625",
       "website": "https://www.wikidata.org/wiki/Q1062121#P856",
-      "engineering_programs": "https://www.usp.ac.fj/usp-stemp/"
+      "engineering_programs": "https://www.usp.ac.fj/usp-stemp/",
+      "description": [
+        "https://en.wikipedia.org/wiki/University_of_the_South_Pacific",
+        "https://www.usp.ac.fj/usp-stemp/"
+      ],
+      "teaching_languages": "https://www.otago.ac.nz/study/otago-global-student-exchange/partners/university-of-the-south-pacific"
     },
-    "notes": "Université régionale détenue par 12 États du Pacifique : on retient Fidji, où se trouvent le siège et le campus principal de Laucala (Suva). Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.",
+    "notes": "Université régionale détenue par 12 États du Pacifique : on retient Fidji, où se trouvent le siège et le campus principal de Laucala (Suva). Programmes : page officielle consultée dans un navigateur le 25/11/2026, le site refusant les requêtes automatisées.\nCoût de la vie : Seule estimation officielle trouvée : un tableur de l'USP daté d'août 2021 (https://www.usp.ac.fj/study-at-usp/international-students/estimated-cost-of-living-fiji/), trop ancien pour être retenu ; la BCE ne publie pas de taux pour le dollar fidjien.",
     "seats": 13,
     "min_gpa": 2.2,
     "min_english_level": "B1",
     "duration_months": 5,
     "period": "S2",
-    "tuition_fees_eur": 0
+    "tuition_fees_eur": 0,
+    "description": "Créée en 1968, l'Université du Pacifique Sud est une université régionale détenue par douze États insulaires du Pacifique, dont les Fidji, les Samoa, les Tonga et le Vanuatu. Elle accueillait près de trente mille étudiants en 2017, répartis entre son campus principal de Laucala, à Suva, capitale des Fidji, et des campus dans chaque État membre. Sa School of Information Technology, Engineering, Mathematics and Physics propose des licences d'ingénierie accréditées en génie civil, électrique et électronique et mécanique, ainsi que l'informatique, les mathématiques et la physique. L'université est un centre de recherche sur les cultures et l'environnement du Pacifique , ce qui offre aux étudiants en échange un cadre tourné vers les sociétés insulaires de la région.",
+    "teaching_languages": ["en"],
+    "cost_of_living": null
   }
 ]

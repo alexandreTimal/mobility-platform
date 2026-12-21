@@ -72,7 +72,8 @@ export const costOfLivingSchema = z
     /** Taux de référence BCE (1 EUR = rate × devise) ; `null` si la source est déjà en euros. */
     fx_rate: z.strictObject({ rate: z.number().positive(), date: isoDate, source: url }).nullable(),
     source: url,
-    source_type: z.enum(['university', 'national', 'aggregator']),
+    /** `university` : budget publié par l'université ; `government` : minimum officiel exigé pour le visa étudiant. */
+    source_type: z.enum(['university', 'government']),
     retrieved_on: isoDate,
   })
   .refine((c) => (c.original.currency === 'EUR') === (c.fx_rate === null), {
@@ -118,7 +119,8 @@ export const destinationSchema = z.strictObject({
     .array(z.string().regex(/^[a-z]{2}$/, 'code ISO 639-1 attendu'))
     .min(1)
     .optional(),
-  cost_of_living: costOfLivingSchema.optional(),
+  /** `null` quand aucune source officielle récente n'existe (raison dans `notes`). */
+  cost_of_living: costOfLivingSchema.nullable().optional(),
   // Fiche (#12) : conditions fictives, écrites par `pnpm data:fiches`.
   seats: z.number().int().positive(),
   min_gpa: z.number().min(0).max(4),

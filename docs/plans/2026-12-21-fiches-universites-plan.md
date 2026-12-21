@@ -7,7 +7,7 @@ Point de départ : les 100 universités de `data/raw/*.json` (#9), qui ont déj�
 
 | Sujet | Décision |
 |---|---|
-| Coût de la vie | **Source mixte** : la page « coût de la vie » pour étudiants internationaux de l'université ; à défaut, une source nationale officielle (Campus France, DAAD, Study in Australia…) ; à défaut, Numbeo ou Expatistan pour la ville. Chaque fiche cite sa source et sa date de consultation. |
+| Coût de la vie | **Sources officielles uniquement** (révisé après le pilote Océanie, 21/12) : le budget publié par l'université (colocation, milieu des fourchettes) ; à défaut, le minimum annuel exigé pour le visa étudiant par le gouvernement du pays ; à défaut, `null` avec la raison dans `notes`. Numbeo et Expatistan sont écartés : leurs conditions interdisent la collecte automatisée. |
 | Langues d'enseignement | **Réelles et sourcées** (site de l'université : langue des cours ouverts aux étudiants en échange). Le dictionnaire de données passe ce champ de « Fictif » à « Réel ». |
 | Descriptif | **80 à 120 mots en français**, rédigés par nous : l'université, ses points forts en ingénierie, la ville et la vie étudiante. Au moins une source, deux de préférence (site officiel et Wikipédia ou office du tourisme). Aucune phrase copiée. |
 | Conditions d'accès et infos pratiques | **Fictives**, calculées par une règle déterministe à partir du classement (§3). |
