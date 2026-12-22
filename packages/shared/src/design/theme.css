@@ -163,6 +163,7 @@
   --ease-entree: cubic-bezier(0, 0, 0, 1);
   --ease-sortie: cubic-bezier(0.3, 0, 1, 1);
   --spacing: 4px; /* space-N du design system = utilitaires p-N, gap-N… */
+  --spacing-banner-height: 36px;
 }
 
 /* Thème sombre : choix explicite de l'utilisateur */
