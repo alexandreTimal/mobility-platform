@@ -197,7 +197,7 @@ export function DestinationCard({
                   />
                 </svg>
                 <span className="font-medium text-[var(--color-texte)]">
-                  {destination.costOfLiving.total_monthly_eur.toLocaleString()} €/mois
+                  {destination.costOfLiving.total_monthly_eur.toLocaleString('fr-FR')} €/mois
                 </span>
                 <span className="text-[var(--color-texte-desactive)]">
                   (logement: {destination.costOfLiving.housing_eur} €, repas: {destination.costOfLiving.food_eur} €,
