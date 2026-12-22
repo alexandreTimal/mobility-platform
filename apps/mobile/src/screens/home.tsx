@@ -49,12 +49,15 @@ export function Home() {
         <Text variant="h1" heading style={styles.centered}>
           Mobilité internationale
         </Text>
-        {profile.kind === 'loading' ? <Text style={styles.centered}>Chargement de votre profil…</Text> : null}
-        {profile.kind === 'ready' ? (
-          <Text style={styles.centered}>
-            {`Connecté en tant que ${profile.me.user.email ?? 'utilisateur'} (${ROLE_LABELS[profile.me.user.role]})`}
-          </Text>
-        ) : null}
+        {/* Région toujours présente : le lecteur d'écran annonce le passage du chargement à l'identité. */}
+        <View accessibilityLiveRegion="polite">
+          {profile.kind === 'loading' ? <Text style={styles.centered}>Chargement de votre profil…</Text> : null}
+          {profile.kind === 'ready' ? (
+            <Text style={styles.centered}>
+              {`Connecté en tant que ${profile.me.user.email ?? 'utilisateur'} (${ROLE_LABELS[profile.me.user.role]})`}
+            </Text>
+          ) : null}
+        </View>
         {profile.kind === 'failed' ? (
           <>
             <ErrorMessage>{profile.message}</ErrorMessage>

@@ -40,7 +40,9 @@ describe("Écran d'accueil", () => {
 
   it('annonce le chargement du profil', async () => {
     await setup(() => new Promise(() => undefined));
-    expect(screen.getByText('Chargement de votre profil…')).toBeOnTheScreen();
+    const status = screen.getByText('Chargement de votre profil…');
+    expect(status).toBeOnTheScreen();
+    expect(status.parent?.props.accessibilityLiveRegion).toBe('polite');
   });
 
   it('affiche l’erreur de l’API dans une alerte et permet de réessayer', async () => {

@@ -44,7 +44,9 @@ describe('Écran de connexion', () => {
     await fill('', 'secret');
     await submit();
     expect(screen.getByText(/Saisissez votre adresse e-mail/)).toBeOnTheScreen();
-    expect(screen.getByLabelText('Adresse e-mail').props.accessibilityHint).toMatch(/Saisissez votre adresse e-mail/);
+    // L'erreur est annoncée par sa région live, pas répétée en indice du champ (sinon lue deux fois).
+    expect(screen.getByLabelText('Adresse e-mail').props.accessibilityHint).toBeUndefined();
+    expect(screen.getByText(/Saisissez votre adresse e-mail/).parent?.props.accessibilityLiveRegion).toBe('polite');
     expect(service.signIn).not.toHaveBeenCalled();
   });
 

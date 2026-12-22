@@ -31,8 +31,6 @@ function TextField({
       <TextInput
         ref={inputRef}
         accessibilityLabel={label}
-        // L'erreur est lue avec le champ par TalkBack, puis annoncée au moment où elle apparaît.
-        accessibilityHint={error ?? undefined}
         value={value}
         onChangeText={onChange}
         onFocus={() => setFocused(true)}
@@ -54,11 +52,10 @@ function TextField({
           },
         ]}
       />
-      {error ? (
-        <View accessibilityLiveRegion="polite">
-          <Text variant="petit" color="erreur-texte">{`Erreur : ${error}`}</Text>
-        </View>
-      ) : null}
+      {/* Région toujours présente : TalkBack annonce l'erreur quand elle apparaît (pas en double via un indice). */}
+      <View accessibilityLiveRegion="polite">
+        {error ? <Text variant="petit" color="erreur-texte">{`Erreur : ${error}`}</Text> : null}
+      </View>
     </View>
   );
 }
