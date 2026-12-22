@@ -26,7 +26,8 @@
           "backgroundColor": "#00353f",
           "imageWidth": 200
         }
-      ]
+      ],
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true

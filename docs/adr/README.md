@@ -19,3 +19,4 @@ Pour ajouter une décision : copier [`0000-modele.md`](0000-modele.md) sous le n
 | [0011](0011-tests-ci-cd.md) | Stratégie de tests et pipeline CI/CD | AD-11, AD-12, AD-13 | accepté |
 | [0012](0012-bmad-obligatoire-aide-projet.md) | BMad obligatoire et commande d'aide du projet | AD-14 | accepté |
 | [0013](0013-mobile-styles-navigation.md) | Mobile : Expo Router et `StyleSheet` avec tokens | AD-2, AD-11 | accepté |
+| [0014](0014-mobile-jeton-et-configuration.md) | Mobile : stockage du jeton et configuration | AD-4, AD-5 | accepté |
