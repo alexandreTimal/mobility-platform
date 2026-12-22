@@ -59,11 +59,13 @@ jobs:
           pnpm exec supabase start -x studio,imgproxy,storage-api,realtime,edge-runtime,logflare,vector,mailpit,postgres-meta
           pnpm db:migrate
 
-      # Les tests du mobile seront lancés ici par Turborepo dès que `apps/mobile` existera (#18).
+      # Turborepo lance aussi les tests Jest du mobile.
       - name: Tests
         run: pnpm test
 
       - name: Build
         run: pnpm build
 
-      # L'export du bundle mobile (Expo, AD-12) sera ajouté avec l'application mobile (#18).
+      # Bundle de production Android (AD-12) : détecte un import que Metro ne sait pas résoudre.
+      - name: Export du bundle mobile
+        run: pnpm --filter @mobility/mobile exec expo export --platform android
