@@ -1,20 +1,20 @@
 // Cas d'usage : remplacement atomique de la liste de vœux de l'étudiant (AD-3, AD-9, AD-16).
 // La route a validé la entrée (Zod) et l'en-tête `If-Match` ; ici :
-// 1. étudiant + version courante + état de la campagne ;
-// 2. décision pure (campaign/version) ;
-// 3. résolution des slugs → ids (ordre conservé) ;
-// 4. transaction : suppression des anciens vœux, insertion des nouveaux (rangs 1..n),
-//    incrément de `wishes_version` ; réponse reconstruite.
+// 1. étudiant + version courante (lecture hors transaction) ;
+// 2. résolution des slugs → ids (ordre conservé) ;
+// 3. transaction : lecture de l'état de la campagne, incrément conditionnel de
+//    `wishes_version` (WHERE id AND wishes_version), suppression des anciens vœux,
+//    insertion des nouveaux (rangs 1..n) ; réponse reconstruite.
 
 import { findProfile, schema } from '@mobility/db';
-import { eq, inArray } from 'drizzle-orm';
+import { and, eq, inArray } from 'drizzle-orm';
 
 const { campaigns, destinations, students, wishes } = schema;
 
 import type { Database } from '@mobility/db';
 import { type ReplaceWishesCommand, type WishesResponse, wishesResponseSchema } from '@mobility/shared';
 import { type CatalogueRow, toSummary } from './destinationMappers';
-import { buildNewWishes, decideWishesWrite } from './wishesRules';
+import { buildNewWishes } from './wishesRules';
 
 export type ReplaceWishesResult =
   | { readonly kind: 'ok'; readonly response: WishesResponse }
@@ -38,19 +38,6 @@ export async function replaceWishes(
     .limit(1);
   if (!student) return { kind: 'student_not_found' };
 
-  const [campaign] = await db
-    .select({ state: campaigns.state })
-    .from(campaigns)
-    .where(eq(campaigns.isActive, true))
-    .limit(1);
-  const campaignState = campaign?.state ?? null;
-
-  const decision = decideWishesWrite(campaignState, student.wishesVersion, command.expectedVersion);
-  if (decision.kind === 'campaign_closed') return { kind: 'campaign_closed' };
-  if (decision.kind === 'version_conflict') {
-    return { kind: 'version_conflict', currentVersion: decision.currentVersion };
-  }
-
   // Résolution des slugs dans l'ordre de la liste (ordre = rangs).
   const rows = await db.select().from(destinations).where(inArray(destinations.slug, command.destinationSlugs));
   const bySlug = new Map<string, CatalogueRow>();
@@ -69,15 +56,33 @@ export async function replaceWishes(
   for (const row of rows) summaryById.set(row.id, row as unknown as CatalogueRow);
 
   return await db.transaction(async (tx): Promise<ReplaceWishesResult> => {
+    // 1. Lire l'état de la campagne dans la transaction (AD-16).
+    const [campaign] = await tx
+      .select({ state: campaigns.state })
+      .from(campaigns)
+      .where(eq(campaigns.isActive, true))
+      .limit(1);
+    if (campaign?.state !== 'open') return { kind: 'campaign_closed' };
+
+    // 2. Incrément conditionnel de la version : évite l'écriture perdue sur PUT
+    //    simultanés (même If-Match). Si aucune ligne n'est modifiée, la version
+    //    attendue ne correspond plus → version_conflict.
+    const updated = await tx
+      .update(students)
+      .set({ wishesVersion: student.wishesVersion + 1 })
+      .where(and(eq(students.id, student.id), eq(students.wishesVersion, command.expectedVersion)))
+      .returning({ wishesVersion: students.wishesVersion });
+
+    if (updated.length === 0) {
+      return { kind: 'version_conflict', currentVersion: student.wishesVersion };
+    }
+
+    // 3. Suppression des anciens vœux, insertion des nouveaux (rangs 1..n).
     await tx.delete(wishes).where(eq(wishes.studentId, student.id));
     const inserted = await tx
       .insert(wishes)
       .values(newWishes)
       .returning({ id: wishes.id, rank: wishes.rank, destinationId: wishes.destinationId });
-    await tx
-      .update(students)
-      .set({ wishesVersion: student.wishesVersion + 1 })
-      .where(eq(students.id, student.id));
 
     const response: WishesResponse = {
       version: student.wishesVersion + 1,

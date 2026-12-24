@@ -2,7 +2,12 @@
 // Route publique : valide les filtres (Zod), appelle un cas d'usage, sérialise (AD-2).
 
 import { getDb } from '@mobility/db';
-import { apiError, type DestinationFilters, destinationFiltersSchema } from '@mobility/shared';
+import {
+  apiError,
+  type DestinationFilters,
+  destinationFiltersSchema,
+  destinationListResponseSchema,
+} from '@mobility/shared';
 import { authorizeRequest } from '@/server/auth';
 import { listDestinations } from '@/server/use-cases/listDestinations';
 
@@ -35,5 +40,6 @@ export async function GET(request: Request): Promise<Response> {
   }
 
   const body = await listDestinations(getDb(), filters);
-  return Response.json(body);
+  const validated = destinationListResponseSchema.parse(body);
+  return Response.json(validated);
 }
