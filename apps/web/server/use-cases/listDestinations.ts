@@ -13,9 +13,9 @@ const { destinations } = schema;
 
 import type { Database } from '@mobility/db';
 import type { DestinationFilters, DestinationListResponse } from '@mobility/shared';
-import { buildCatalogue, type CatalogueRow } from './destinationMappers';
+import { buildCatalogue } from './destinationMappers';
 
 export async function listDestinations(db: Database, filters: DestinationFilters): Promise<DestinationListResponse> {
   const rows = await db.select().from(destinations).orderBy(asc(destinations.slug));
-  return buildCatalogue(rows as unknown as CatalogueRow[], filters);
+  return buildCatalogue(rows, filters);
 }

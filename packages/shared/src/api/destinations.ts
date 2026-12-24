@@ -63,6 +63,15 @@ export const destinationSummarySchema = z.object({
   website: z.string().url(),
   engineeringPrograms: z.string(),
   ranking: rankingSchema,
+  // Champs utiles à la carte (#27) et à la vue liste : coordonnées, langues, niveau
+  // d'anglais et coût de la vie. `costOfLiving` reste nullable tant que #12 n'a pas
+  // rempli `data/` ; les autres sont présents dans la table (latitude/longitude non null,
+  // teachingLanguages/minEnglishLevel nullables).
+  latitude: z.number(),
+  longitude: z.number(),
+  teachingLanguages: z.array(z.string()).nullable(),
+  minEnglishLevel: cefrLevelSchema.nullable(),
+  costOfLiving: costOfLivingSchema.nullable(),
 });
 export type DestinationSummary = z.infer<typeof destinationSummarySchema>;
 

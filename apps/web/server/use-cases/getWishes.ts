@@ -34,7 +34,7 @@ export async function getWishes(db: Database, userId: string): Promise<WishesRes
   const destinationIds = [...new Set(wishRows.map((w) => w.destinationId))];
   const rows = await db.select().from(destinations).where(inArray(destinations.id, destinationIds));
   const byId = new Map<string, CatalogueRow>();
-  for (const row of rows) byId.set(row.id, row as unknown as CatalogueRow);
+  for (const row of rows) byId.set(row.id, row);
 
   return wishesResponseSchema.parse({
     version: student.wishesVersion,

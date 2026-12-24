@@ -8,10 +8,10 @@ const { destinations } = schema;
 
 import type { Database } from '@mobility/db';
 import type { DestinationDetail } from '@mobility/shared';
-import { type CatalogueRow, toDetail } from './destinationMappers';
+import { toDetail } from './destinationMappers';
 
 export async function getDestination(db: Database, slug: string): Promise<DestinationDetail | null> {
-  const rows = await db.select().from(destinations).where(eq(destinations.slug, slug)).limit(1);
-  if (rows.length === 0) return null;
-  return toDetail(rows[0] as unknown as CatalogueRow);
+  const [row] = await db.select().from(destinations).where(eq(destinations.slug, slug)).limit(1);
+  if (!row) return null;
+  return toDetail(row);
 }

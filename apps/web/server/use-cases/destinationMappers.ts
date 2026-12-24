@@ -1,3 +1,4 @@
+import type { schema } from '@mobility/db';
 import type {
   CEFR_LEVEL_VALUES,
   DestinationDetail,
@@ -21,59 +22,10 @@ const CEFR_RANK: Record<(typeof CEFR_LEVEL_VALUES)[number], number> = {
   C2: 4,
 };
 
-type RankingRow = {
-  name: string;
-  rank: string | null;
-  tied: boolean;
-  status: 'ranked' | 'reporter';
-  the_name?: string | null;
-  source: string;
-};
+export type CatalogueRow = Omit<typeof schema.destinations.$inferSelect, 'createdAt' | 'updatedAt'>;
+export type DestinationRow = CatalogueRow;
 
-type SourcesRow = {
-  identity: string;
-  coordinates: string;
-  website: string;
-  engineering_programs: string;
-};
-
-type CostOfLivingRow = {
-  housing_eur: number;
-  food_eur: number;
-  transport_eur: number;
-  total_monthly_eur: number;
-  source: string;
-};
-
-type DestinationRow = {
-  id: string;
-  slug: string;
-  name: string;
-  nameLocal: string | null;
-  city: string;
-  country: string;
-  countryCode: string;
-  continent: string;
-  latitude: number;
-  longitude: number;
-  wikidataId: string;
-  website: string;
-  ranking: RankingRow;
-  engineeringPrograms: string;
-  sources: SourcesRow;
-  notes: string | null;
-  seats: number | null;
-  minGpa: number | null;
-  minEnglishLevel: string | null;
-  teachingLanguages: string[] | null;
-  durationMonths: number | null;
-  period: string | null;
-  tuitionFeesEur: number | null;
-  description: string | null;
-  costOfLiving: CostOfLivingRow | null;
-};
-
-function toRanking(row: RankingRow): DestinationSummary['ranking'] {
+function toRanking(row: CatalogueRow['ranking']): DestinationSummary['ranking'] {
   return {
     name: row.name,
     rank: row.rank,
@@ -97,6 +49,19 @@ export function toSummary(row: DestinationRow): DestinationSummary {
     website: row.website,
     engineeringPrograms: row.engineeringPrograms,
     ranking: toRanking(row.ranking),
+    latitude: row.latitude,
+    longitude: row.longitude,
+    teachingLanguages: row.teachingLanguages,
+    minEnglishLevel: row.minEnglishLevel,
+    costOfLiving: row.costOfLiving
+      ? {
+          housingEur: row.costOfLiving.housing_eur,
+          foodEur: row.costOfLiving.food_eur,
+          transportEur: row.costOfLiving.transport_eur,
+          totalMonthlyEur: row.costOfLiving.total_monthly_eur,
+          source: row.costOfLiving.source,
+        }
+      : null,
   };
 }
 
@@ -184,34 +149,6 @@ export function sortBySlug(rows: readonly DestinationRow[]): DestinationRow[] {
 }
 
 /** Réponse de catalogue construite à partir de lignes brutes (filtre + tri + pagination). */
-export interface CatalogueRow {
-  id: string;
-  slug: string;
-  name: string;
-  nameLocal: string | null;
-  city: string;
-  country: string;
-  countryCode: string;
-  continent: string;
-  latitude: number;
-  longitude: number;
-  wikidataId: string;
-  website: string;
-  ranking: RankingRow;
-  engineeringPrograms: string;
-  sources: SourcesRow;
-  notes: string | null;
-  seats: number | null;
-  minGpa: number | null;
-  minEnglishLevel: string | null;
-  teachingLanguages: string[] | null;
-  durationMonths: number | null;
-  period: string | null;
-  tuitionFeesEur: number | null;
-  description: string | null;
-  costOfLiving: CostOfLivingRow | null;
-}
-
 export function buildCatalogue(rows: readonly CatalogueRow[], filters: DestinationFilters): DestinationListResponse {
   const matched = sortBySlug(filterDestinationRows(rows, filters));
   const offset = filters.offset ?? 0;

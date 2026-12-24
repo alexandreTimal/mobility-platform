@@ -17,3 +17,11 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 - Lint et format avec Biome (`pnpm lint`, `pnpm format`), hooks git Lefthook : Biome avant chaque commit, commitlint (Conventional Commits, scopes du projet) sur chaque message.
 - Déploiement continu du web sur Vercel par GitHub Actions (`deploy-web.yml`) : preview sur chaque PR avec base preview réinitialisée (`pnpm db:reset`, protégé par `DB_RESET_ALLOWED=preview`), production à chaque merge sur `main` (`docs/technique/deploiement.md`).
 - Modèle de données (`packages/db` : destinations, étudiants, vœux, critères, campagne, profils, RLS sur chaque table), migration initiale, seed des 100 destinations et des 1 000 étudiants fictifs avec leurs vœux, et dictionnaire des champs (`docs/technique/modele-donnees.md`).
+
+### Corrigé
+
+- Concurrence des vœux (AD-9, AD-16) : `PUT /api/v1/me/wishes` utilise un incrément conditionnel de `wishes_version` dans la transaction, évitant une écriture perdue sur deux PUT simultanés avec le même `If-Match` (409 `WISH_VERSION_CONFLICT`).
+- URL OpenAPI : la route est servie sur `/api/v1/openapi.json` (dossier `openapi.json/`).
+- Sortie du catalogue : `GET /api/v1/destinations` valide la réponse avec `destinationListResponseSchema.parse` (AD-2) et renvoie les détails d'erreur Zod sur 422.
+- Résumé du catalogue enrichi (coordonnées, langues, niveau d'anglais, coût de la vie) pour la carte (#27) et la vue liste.
+- Remplacement des types recopiés par le type inféré du schéma Drizzle (`$inferSelect`).

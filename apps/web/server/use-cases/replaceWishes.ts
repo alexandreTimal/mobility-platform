@@ -41,7 +41,7 @@ export async function replaceWishes(
   // Résolution des slugs dans l'ordre de la liste (ordre = rangs).
   const rows = await db.select().from(destinations).where(inArray(destinations.slug, command.destinationSlugs));
   const bySlug = new Map<string, CatalogueRow>();
-  for (const row of rows) bySlug.set(row.slug, row as unknown as CatalogueRow);
+  for (const row of rows) bySlug.set(row.slug, row);
   const ordered: { slug: string; id: string }[] = [];
   const unknown: string[] = [];
   for (const slug of command.destinationSlugs) {
@@ -53,7 +53,7 @@ export async function replaceWishes(
 
   const newWishes = buildNewWishes(student.id, ordered);
   const summaryById = new Map<string, CatalogueRow>();
-  for (const row of rows) summaryById.set(row.id, row as unknown as CatalogueRow);
+  for (const row of rows) summaryById.set(row.id, row);
 
   return await db.transaction(async (tx): Promise<ReplaceWishesResult> => {
     // 1. Lire l'état de la campagne dans la transaction (AD-16).

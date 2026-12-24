@@ -13,7 +13,11 @@ import { listDestinations } from '@/server/use-cases/listDestinations';
 
 export const dynamic = 'force-dynamic';
 
-function readFilters(request: Request): DestinationFilters | null {
+type FilterParse =
+  | { readonly ok: true; readonly filters: DestinationFilters }
+  | { readonly ok: false; readonly details: unknown };
+
+function readFilters(request: Request): FilterParse {
   const url = new URL(request.url);
   const search = url.searchParams;
   const raw = {
@@ -27,19 +31,19 @@ function readFilters(request: Request): DestinationFilters | null {
     offset: search.get('offset') ? Number(search.get('offset')) : undefined,
   };
   const parsed = destinationFiltersSchema.safeParse(raw);
-  return parsed.success ? parsed.data : null;
+  return parsed.success ? { ok: true, filters: parsed.data } : { ok: false, details: parsed.error.flatten() };
 }
 
 export async function GET(request: Request): Promise<Response> {
   const auth = await authorizeRequest(request, 'public');
   if (!auth.ok) return auth.response;
 
-  const filters = readFilters(request);
-  if (!filters) {
-    return Response.json(apiError('VALIDATION_ERROR', 'Filtres invalides.'), { status: 422 });
+  const parsed = readFilters(request);
+  if (!parsed.ok) {
+    return Response.json(apiError('VALIDATION_ERROR', 'Filtres invalides.', parsed.details), { status: 422 });
   }
 
-  const body = await listDestinations(getDb(), filters);
+  const body = await listDestinations(getDb(), parsed.filters);
   const validated = destinationListResponseSchema.parse(body);
   return Response.json(validated);
 }
