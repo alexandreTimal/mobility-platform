@@ -8,6 +8,7 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ### Ajouté
 
+- Moteur d'affectation (`packages/engine`) : algorithme de Gale-Shapley avec explication par vœu, vérification de stabilité et mesure du temps de calcul (`docs/technique/algorithmes.md`).
 - Dépôt initialisé : README, modèles d'issue et de pull request.
 - Synchronisation automatique du tableau GitHub Projects et vérification des conventions de PR (Action « Suivi du projet »).
 - `CLAUDE.md` commun au groupe.
